@@ -3,7 +3,7 @@
   "title": "SKET Dance",
   "malId": 9863,
   "tmdbId": 42419,
-  "totalEpisodes": 54,
+  "totalEpisodes": 77,
   "source": "anime_filler.md",
   "sourceRevision": null,
   "episodes": [
@@ -276,9 +276,124 @@
       "number": 54,
       "status": "canon",
       "kind": "manga-canon"
+    },
+    {
+      "number": 55,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 56,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 57,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 58,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 59,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 60,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 61,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 62,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 63,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 64,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 65,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 66,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 67,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 68,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 69,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 70,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 71,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 72,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 73,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 74,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 75,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 76,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 77,
+      "status": "canon",
+      "kind": "manga-canon"
     }
   ],
-  "updatedAt": "2026-11-08T00:00:00.000Z",
+  "updatedAt": "2026-11-28T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [
@@ -288,7 +403,7 @@
       "id-from-anilist-fribb",
       "ids-unverified-upstream",
       "id-episode-mismatch:77vs54",
-      "tmdb-sum-mismatch:77vs54"
+      "tmdb-sum-match:77"
     ]
   },
   "provenance": {

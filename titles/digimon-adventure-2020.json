@@ -3,7 +3,7 @@
   "title": "Digimon Adventure:",
   "malId": 41074,
   "tmdbId": 98034,
-  "totalEpisodes": 23,
+  "totalEpisodes": 67,
   "source": "anime_filler.md",
   "sourceRevision": null,
   "episodes": [
@@ -121,9 +121,229 @@
       "number": 23,
       "status": "canon",
       "kind": "manga-canon"
+    },
+    {
+      "number": 24,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 25,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 26,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 27,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 28,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 29,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 30,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 31,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 32,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 33,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 34,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 35,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 36,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 37,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 38,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 39,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 40,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 41,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 42,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 43,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 44,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 45,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 46,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 47,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 48,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 49,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 50,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 51,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 52,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 53,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 54,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 55,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 56,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 57,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 58,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 59,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 60,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 61,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 62,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 63,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 64,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 65,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 66,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 67,
+      "status": "canon",
+      "kind": "anime-canon"
     }
   ],
-  "updatedAt": "2026-11-08T00:00:00.000Z",
+  "updatedAt": "2026-11-28T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [
@@ -133,7 +353,7 @@
       "id-from-anilist-fribb",
       "ids-unverified-upstream",
       "id-episode-mismatch:67vs23",
-      "tmdb-sum-mismatch:67vs23"
+      "tmdb-sum-match:67"
     ]
   },
   "provenance": {

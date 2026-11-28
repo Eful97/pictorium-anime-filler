@@ -3,7 +3,7 @@
   "title": "To Love Ru",
   "malId": 3455,
   "tmdbId": 34742,
-  "totalEpisodes": 38,
+  "totalEpisodes": 64,
   "source": "anime_filler.md",
   "sourceRevision": null,
   "episodes": [
@@ -196,9 +196,139 @@
       "number": 38,
       "status": "canon",
       "kind": "manga-canon"
+    },
+    {
+      "number": 39,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 40,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 41,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 42,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 43,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 44,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 45,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 46,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 47,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 48,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 49,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 50,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 51,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 52,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 53,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 54,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 55,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 56,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 57,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 58,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 59,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 60,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 61,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 62,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 63,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 64,
+      "status": "canon",
+      "kind": "manga-canon"
     }
   ],
-  "updatedAt": "2026-11-08T00:00:00.000Z",
+  "updatedAt": "2026-11-28T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [
@@ -206,7 +336,7 @@
       "md-split-available",
       "episodes-from-md",
       "ids-unverified-upstream",
-      "tmdb-sum-mismatch:64vs38"
+      "tmdb-sum-match:64"
     ]
   },
   "provenance": {

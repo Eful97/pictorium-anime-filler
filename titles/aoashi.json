@@ -3,7 +3,7 @@
   "title": "Aoashi",
   "malId": 49052,
   "tmdbId": 126437,
-  "totalEpisodes": 24,
+  "totalEpisodes": 32,
   "source": "anime_filler.md",
   "sourceRevision": null,
   "episodes": [
@@ -126,9 +126,49 @@
       "number": 24,
       "status": "canon",
       "kind": "manga-canon"
+    },
+    {
+      "number": 25,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 26,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 27,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 28,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 29,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 30,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 31,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 32,
+      "status": "canon",
+      "kind": "manga-canon"
     }
   ],
-  "updatedAt": "2026-11-08T00:00:00.000Z",
+  "updatedAt": "2026-11-28T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [
@@ -137,7 +177,7 @@
       "episodes-from-md",
       "id-from-anilist-fribb",
       "ids-unverified-upstream",
-      "tmdb-sum-mismatch:48vs24"
+      "tmdb-sum-mismatch:48vs32"
     ]
   },
   "provenance": {

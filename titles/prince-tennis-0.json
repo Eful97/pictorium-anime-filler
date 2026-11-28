@@ -3,7 +3,7 @@
   "title": "The Prince of Tennis (Tenisu no Ōjisama)",
   "malId": 22,
   "tmdbId": 27845,
-  "totalEpisodes": 177,
+  "totalEpisodes": 178,
   "source": "anime_filler.md",
   "sourceRevision": null,
   "episodes": [
@@ -891,9 +891,14 @@
       "number": 177,
       "status": "canon",
       "kind": "manga-canon"
+    },
+    {
+      "number": 178,
+      "status": "canon",
+      "kind": "manga-canon"
     }
   ],
-  "updatedAt": "2026-11-09T00:00:00.000Z",
+  "updatedAt": "2026-11-28T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [
@@ -902,7 +907,7 @@
       "id-from-anilist-fribb",
       "ids-unverified-upstream",
       "id-episode-mismatch:178vs177",
-      "tmdb-sum-mismatch:178vs177"
+      "tmdb-sum-match:178"
     ]
   },
   "provenance": {

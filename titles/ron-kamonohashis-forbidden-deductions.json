@@ -3,7 +3,7 @@
   "title": "Ron Kamonohashi's Forbidden Deductions (Kamonohashi Ron no Kindan Suiri)",
   "malId": 53879,
   "tmdbId": 216523,
-  "totalEpisodes": 18,
+  "totalEpisodes": 26,
   "source": "anime_filler.md",
   "sourceRevision": null,
   "episodes": [
@@ -96,9 +96,49 @@
       "number": 18,
       "status": "canon",
       "kind": "manga-canon"
+    },
+    {
+      "number": 19,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 20,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 21,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 22,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 23,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 24,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 25,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 26,
+      "status": "canon",
+      "kind": "manga-canon"
     }
   ],
-  "updatedAt": "2026-11-08T00:00:00.000Z",
+  "updatedAt": "2026-11-28T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [
@@ -108,7 +148,7 @@
       "id-from-anilist-fribb",
       "ids-unverified-upstream",
       "id-episode-mismatch:13vs18",
-      "tmdb-sum-mismatch:26vs18"
+      "tmdb-sum-match:26"
     ]
   },
   "provenance": {

@@ -3,7 +3,7 @@
   "title": "The Heroic Legend of Arslan (Arslan Senki)",
   "malId": 28249,
   "tmdbId": 62430,
-  "totalEpisodes": 25,
+  "totalEpisodes": 33,
   "source": "anime_filler.md",
   "sourceRevision": null,
   "episodes": [
@@ -131,9 +131,49 @@
       "number": 25,
       "status": "canon",
       "kind": "manga-canon"
+    },
+    {
+      "number": 26,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 27,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 28,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 29,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 30,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 31,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 32,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 33,
+      "status": "canon",
+      "kind": "manga-canon"
     }
   ],
-  "updatedAt": "2026-11-08T00:00:00.000Z",
+  "updatedAt": "2026-11-28T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [
@@ -142,7 +182,7 @@
       "episodes-from-md",
       "id-from-anilist-fribb",
       "ids-unverified-upstream",
-      "tmdb-sum-mismatch:33vs25"
+      "tmdb-sum-match:33"
     ]
   },
   "provenance": {
