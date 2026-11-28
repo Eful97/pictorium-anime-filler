@@ -3,7 +3,7 @@
   "title": "One Piece",
   "malId": 21,
   "tmdbId": 37854,
-  "totalEpisodes": 1168,
+  "totalEpisodes": 1180,
   "source": "anime_filler.md",
   "sourceRevision": null,
   "episodes": [
@@ -5846,9 +5846,69 @@
       "number": 1168,
       "status": "canon",
       "kind": "manga-canon"
+    },
+    {
+      "number": 1169,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 1170,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 1171,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 1172,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 1173,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 1174,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 1175,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 1176,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 1177,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 1178,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 1179,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 1180,
+      "status": "canon",
+      "kind": "manga-canon"
     }
   ],
-  "updatedAt": "2026-11-08T00:00:00.000Z",
+  "updatedAt": "2026-11-28T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [
@@ -5856,7 +5916,7 @@
       "md-split-available",
       "episodes-from-md",
       "ids-unverified-upstream",
-      "tmdb-sum-mismatch:1180vs1168"
+      "tmdb-sum-match:1180"
     ]
   },
   "provenance": {

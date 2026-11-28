@@ -3,7 +3,7 @@
   "title": "SPY x FAMILY",
   "malId": 50265,
   "tmdbId": 120089,
-  "totalEpisodes": 48,
+  "totalEpisodes": 50,
   "source": "anime_filler.md",
   "sourceRevision": null,
   "episodes": [
@@ -246,9 +246,19 @@
       "number": 48,
       "status": "canon",
       "kind": "manga-canon"
+    },
+    {
+      "number": 49,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 50,
+      "status": "canon",
+      "kind": "manga-canon"
     }
   ],
-  "updatedAt": "2026-11-08T00:00:00.000Z",
+  "updatedAt": "2026-11-28T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [
@@ -258,7 +268,7 @@
       "id-from-anilist-fribb",
       "ids-unverified-upstream",
       "id-episode-mismatch:12vs48",
-      "tmdb-sum-mismatch:50vs48"
+      "tmdb-sum-match:50"
     ]
   },
   "provenance": {

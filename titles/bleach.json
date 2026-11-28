@@ -3,7 +3,7 @@
   "title": "BLEACH",
   "malId": 269,
   "tmdbId": 30984,
-  "totalEpisodes": 366,
+  "totalEpisodes": 416,
   "source": "anime_filler.md",
   "sourceRevision": null,
   "episodes": [
@@ -1836,9 +1836,259 @@
       "number": 366,
       "status": "canon",
       "kind": "manga-canon"
+    },
+    {
+      "number": 367,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 368,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 369,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 370,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 371,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 372,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 373,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 374,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 375,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 376,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 377,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 378,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 379,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 380,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 381,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 382,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 383,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 384,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 385,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 386,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 387,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 388,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 389,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 390,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 391,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 392,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 393,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 394,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 395,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 396,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 397,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 398,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 399,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 400,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 401,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 402,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 403,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 404,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 405,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 406,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 407,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 408,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 409,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 410,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 411,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 412,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 413,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 414,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 415,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 416,
+      "status": "canon",
+      "kind": "manga-canon"
     }
   ],
-  "updatedAt": "2026-11-08T00:00:00.000Z",
+  "updatedAt": "2026-11-28T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [
@@ -1846,7 +2096,7 @@
       "md-split-available",
       "episodes-from-md",
       "ids-unverified-upstream",
-      "tmdb-sum-mismatch:416vs366"
+      "tmdb-sum-match:416"
     ]
   },
   "provenance": {

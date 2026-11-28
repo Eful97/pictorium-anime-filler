@@ -3,7 +3,7 @@
   "title": "Black Clover",
   "malId": 34572,
   "tmdbId": 73223,
-  "totalEpisodes": 170,
+  "totalEpisodes": 179,
   "source": "anime_filler.md",
   "sourceRevision": null,
   "episodes": [
@@ -856,9 +856,54 @@
       "number": 170,
       "status": "canon",
       "kind": "manga-canon"
+    },
+    {
+      "number": 171,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 172,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 173,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 174,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 175,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 176,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 177,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 178,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 179,
+      "status": "canon",
+      "kind": "manga-canon"
     }
   ],
-  "updatedAt": "2026-11-08T00:00:00.000Z",
+  "updatedAt": "2026-11-28T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [
@@ -867,7 +912,7 @@
       "episodes-from-md",
       "id-from-anilist-fribb",
       "ids-unverified-upstream",
-      "tmdb-sum-mismatch:196vs170"
+      "tmdb-sum-mismatch:196vs179"
     ]
   },
   "provenance": {
