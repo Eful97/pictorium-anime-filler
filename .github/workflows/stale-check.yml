@@ -1,0 +1,35 @@
+name: Weekly stale-title check
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # every Monday 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Compare DB with TMDB
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: node check-stale.mjs stale-report.md
+      - name: Update the weekly issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: "Titoli da aggiornare (controllo settimanale)"
+        run: |
+          gh label create stale-check --color FBCA04 --description "Weekly TMDB stale check" 2>/dev/null || true
+          n=$(gh issue list --label stale-check --state open --json number --jq '.[0].number')
+          if [ -n "$n" ]; then
+            gh issue edit "$n" --body-file stale-report.md
+          else
+            gh issue create --title "$TITLE" --label stale-check --body-file stale-report.md
+          fi
