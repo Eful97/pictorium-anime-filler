@@ -3,7 +3,7 @@
   "title": "Hayate the Combat Butler (Hayate no Gotoku!)",
   "malId": 2026,
   "tmdbId": 56355,
-  "totalEpisodes": 35,
+  "totalEpisodes": 52,
   "source": "anime_filler.md",
   "sourceRevision": null,
   "episodes": [
@@ -181,6 +181,91 @@
       "number": 35,
       "status": "filler",
       "kind": "filler"
+    },
+    {
+      "number": 36,
+      "status": "filler",
+      "kind": "filler"
+    },
+    {
+      "number": 37,
+      "status": "filler",
+      "kind": "filler"
+    },
+    {
+      "number": 38,
+      "status": "filler",
+      "kind": "filler"
+    },
+    {
+      "number": 39,
+      "status": "filler",
+      "kind": "filler"
+    },
+    {
+      "number": 40,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 41,
+      "status": "filler",
+      "kind": "filler"
+    },
+    {
+      "number": 42,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 43,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 44,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 45,
+      "status": "filler",
+      "kind": "filler"
+    },
+    {
+      "number": 46,
+      "status": "filler",
+      "kind": "filler"
+    },
+    {
+      "number": 47,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 48,
+      "status": "filler",
+      "kind": "filler"
+    },
+    {
+      "number": 49,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 50,
+      "status": "filler",
+      "kind": "filler"
+    },
+    {
+      "number": 51,
+      "status": "filler",
+      "kind": "filler"
+    },
+    {
+      "number": 52,
+      "status": "canon",
+      "kind": "manga-canon"
     }
   ],
   "updatedAt": "2026-11-09T00:00:00.000Z",
