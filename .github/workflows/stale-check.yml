@@ -1,4 +1,4 @@
-name: Weekly stale-title check
+name: Weekly stale-title and coverage check
 
 on:
   schedule:
@@ -21,6 +21,10 @@ jobs:
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: node check-stale.mjs stale-report.md
+      - name: Find popular titles missing from the DB
+        run: |
+          node check-missing.mjs missing-report.md
+          cat missing-report.md >> stale-report.md
       - name: Update the weekly issue
         env:
           GH_TOKEN: ${{ github.token }}

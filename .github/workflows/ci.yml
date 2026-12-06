@@ -26,4 +26,4 @@ jobs:
       - name: Validate db.json
         run: node validate-db.mjs db.json
       - name: Run tests
-        run: node --test build-db.test.mjs schema.test.mjs
+        run: node --test build-db.test.mjs schema.test.mjs check-missing.test.mjs
