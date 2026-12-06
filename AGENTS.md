@@ -9,6 +9,7 @@ Dopo **OGNI** modifica a `titles/*.json` o `meta.json`, esegui obbligatoriamente
 ```bash
 node build-db.mjs                 # 1. rigenera db.json
 node to-pictorium-snapshot.mjs    # 2. rigenera anime-filler-own-map.json
+node readme-stats.mjs             # 3. aggiorna le statistiche nel README
 ```
 
 Poi valida:

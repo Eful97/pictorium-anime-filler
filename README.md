@@ -6,6 +6,23 @@ Episode-level **canon / filler / mixed** data for anime, used by
 Supported anime: see [SUPPORTED.md](SUPPORTED.md). Every title is `needs-review`:
 best-effort data, not authoritative.
 
+## Statistiche
+
+<!-- stats:start -->
+| | |
+|---|---:|
+| Anime | 261 |
+| Anime nello snapshot Pictorium | 261 |
+| Episodi classificati | 17,831 |
+| Filler | 2,655 (14.9%) |
+| Mixed canon/filler | 889 (5.0%) |
+| Canon | 14,287 (80.1%) |
+| Copertura episodi | 17,831 / 17,831 (100.0%) |
+| Anime con copertura completa | 261 / 261 |
+<!-- stats:end -->
+
+Generate da `db.json` con `node readme-stats.mjs`.
+
 ## Use
 
 `anime-filler-own-map.json` is the generated snapshot Pictorium reads. Keep it
@@ -20,6 +37,7 @@ Edit `titles/<slug>.json` only, then regenerate and validate:
 ```bash
 node build-db.mjs                # db.json
 node to-pictorium-snapshot.mjs   # anime-filler-own-map.json
+node readme-stats.mjs            # statistiche README
 node build-db.mjs --check && node validate-db.mjs db.json && node --test
 ```
 
