@@ -1,38 +1,39 @@
 # pictorium-anime-filler
 
-Dati **canon / filler / mixed** per episodio, usati da
-[Pictorium](https://github.com/Eful97/Pictorium) per il banner filler.
+Per-episode **canon / filler / mixed** data for anime, used by
+[Pictorium](https://github.com/Eful97/Pictorium) for its filler banner.
 
 <!-- stats:start -->
 | | |
 |---|---:|
 | Anime | 261 |
-| Episodi classificati | 17,831 |
+| Episodes classified | 17,831 |
 | Filler | 2,655 (14.9%) |
 | Mixed canon/filler | 889 (5.0%) |
-| **Copertura** | **100.0%** |
+| **Coverage** | **100.0%** |
 <!-- stats:end -->
 
-Elenco completo: [SUPPORTED.md](SUPPORTED.md). Dati best-effort, non autorevoli.
+Full list: [SUPPORTED.md](SUPPORTED.md). Best-effort data, not authoritative.
 
-## Uso
+## Usage
 
-`anime-filler-own-map.json` è lo snapshot letto da Pictorium (aggiornato ogni 24 ore;
-`PICTORIUM_FILLER_OWN_URL=off` lo disabilita). Tienilo separato dallo snapshot CC BY 4.0
-di Pictorium, senza unirli.
+`anime-filler-own-map.json` is the snapshot Pictorium reads (refreshed every 24 hours;
+`PICTORIUM_FILLER_OWN_URL=off` disables that). Keep it separate from Pictorium's
+CC BY 4.0 snapshot and never merge the two.
 
-## Contribuire
+## Contributing
 
-Modifica solo `titles/<slug>.json`, poi:
+Edit only `titles/<slug>.json`, then:
 
 ```bash
 node build-db.mjs && node to-pictorium-snapshot.mjs && node readme-stats.mjs
 node build-db.mjs --check && node validate-db.mjs db.json && node --test
 ```
 
-Dettagli: [schema.md](schema.md), [CONTRIBUTING.md](CONTRIBUTING.md).
+Details: [schema.md](schema.md), [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Licenza
+## License
 
-**CC BY-SA 4.0** ([LICENSE](LICENSE), [NOTICE](NOTICE)). Riutilizzabile citando la fonte:
-[pictorium-anime-filler](https://github.com/Eful97/pictorium-anime-filler), indicando le modifiche.
+**CC BY-SA 4.0** ([LICENSE](LICENSE), [NOTICE](NOTICE)). Free to reuse, but you must
+credit the source — [pictorium-anime-filler](https://github.com/Eful97/pictorium-anime-filler) —
+link the license, and state any changes you made.
