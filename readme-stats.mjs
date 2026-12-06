@@ -6,7 +6,7 @@ const START = "<!-- stats:start -->";
 const END = "<!-- stats:end -->";
 const db = JSON.parse(readFileSync("db.json", "utf8"));
 
-const count = { canon: 0, filler: 0, mixed: 0 };
+const count = { canon: 0, filler: 0, mixed: 0, recap: 0 };
 let labeled = 0;
 let expected = 0;
 for (const t of db.titles) {
@@ -15,7 +15,7 @@ for (const t of db.titles) {
   labeled += Math.min(nums.size, t.totalEpisodes);
   expected += t.totalEpisodes;
 }
-const total = count.canon + count.filler + count.mixed;
+const total = count.canon + count.filler + count.mixed + count.recap;
 const pct = (n, d) => `${((n / d) * 100).toFixed(1)}%`;
 const n = (x) => x.toLocaleString("en-US");
 
@@ -26,6 +26,7 @@ const block = `${START}
 | Episodes classified | ${n(total)} |
 | Filler | ${n(count.filler)} (${pct(count.filler, total)}) |
 | Mixed canon/filler | ${n(count.mixed)} (${pct(count.mixed, total)}) |
+| Recap | ${n(count.recap)} (${pct(count.recap, total)}) |
 | **Coverage** | **${pct(labeled, expected)}** |
 ${END}`;
 

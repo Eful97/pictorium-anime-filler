@@ -3,7 +3,7 @@
   "title": "JoJo's Bizarre Adventure",
   "malId": 14719,
   "tmdbId": 45790,
-  "totalEpisodes": 190,
+  "totalEpisodes": 202,
   "source": null,
   "sourceRevision": null,
   "episodes": [
@@ -954,6 +954,66 @@
     },
     {
       "number": 190,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 191,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 192,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 193,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 194,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 195,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 196,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 197,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 198,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 199,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 200,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 201,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 202,
       "status": "canon",
       "kind": "manga-canon"
     }

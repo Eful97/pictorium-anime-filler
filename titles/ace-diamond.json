@@ -3,7 +3,7 @@
   "title": "Ace of the Diamond",
   "malId": 18689,
   "tmdbId": 60761,
-  "totalEpisodes": 126,
+  "totalEpisodes": 200,
   "source": "anime_filler.md",
   "sourceRevision": null,
   "episodes": [
@@ -636,9 +636,379 @@
       "number": 126,
       "status": "canon",
       "kind": "manga-canon"
+    },
+    {
+      "number": 127,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 128,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 129,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 130,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 131,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 132,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 133,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 134,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 135,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 136,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 137,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 138,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 139,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 140,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 141,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 142,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 143,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 144,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 145,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 146,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 147,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 148,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 149,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 150,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 151,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 152,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 153,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 154,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 155,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 156,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 157,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 158,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 159,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 160,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 161,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 162,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 163,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 164,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 165,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 166,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 167,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 168,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 169,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 170,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 171,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 172,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 173,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 174,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 175,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 176,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 177,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 178,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 179,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 180,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 181,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 182,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 183,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 184,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 185,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 186,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 187,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 188,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 189,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 190,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 191,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 192,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 193,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 194,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 195,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 196,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 197,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 198,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 199,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 200,
+      "status": "canon",
+      "kind": "manga-canon"
     }
   ],
-  "updatedAt": "2026-11-08T00:00:00.000Z",
+  "updatedAt": "2026-12-06T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [

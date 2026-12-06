@@ -10,8 +10,8 @@ through the generated `anime-filler-own-map.json` snapshot (see
 `to-pictorium-snapshot.mjs`); nothing here writes to the Pictorium repository,
 and the two snapshots stay separate files with separate licenses.
 
-Current status: **284 titles (261 imported from
-`anime_filler.md`, 23 user-supplied on 2026-12-06 with the flags
+Current status: **300 titles (261 imported from
+`anime_filler.md`, 39 user-supplied on 2026-12-06 with the flags
 `episodes-user-supplied`, `coarse-all-anime-canon` and `airing`), all with MAL and TMDB ids, everything `needs-review`**. Only
 anime with both ids are kept in the database. No source revision is pinned
 (`sourceRevision` is `null`) and no id is verified upstream.
@@ -42,9 +42,9 @@ cross-check only.
 
 | Field | Type | Required value |
 |---|---|---|
-| `schemaVersion` | integer | `1` |
+| `schemaVersion` | integer | `2` |
 | `kind` | string | `"pictorium-own-filler-db"` |
-| `statusCodes` | string[] | exactly `["canon", "filler", "mixed"]` |
+| `statusCodes` | string[] | exactly `["canon", "filler", "mixed", "recap"]` |
 | `sources` | array | Source descriptors; currently `anime_filler.md` (markdown) |
 | `licenseBoundary.ownDb` | string | `"CC BY-SA 4.0"` |
 | `licenseBoundary.existingSnapshot` | string | `"CC BY 4.0 (separate)"` |
@@ -79,8 +79,8 @@ cross-check only.
 | Field | Type | Notes |
 |---|---|---|
 | `number` | integer | Absolute episode number. Strict rows are 1-based (`1..totalEpisodes`); flagged raw rows preserve the source number verbatim (may be 0 or outside the declared total). |
-| `status` | string | `canon`, `filler`, or `mixed` — the schema v1 classification. |
-| `kind` | string | Informational source split: `manga-canon`, `anime-canon`, `mixed`, or `filler`. Never used as the classification code. |
+| `status` | string | `canon`, `filler`, `mixed` or `recap` — the schema v2 classification. |
+| `kind` | string | Source split: `manga-canon`, `anime-canon`, `light-novel-canon`, `manhwa-canon`, `mixed`, `filler` or `recap`. Never the classification code; the snapshot maps `canon` + kind to `manga`/`anime`/`lightnovel`/`manhwa`. |
 
 `status` vocabulary for schema v1:
 
@@ -88,6 +88,10 @@ cross-check only.
   "Anime Canon".
 - `filler`
 - `mixed` — Mixed Canon/Filler.
+- `recap` — summary episode with no new content (not filler).
+
+Pictorium snapshot (`anime-filler-own-map.json`, `schemaVersion: 3`) codes, in this exact order:
+`manga`, `anime`, `filler`, `mixed`, `recap`, `lightnovel`, `manhwa`.
 
 `kind` preserves the `anime_filler.md` split (notably `anime-canon`) as
 metadata; do not emit `anime` as an episode `status`. Do not substitute `kind`
@@ -106,7 +110,7 @@ rule applies.
 1. `meta.kind`, `meta.schemaVersion`, `meta.statusCodes` are exact.
 2. Both contamination flags are `false`, in `meta` and in every
    `provenance.contamination`.
-3. `titles` has exactly **284** entries (the current baseline; bump the
+3. `titles` has exactly **300** entries (the current baseline; bump the
    validator constant deliberately if the dataset grows).
 4. Slugs are unique; non-null MAL/TMDB ids are unique.
 5. `episodes: []` is valid for any `totalEpisodes`.
