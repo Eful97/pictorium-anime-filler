@@ -1,6 +1,6 @@
 # Supported anime
 
-261 anime with MAL and TMDB ids. All are emitted in the Pictorium snapshot.
+284 anime with MAL and TMDB ids. All are emitted in the Pictorium snapshot.
 
 | Title | Episodes | MAL | TMDB | Snapshot |
 |---|---:|---:|---:|:---:|
@@ -19,6 +19,7 @@
 | Assassination Classroom (Ansatsu Kyoushitsu) | 47 | 24833 | 62110 | yes |
 | Attack on Titan (Shingeki no Kyojin) | 89 | 16498 | 1429 | yes |
 | Attack on Titan: Junior High | 12 | 31374 | 63510 | yes |
+| Bakuman | 75 | 7674 | 36041 | yes |
 | Beastars | 48 | 39195 | 90937 | yes |
 | Beelzebub | 60 | 9513 | 38603 | yes |
 | Berserk (2016) | 24 | 32379 | 66053 | yes |
@@ -35,12 +36,15 @@
 | Blue Exorcist (Ao no Exorcist) | 73 | 9919 | 38464 | yes |
 | BLUE LOCK | 38 | 49596 | 131041 | yes |
 | Bobobo-bo Bo-bobo | 76 | 1050 | 35236 | yes |
+| Bocchi the Rock! | 12 | 47917 | 119100 | yes |
 | Boruto: Naruto Next Generations | 293 | 34566 | 70881 | yes |
 | BTOOOM! | 12 | 14345 | 45125 | yes |
 | Bungo Stray Dogs | 61 | 31478 | 65931 | yes |
 | BURN THE WITCH | 3 | 41468 | 110911 | yes |
 | Buso Renkin | 26 | 1536 | 31575 | yes |
 | Campione! | 13 | 12293 | 46184 | yes |
+| Captain Tsubasa (1983) | 128 | 2116 | 25707 | yes |
+| Captain Tsubasa (2018) | 52 | 36934 | 77240 | yes |
 | Cardcaptor Sakura | 93 | 232 | 35790 | yes |
 | Carnival Phantasm | 12 | 10012 | 43295 | yes |
 | Chainsaw Man | 12 | 44511 | 114410 | yes |
@@ -51,6 +55,7 @@
 | Cobra: The Animation | 13 | 5032 | 35460 | yes |
 | Code Geass: Lelouch of the Rebellion | 50 | 1575 | 31724 | yes |
 | Cowboy Bebop | 27 | 1 | 30991 | yes |
+| Crayon Shin-chan | 1375 | 966 | 30623 | yes |
 | D-Frag! | 12 | 20031 | 68634 | yes |
 | Dagashi Kashi | 24 | 31636 | 65523 | yes |
 | DAN DA DAN | 24 | 57334 | 240411 | yes |
@@ -59,6 +64,7 @@
 | Deadman Wonderland | 12 | 6880 | 42503 | yes |
 | Death Note | 37 | 1535 | 13916 | yes |
 | Death Parade | 12 | 28223 | 61901 | yes |
+| Delicious in Dungeon | 24 | 52701 | 207784 | yes |
 | Demon Slayer: Kimetsu no Yaiba | 63 | 38000 | 85937 | yes |
 | Den-noh Coil | 26 | 2164 | 13265 | yes |
 | Detective Conan | 1222 | 235 | 30983 | yes |
@@ -67,10 +73,13 @@
 | Digimon Adventure | 54 | 552 | 31654 | yes |
 | Digimon Adventure: | 67 | 41074 | 98034 | yes |
 | DON'T TOY WITH ME, MISS NAGATORO (Ijiranaide, Nagatoro-san) | 24 | 42361 | 105556 | yes |
+| Doraemon (2005) | 758 | 8687 | 65733 | yes |
 | Dorohedoro | 23 | 38668 | 94404 | yes |
 | Dororo (2019) | 24 | 37520 | 83100 | yes |
 | Dr. STONE | 94 | 38691 | 86031 | yes |
 | Dragon Ball | 153 | 223 | 12609 | yes |
+| Dragon Ball Daima | 20 | 56894 | 236994 | yes |
+| Dragon Ball GT | 64 | 225 | 12697 | yes |
 | Dragon Ball Super | 131 | 30694 | 62715 | yes |
 | Dragon Ball Z | 291 | 813 | 12971 | yes |
 | Dragon Ball Z Kai | 167 | 6033 | 61709 | yes |
@@ -95,6 +104,7 @@
 | Fist of the North Star | 152 | 967 | 56387 | yes |
 | Food Wars! (Shokugeki no Souma) | 86 | 28171 | 62273 | yes |
 | Fractale | 11 | 9314 | 38270 | yes |
+| Frieren: Beyond Journey's End | 38 | 52991 | 209867 | yes |
 | Fruits Basket (2019) | 63 | 38680 | 85991 | yes |
 | Fruits Basket (Furuba) | 26 | 120 | 36941 | yes |
 | Full Metal Panic! | 60 | 71 | 39379 | yes |
@@ -103,6 +113,7 @@
 | Gachiakuta | 24 | 59062 | 256721 | yes |
 | GANGSTA. | 12 | 25183 | 66390 | yes |
 | Ghost In the Shell: Stand Alone Complex | 53 | 467 | 1095 | yes |
+| Gintama | 367 | 918 | 57041 | yes |
 | Girlfriend, Girlfriend (Kanojo mo Kanojo) | 24 | 43969 | 113137 | yes |
 | Girls' Last Tour (Shoujo Shuumatsu Ryokou) | 12 | 35838 | 74185 | yes |
 | Goblin Slayer | 24 | 37349 | 82591 | yes |
@@ -130,11 +141,13 @@
 | Inuyashiki Last Hero | 11 | 34542 | 73946 | yes |
 | Is It Wrong to Try to Pick Up Girls in a Dungeon? (Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka) | 74 | 28121 | 62745 | yes |
 | Is It Wrong to Try to Pick Up Girls In a Dungeon? On the Side: Sword Oratoria | 12 | 32887 | 70590 | yes |
+| JoJo's Bizarre Adventure | 190 | 14719 | 45790 | yes |
 | JUJUTSU KAISEN | 59 | 40748 | 95479 | yes |
 | K (K Project) | 26 | 14467 | 45799 | yes |
 | Kabaneri of the Iron Fortress | 12 | 28623 | 65945 | yes |
 | Kaguya-sama: Love is War | 41 | 37999 | 83121 | yes |
 | Kaiju No. 8 (Kaijuu 8-gou) | 23 | 52588 | 207468 | yes |
+| Kaiketsu Zorori | 224 | 3638 | 45535 | yes |
 | Kamisama Kiss (Kamisama Hajimemashita) | 30 | 14713 | 62741 | yes |
 | KenIchi: The Mightiest Disciple | 50 | 1559 | 37585 | yes |
 | KILL la KILL | 25 | 18679 | 60728 | yes |
@@ -150,16 +163,19 @@
 | Made in Abyss | 25 | 34599 | 72636 | yes |
 | Magi | 50 | 14513 | 60654 | yes |
 | Magi: Adventure of Sinbad | 13 | 31741 | 66870 | yes |
+| Magic Kaito 1412 | 24 | 25517 | 68573 | yes |
 | Maid-Sama! (Kaichou wa maid sama) | 26 | 7054 | 65648 | yes |
 | Maken-ki! Battling Venus (Maken-ki!) | 22 | 9936 | 60732 | yes |
 | Masamune-kun's Revenge (Masamune-kun no Revenge) | 24 | 33487 | 69295 | yes |
 | MASHLE: MAGIC AND MUSCLES | 25 | 52211 | 204832 | yes |
+| Medaka Box | 24 | 11761 | 45858 | yes |
 | MF Ghost | 37 | 50695 | 154526 | yes |
 | Michiko & Hatchin | 22 | 4087 | 21311 | yes |
 | Miss Kobayashi's Dragon Maid | 25 | 33206 | 69291 | yes |
 | Mob Psycho 100 | 37 | 32182 | 67075 | yes |
 | Mobile Suit Gundam (Kidou Senshi Gundam) | 43 | 80 | 21731 | yes |
 | Monster | 74 | 19 | 30981 | yes |
+| Mushoku Tensei: Jobless Reincarnation | 62 | 39535 | 94664 | yes |
 | My Dress-Up Darling (Sono Bisque Doll wa Koi wo Suru) | 24 | 48736 | 123249 | yes |
 | My Hero Academia (Boku no Hero Academia) | 170 | 31964 | 65930 | yes |
 | My Hero Academia: Vigilantes (Vigilante: Boku no Hero Academia Illegals) | 26 | 60593 | 280110 | yes |
@@ -176,6 +192,7 @@
 | One Piece | 1180 | 21 | 37854 | yes |
 | One-Punch Man | 36 | 30276 | 63926 | yes |
 | Orange | 13 | 32729 | 66958 | yes |
+| Oshi no Ko | 35 | 52034 | 203737 | yes |
 | Ouran High School Host Club | 26 | 853 | 1043 | yes |
 | Outlaw Star | 26 | 400 | 35106 | yes |
 | Overlord | 52 | 29803 | 64196 | yes |
@@ -203,6 +220,7 @@
 | Sailor Moon (Bishoujo Senshi Sailor Moon) | 200 | 530 | 3570 | yes |
 | Sailor Moon Crystal | 39 | 14751 | 61339 | yes |
 | Saint Seiya | 114 | 1254 | 42444 | yes |
+| Sakamoto Days | 22 | 58939 | 207332 | yes |
 | School Rumble | 52 | 24 | 31665 | yes |
 | Seraph of the End: Vampire Reign (Owari no Seraph) | 25 | 26243 | 62255 | yes |
 | Serial Experiments Lain | 13 | 339 | 1087 | yes |
@@ -213,6 +231,8 @@
 | Silver Spoon | 22 | 16918 | 58237 | yes |
 | SKET Dance | 77 | 9863 | 42419 | yes |
 | Skip Beat! | 25 | 4722 | 46669 | yes |
+| Slam Dunk | 101 | 170 | 42573 | yes |
+| Solo Leveling | 25 | 52299 | 127532 | yes |
 | Soul Eater | 51 | 3588 | 37305 | yes |
 | Soul Eater Not! | 12 | 21507 | 60871 | yes |
 | Soul Hunter (Hoshin Engi) | 26 | 1108 | 27067 | yes |
@@ -227,6 +247,7 @@
 | Terror in Resonance (Zankyou no Terror) | 11 | 23283 | 61421 | yes |
 | That Time I Got Reincarnated as a Slime (Tensei shitara Slime Datta Ken) | 96 | 37430 | 82684 | yes |
 | The Ancient Magus' Bride (Mahoutsukai no Yome) | 48 | 35062 | 73833 | yes |
+| The Apothecary Diaries | 58 | 54492 | 220542 | yes |
 | The Asterisk War (Gakusen no Asterisk) | 24 | 30544 | 64671 | yes |
 | The Devil Is a Part-Timer! (Hataraku Maou-Sama!) | 37 | 15809 | 45997 | yes |
 | The Familiar Of Zero (Zero No Tsukaima) | 49 | 1195 | 35753 | yes |
@@ -245,6 +266,8 @@
 | Tokyo Ghoul | 48 | 22319 | 61374 | yes |
 | Tokyo Revengers | 59 | 42249 | 105009 | yes |
 | Toradora! | 25 | 4224 | 42916 | yes |
+| Toriko | 147 | 10033 | 38251 | yes |
+| Tower of God | 39 | 40221 | 97860 | yes |
 | Trigun | 26 | 6 | 26453 | yes |
 | Tsugumomo | 24 | 34019 | 71000 | yes |
 | Undead Unluck | 24 | 52741 | 209077 | yes |

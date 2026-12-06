@@ -1,0 +1,6906 @@
+{
+  "slug": "crayon-shin-chan",
+  "title": "Crayon Shin-chan",
+  "malId": 966,
+  "tmdbId": 30623,
+  "totalEpisodes": 1375,
+  "source": null,
+  "sourceRevision": null,
+  "episodes": [
+    {
+      "number": 1,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 2,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 3,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 4,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 5,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 6,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 7,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 8,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 9,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 10,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 11,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 12,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 13,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 14,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 15,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 16,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 17,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 18,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 19,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 20,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 21,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 22,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 23,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 24,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 25,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 26,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 27,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 28,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 29,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 30,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 31,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 32,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 33,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 34,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 35,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 36,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 37,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 38,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 39,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 40,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 41,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 42,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 43,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 44,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 45,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 46,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 47,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 48,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 49,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 50,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 51,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 52,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 53,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 54,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 55,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 56,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 57,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 58,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 59,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 60,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 61,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 62,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 63,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 64,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 65,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 66,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 67,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 68,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 69,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 70,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 71,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 72,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 73,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 74,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 75,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 76,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 77,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 78,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 79,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 80,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 81,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 82,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 83,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 84,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 85,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 86,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 87,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 88,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 89,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 90,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 91,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 92,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 93,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 94,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 95,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 96,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 97,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 98,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 99,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 100,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 101,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 102,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 103,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 104,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 105,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 106,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 107,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 108,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 109,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 110,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 111,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 112,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 113,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 114,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 115,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 116,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 117,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 118,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 119,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 120,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 121,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 122,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 123,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 124,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 125,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 126,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 127,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 128,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 129,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 130,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 131,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 132,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 133,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 134,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 135,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 136,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 137,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 138,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 139,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 140,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 141,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 142,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 143,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 144,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 145,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 146,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 147,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 148,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 149,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 150,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 151,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 152,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 153,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 154,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 155,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 156,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 157,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 158,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 159,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 160,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 161,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 162,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 163,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 164,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 165,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 166,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 167,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 168,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 169,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 170,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 171,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 172,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 173,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 174,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 175,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 176,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 177,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 178,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 179,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 180,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 181,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 182,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 183,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 184,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 185,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 186,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 187,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 188,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 189,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 190,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 191,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 192,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 193,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 194,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 195,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 196,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 197,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 198,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 199,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 200,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 201,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 202,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 203,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 204,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 205,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 206,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 207,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 208,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 209,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 210,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 211,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 212,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 213,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 214,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 215,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 216,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 217,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 218,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 219,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 220,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 221,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 222,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 223,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 224,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 225,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 226,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 227,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 228,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 229,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 230,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 231,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 232,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 233,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 234,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 235,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 236,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 237,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 238,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 239,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 240,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 241,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 242,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 243,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 244,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 245,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 246,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 247,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 248,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 249,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 250,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 251,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 252,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 253,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 254,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 255,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 256,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 257,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 258,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 259,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 260,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 261,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 262,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 263,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 264,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 265,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 266,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 267,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 268,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 269,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 270,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 271,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 272,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 273,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 274,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 275,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 276,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 277,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 278,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 279,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 280,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 281,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 282,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 283,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 284,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 285,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 286,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 287,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 288,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 289,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 290,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 291,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 292,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 293,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 294,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 295,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 296,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 297,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 298,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 299,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 300,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 301,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 302,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 303,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 304,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 305,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 306,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 307,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 308,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 309,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 310,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 311,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 312,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 313,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 314,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 315,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 316,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 317,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 318,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 319,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 320,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 321,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 322,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 323,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 324,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 325,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 326,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 327,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 328,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 329,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 330,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 331,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 332,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 333,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 334,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 335,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 336,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 337,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 338,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 339,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 340,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 341,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 342,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 343,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 344,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 345,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 346,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 347,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 348,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 349,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 350,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 351,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 352,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 353,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 354,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 355,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 356,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 357,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 358,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 359,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 360,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 361,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 362,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 363,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 364,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 365,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 366,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 367,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 368,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 369,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 370,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 371,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 372,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 373,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 374,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 375,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 376,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 377,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 378,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 379,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 380,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 381,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 382,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 383,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 384,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 385,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 386,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 387,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 388,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 389,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 390,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 391,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 392,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 393,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 394,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 395,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 396,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 397,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 398,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 399,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 400,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 401,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 402,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 403,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 404,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 405,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 406,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 407,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 408,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 409,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 410,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 411,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 412,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 413,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 414,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 415,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 416,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 417,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 418,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 419,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 420,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 421,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 422,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 423,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 424,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 425,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 426,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 427,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 428,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 429,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 430,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 431,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 432,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 433,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 434,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 435,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 436,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 437,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 438,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 439,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 440,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 441,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 442,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 443,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 444,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 445,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 446,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 447,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 448,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 449,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 450,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 451,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 452,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 453,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 454,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 455,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 456,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 457,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 458,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 459,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 460,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 461,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 462,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 463,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 464,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 465,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 466,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 467,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 468,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 469,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 470,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 471,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 472,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 473,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 474,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 475,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 476,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 477,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 478,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 479,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 480,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 481,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 482,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 483,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 484,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 485,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 486,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 487,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 488,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 489,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 490,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 491,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 492,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 493,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 494,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 495,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 496,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 497,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 498,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 499,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 500,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 501,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 502,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 503,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 504,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 505,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 506,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 507,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 508,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 509,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 510,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 511,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 512,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 513,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 514,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 515,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 516,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 517,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 518,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 519,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 520,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 521,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 522,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 523,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 524,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 525,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 526,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 527,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 528,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 529,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 530,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 531,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 532,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 533,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 534,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 535,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 536,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 537,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 538,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 539,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 540,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 541,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 542,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 543,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 544,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 545,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 546,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 547,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 548,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 549,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 550,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 551,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 552,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 553,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 554,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 555,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 556,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 557,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 558,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 559,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 560,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 561,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 562,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 563,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 564,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 565,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 566,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 567,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 568,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 569,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 570,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 571,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 572,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 573,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 574,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 575,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 576,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 577,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 578,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 579,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 580,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 581,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 582,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 583,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 584,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 585,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 586,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 587,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 588,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 589,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 590,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 591,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 592,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 593,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 594,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 595,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 596,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 597,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 598,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 599,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 600,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 601,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 602,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 603,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 604,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 605,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 606,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 607,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 608,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 609,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 610,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 611,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 612,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 613,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 614,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 615,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 616,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 617,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 618,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 619,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 620,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 621,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 622,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 623,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 624,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 625,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 626,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 627,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 628,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 629,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 630,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 631,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 632,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 633,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 634,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 635,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 636,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 637,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 638,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 639,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 640,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 641,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 642,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 643,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 644,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 645,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 646,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 647,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 648,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 649,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 650,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 651,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 652,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 653,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 654,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 655,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 656,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 657,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 658,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 659,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 660,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 661,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 662,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 663,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 664,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 665,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 666,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 667,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 668,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 669,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 670,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 671,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 672,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 673,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 674,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 675,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 676,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 677,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 678,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 679,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 680,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 681,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 682,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 683,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 684,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 685,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 686,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 687,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 688,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 689,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 690,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 691,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 692,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 693,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 694,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 695,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 696,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 697,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 698,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 699,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 700,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 701,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 702,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 703,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 704,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 705,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 706,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 707,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 708,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 709,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 710,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 711,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 712,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 713,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 714,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 715,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 716,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 717,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 718,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 719,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 720,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 721,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 722,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 723,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 724,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 725,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 726,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 727,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 728,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 729,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 730,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 731,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 732,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 733,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 734,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 735,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 736,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 737,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 738,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 739,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 740,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 741,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 742,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 743,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 744,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 745,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 746,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 747,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 748,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 749,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 750,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 751,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 752,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 753,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 754,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 755,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 756,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 757,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 758,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 759,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 760,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 761,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 762,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 763,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 764,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 765,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 766,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 767,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 768,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 769,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 770,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 771,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 772,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 773,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 774,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 775,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 776,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 777,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 778,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 779,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 780,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 781,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 782,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 783,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 784,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 785,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 786,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 787,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 788,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 789,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 790,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 791,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 792,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 793,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 794,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 795,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 796,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 797,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 798,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 799,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 800,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 801,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 802,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 803,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 804,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 805,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 806,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 807,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 808,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 809,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 810,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 811,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 812,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 813,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 814,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 815,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 816,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 817,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 818,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 819,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 820,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 821,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 822,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 823,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 824,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 825,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 826,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 827,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 828,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 829,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 830,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 831,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 832,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 833,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 834,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 835,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 836,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 837,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 838,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 839,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 840,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 841,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 842,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 843,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 844,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 845,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 846,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 847,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 848,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 849,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 850,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 851,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 852,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 853,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 854,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 855,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 856,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 857,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 858,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 859,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 860,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 861,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 862,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 863,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 864,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 865,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 866,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 867,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 868,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 869,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 870,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 871,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 872,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 873,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 874,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 875,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 876,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 877,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 878,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 879,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 880,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 881,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 882,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 883,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 884,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 885,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 886,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 887,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 888,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 889,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 890,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 891,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 892,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 893,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 894,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 895,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 896,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 897,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 898,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 899,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 900,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 901,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 902,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 903,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 904,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 905,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 906,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 907,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 908,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 909,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 910,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 911,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 912,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 913,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 914,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 915,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 916,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 917,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 918,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 919,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 920,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 921,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 922,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 923,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 924,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 925,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 926,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 927,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 928,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 929,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 930,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 931,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 932,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 933,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 934,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 935,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 936,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 937,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 938,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 939,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 940,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 941,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 942,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 943,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 944,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 945,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 946,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 947,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 948,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 949,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 950,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 951,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 952,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 953,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 954,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 955,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 956,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 957,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 958,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 959,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 960,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 961,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 962,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 963,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 964,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 965,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 966,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 967,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 968,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 969,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 970,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 971,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 972,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 973,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 974,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 975,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 976,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 977,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 978,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 979,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 980,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 981,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 982,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 983,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 984,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 985,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 986,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 987,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 988,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 989,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 990,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 991,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 992,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 993,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 994,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 995,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 996,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 997,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 998,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 999,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1000,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1001,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1002,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1003,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1004,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1005,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1006,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1007,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1008,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1009,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1010,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1011,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1012,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1013,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1014,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1015,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1016,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1017,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1018,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1019,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1020,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1021,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1022,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1023,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1024,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1025,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1026,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1027,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1028,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1029,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1030,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1031,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1032,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1033,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1034,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1035,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1036,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1037,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1038,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1039,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1040,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1041,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1042,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1043,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1044,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1045,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1046,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1047,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1048,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1049,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1050,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1051,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1052,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1053,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1054,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1055,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1056,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1057,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1058,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1059,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1060,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1061,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1062,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1063,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1064,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1065,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1066,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1067,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1068,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1069,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1070,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1071,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1072,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1073,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1074,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1075,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1076,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1077,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1078,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1079,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1080,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1081,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1082,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1083,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1084,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1085,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1086,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1087,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1088,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1089,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1090,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1091,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1092,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1093,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1094,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1095,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1096,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1097,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1098,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1099,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1100,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1101,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1102,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1103,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1104,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1105,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1106,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1107,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1108,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1109,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1110,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1111,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1112,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1113,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1114,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1115,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1116,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1117,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1118,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1119,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1120,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1121,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1122,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1123,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1124,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1125,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1126,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1127,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1128,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1129,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1130,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1131,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1132,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1133,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1134,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1135,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1136,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1137,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1138,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1139,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1140,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1141,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1142,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1143,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1144,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1145,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1146,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1147,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1148,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1149,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1150,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1151,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1152,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1153,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1154,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1155,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1156,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1157,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1158,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1159,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1160,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1161,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1162,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1163,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1164,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1165,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1166,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1167,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1168,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1169,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1170,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1171,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1172,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1173,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1174,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1175,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1176,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1177,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1178,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1179,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1180,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1181,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1182,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1183,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1184,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1185,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1186,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1187,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1188,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1189,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1190,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1191,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1192,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1193,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1194,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1195,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1196,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1197,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1198,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1199,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1200,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1201,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1202,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1203,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1204,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1205,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1206,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1207,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1208,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1209,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1210,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1211,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1212,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1213,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1214,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1215,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1216,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1217,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1218,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1219,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1220,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1221,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1222,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1223,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1224,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1225,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1226,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1227,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1228,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1229,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1230,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1231,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1232,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1233,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1234,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1235,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1236,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1237,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1238,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1239,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1240,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1241,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1242,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1243,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1244,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1245,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1246,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1247,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1248,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1249,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1250,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1251,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1252,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1253,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1254,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1255,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1256,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1257,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1258,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1259,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1260,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1261,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1262,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1263,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1264,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1265,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1266,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1267,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1268,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1269,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1270,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1271,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1272,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1273,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1274,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1275,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1276,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1277,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1278,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1279,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1280,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1281,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1282,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1283,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1284,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1285,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1286,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1287,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1288,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1289,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1290,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1291,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1292,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1293,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1294,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1295,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1296,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1297,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1298,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1299,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1300,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1301,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1302,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1303,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1304,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1305,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1306,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1307,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1308,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1309,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1310,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1311,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1312,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1313,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1314,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1315,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1316,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1317,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1318,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1319,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1320,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1321,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1322,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1323,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1324,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1325,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1326,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1327,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1328,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1329,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1330,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1331,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1332,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1333,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1334,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1335,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1336,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1337,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1338,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1339,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1340,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1341,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1342,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1343,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1344,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1345,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1346,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1347,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1348,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1349,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1350,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1351,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1352,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1353,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1354,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1355,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1356,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1357,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1358,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1359,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1360,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1361,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1362,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1363,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1364,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1365,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1366,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1367,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1368,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1369,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1370,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1371,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1372,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1373,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1374,
+      "status": "canon",
+      "kind": "anime-canon"
+    },
+    {
+      "number": 1375,
+      "status": "canon",
+      "kind": "anime-canon"
+    }
+  ],
+  "updatedAt": "2026-12-06T00:00:00.000Z",
+  "review": {
+    "status": "needs-review",
+    "flags": [
+      "source-not-pinned",
+      "episodes-user-supplied",
+      "coarse-all-anime-canon",
+      "airing",
+      "id-from-anilist-fribb",
+      "ids-unverified-upstream"
+    ]
+  },
+  "provenance": {
+    "plannedSource": "user-supplied-2026-12-06",
+    "contamination": {
+      "aflHtml": false,
+      "skipthefillerPages": false
+    }
+  },
+  "tmdbSide": "tv"
+}

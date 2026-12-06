@@ -10,8 +10,9 @@ through the generated `anime-filler-own-map.json` snapshot (see
 `to-pictorium-snapshot.mjs`); nothing here writes to the Pictorium repository,
 and the two snapshots stay separate files with separate licenses.
 
-Current status: **261 titles, 16,023 episode rows imported from
-`anime_filler.md`, all with MAL and TMDB ids, everything `needs-review`**. Only
+Current status: **284 titles (261 imported from
+`anime_filler.md`, 23 user-supplied on 2026-12-06 with the flags
+`episodes-user-supplied`, `coarse-all-anime-canon` and `airing`), all with MAL and TMDB ids, everything `needs-review`**. Only
 anime with both ids are kept in the database. No source revision is pinned
 (`sourceRevision` is `null`) and no id is verified upstream.
 
@@ -105,7 +106,7 @@ rule applies.
 1. `meta.kind`, `meta.schemaVersion`, `meta.statusCodes` are exact.
 2. Both contamination flags are `false`, in `meta` and in every
    `provenance.contamination`.
-3. `titles` has exactly **261** entries (the current baseline; bump the
+3. `titles` has exactly **284** entries (the current baseline; bump the
    validator constant deliberately if the dataset grows).
 4. Slugs are unique; non-null MAL/TMDB ids are unique.
 5. `episodes: []` is valid for any `totalEpisodes`.
