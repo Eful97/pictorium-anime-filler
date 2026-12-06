@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * to-pictorium-snapshot.mjs — convert this own filler DB into the Pictorium
- * anime-filler snapshot format (schemaVersion 2).
+ * anime-filler snapshot format (schemaVersion 3).
  *
  * Usage:
  *   node to-pictorium-snapshot.mjs [--input db.json] [--output anime-filler-own-map.json]
@@ -12,7 +12,7 @@
  * else is skipped with a reason instead of being guessed (fail-closed).
  *
  * Output contract mirrors `scripts/build-anime-filler-map.mjs` in Pictorium:
- *   { meta: { schemaVersion: 2, statusCodes: [...], counts, ... },
+ *   { meta: { schemaVersion: 3, statusCodes: [...], counts, ... },
  *     records: [{ m, t, n, ranges: [[start, end, status]], partial }] }
  *
  * Exit codes:
@@ -25,8 +25,8 @@ import path from "node:path";
 import crypto from "node:crypto";
 import { fileURLToPath } from "node:url";
 
-export const SCHEMA_VERSION = 2;
-export const STATUS_CODES = ["manga", "anime", "filler", "mixed"];
+export const SCHEMA_VERSION = 3;
+export const STATUS_CODES = ["manga", "anime", "filler", "mixed", "recap", "lightnovel", "manhwa"];
 export const SOURCE_LICENSE = "CC BY-SA 4.0";
 export const SOURCE_LICENSE_URL = "https://creativecommons.org/licenses/by-sa/4.0/";
 export const SOURCE_URL = "https://github.com/Eful97/pictorium-anime-filler";
@@ -44,12 +44,14 @@ function isPositiveInteger(value) {
 /** Map one db episode row to a Pictorium status code, or null when ambiguous. */
 export function mapEpisodeStatus(episode) {
   if (!isPlainObject(episode)) return null;
-  if (episode.status === "filler" || episode.status === "mixed") {
+  if (episode.status === "filler" || episode.status === "mixed" || episode.status === "recap") {
     return episode.status;
   }
   if (episode.status === "canon") {
     if (episode.kind === "manga-canon") return "manga";
     if (episode.kind === "anime-canon") return "anime";
+    if (episode.kind === "light-novel-canon") return "lightnovel";
+    if (episode.kind === "manhwa-canon") return "manhwa";
   }
   return null;
 }
@@ -192,6 +194,9 @@ export function buildSnapshot(db, { generatedAt = new Date().toISOString(), inpu
     anime: 0,
     filler: 0,
     mixed: 0,
+    recap: 0,
+    lightnovel: 0,
+    manhwa: 0,
     partial: 0,
     ranges: 0,
     tmdbTargets: new Set(records.map((record) => record.t)).size,
@@ -217,7 +222,8 @@ export function buildSnapshot(db, { generatedAt = new Date().toISOString(), inpu
     `Anime filler classification data from the "pictorium-anime-filler" own database ` +
     `(${SOURCE_URL}), licensed under ${SOURCE_LICENSE} (${SOURCE_LICENSE_URL}). ` +
     `Changes: per-episode canon/filler/mixed rows were mapped to manga/anime/filler/mixed ` +
-    `codes (canon + manga-canon => manga, canon + anime-canon => anime), range-compressed on ` +
+    `codes (canon + manga-canon => manga, canon + anime-canon => anime, canon + light-novel-canon => ` +
+    `lightnovel, canon + manhwa-canon => manhwa, recap => recap), range-compressed on ` +
     `absolute numbering 1..n, and titles without a TMDB id or without exact 1..n coverage were ` +
     `excluded and listed in meta.skipped. This is attribution, not legal certification.`;
 
@@ -261,7 +267,7 @@ export function validateSnapshot(snapshot) {
   }
   if (!Array.isArray(records)) return [...errors, "records must be an array"];
 
-  const totals = { manga: 0, anime: 0, filler: 0, mixed: 0, episodes: 0, ranges: 0, partial: 0 };
+  const totals = { manga: 0, anime: 0, filler: 0, mixed: 0, recap: 0, lightnovel: 0, manhwa: 0, episodes: 0, ranges: 0, partial: 0 };
   const tmdb = new Set();
   for (const [index, record] of records.entries()) {
     const label = `records[${index}]`;
@@ -319,6 +325,9 @@ export function validateSnapshot(snapshot) {
     if (counts.anime !== totals.anime) errors.push(`meta.counts.anime ${counts.anime} != ${totals.anime}`);
     if (counts.filler !== totals.filler) errors.push(`meta.counts.filler ${counts.filler} != ${totals.filler}`);
     if (counts.mixed !== totals.mixed) errors.push(`meta.counts.mixed ${counts.mixed} != ${totals.mixed}`);
+    for (const code of ["recap", "lightnovel", "manhwa"]) {
+      if (counts[code] !== totals[code]) errors.push(`meta.counts.${code} ${counts[code]} != ${totals[code]}`);
+    }
     if (counts.ranges !== totals.ranges) errors.push(`meta.counts.ranges ${counts.ranges} != ${totals.ranges}`);
     if (counts.partial !== totals.partial) errors.push(`meta.counts.partial ${counts.partial} != ${totals.partial}`);
     if (counts.tmdbTargets !== tmdb.size) errors.push(`meta.counts.tmdbTargets ${counts.tmdbTargets} != ${tmdb.size}`);
@@ -370,7 +379,7 @@ function main(argv) {
   console.log(
     `OK ${path.relative(process.cwd(), outputPath)}: ${counts.records} records, ` +
       `${counts.episodes} episodes, ${counts.ranges} ranges, skipped=${counts.skipped} ` +
-      `(manga=${counts.manga} anime=${counts.anime} filler=${counts.filler} mixed=${counts.mixed})`,
+      `(manga=${counts.manga} anime=${counts.anime} filler=${counts.filler} mixed=${counts.mixed} recap=${counts.recap} lightnovel=${counts.lightnovel} manhwa=${counts.manhwa})`,
   );
 }
 

@@ -1,11 +1,12 @@
 {
   "meta": {
-    "schemaVersion": 1,
+    "schemaVersion": 2,
     "kind": "pictorium-own-filler-db",
     "statusCodes": [
       "canon",
       "filler",
-      "mixed"
+      "mixed",
+      "recap"
     ],
     "sources": [
       {

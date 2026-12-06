@@ -3,7 +3,7 @@
   "title": "Aoashi",
   "malId": 49052,
   "tmdbId": 126437,
-  "totalEpisodes": 33,
+  "totalEpisodes": 34,
   "source": "anime_filler.md",
   "sourceRevision": null,
   "episodes": [
@@ -171,9 +171,14 @@
       "number": 33,
       "status": "canon",
       "kind": "manga-canon"
+    },
+    {
+      "number": 34,
+      "status": "canon",
+      "kind": "manga-canon"
     }
   ],
-  "updatedAt": "2026-11-28T00:00:00.000Z",
+  "updatedAt": "2026-12-06T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [

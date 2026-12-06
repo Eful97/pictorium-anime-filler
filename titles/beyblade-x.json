@@ -3,7 +3,7 @@
   "title": "Beyblade X",
   "malId": 56566,
   "tmdbId": 226688,
-  "totalEpisodes": 142,
+  "totalEpisodes": 143,
   "source": "anime_filler.md",
   "sourceRevision": null,
   "episodes": [
@@ -756,9 +756,14 @@
       "number": 142,
       "status": "canon",
       "kind": "anime-canon"
+    },
+    {
+      "number": 143,
+      "status": "canon",
+      "kind": "anime-canon"
     }
   ],
-  "updatedAt": "2026-11-28T00:00:00.000Z",
+  "updatedAt": "2026-12-06T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [

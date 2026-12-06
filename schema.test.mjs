@@ -176,16 +176,16 @@ test("a wrong titles count is rejected", () => {
   const errors = errorsAfter((db) => {
     db.titles.pop();
   });
-  expectError(errors, /expected 284 entries, got 283/);
+  expectError(errors, /expected 300 entries, got 299/);
 });
 
-test("episode status must stay canon|filler|mixed (anime-canon belongs to kind)", () => {
+test("episode status must stay canon|filler|mixed|recap (anime-canon belongs to kind)", () => {
   const errors = errorsAfter((db) => {
     const title = db.titles[0];
     title.totalEpisodes = 1;
     title.episodes = [{ number: 1, status: "anime", kind: "anime-canon" }];
   });
-  expectError(errors, /status must be one of canon\|filler\|mixed/);
+  expectError(errors, /status must be one of canon\|filler\|mixed\|recap/);
 });
 
 test("verified rows require a pinned source and sourceRevision", () => {
@@ -226,7 +226,7 @@ test("CLI accepts db.json with exit code 0", () => {
   });
   assert.equal(result.status, 0, result.stderr);
   assert.match(result.stdout, /^OK /);
-  assert.match(result.stdout, /284 titles/);
+  assert.match(result.stdout, /300 titles/);
 });
 
 test("CLI reports an unreadable file as non-zero with a message", () => {
@@ -237,4 +237,13 @@ test("CLI reports an unreadable file as non-zero with a message", () => {
   });
   assert.notEqual(result.status, 0);
   assert.match(result.stderr, /INVALID INPUT: cannot read/);
+});
+
+test("snapshot maps recap, light-novel-canon and manhwa-canon to their own codes", async () => {
+  const { mapEpisodeStatus, STATUS_CODES } = await import("./to-pictorium-snapshot.mjs");
+  assert.deepEqual(STATUS_CODES, ["manga", "anime", "filler", "mixed", "recap", "lightnovel", "manhwa"]);
+  assert.equal(mapEpisodeStatus({ status: "recap", kind: "recap" }), "recap");
+  assert.equal(mapEpisodeStatus({ status: "canon", kind: "light-novel-canon" }), "lightnovel");
+  assert.equal(mapEpisodeStatus({ status: "canon", kind: "manhwa-canon" }), "manhwa");
+  assert.equal(mapEpisodeStatus({ status: "canon", kind: "manga-canon" }), "manga");
 });
