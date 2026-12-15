@@ -45,3 +45,30 @@ test("manifest hashes match content", () => {
   assert.equal(m.artifacts["db.json"].bytes, buf.length);
   assert.equal(m.counts.episodes, 1);
 });
+
+test("diff: knownThrough added changes snapshot state to partial", () => {
+  const base = t("a", Array.from({ length: 3 }, (_, i) => ep(i + 1)), { totalEpisodes: 5, tmdbSide: "tv" });
+  const [c] = diffDb(db(base), db({ ...base, knownThrough: 3 })).changed;
+  assert.deepEqual(c.knownThrough, [null, 3]);
+  assert.deepEqual(c.snapshot, ["none", "partial"]);
+});
+
+test("diff: license change is reported", () => {
+  const a = t("a", [ep(1)], { provenance: { plannedSource: "x" } });
+  const b = t("a", [ep(1)], { provenance: { plannedSource: "x", license: "CC-BY-SA-4.0" } });
+  const [c] = diffDb(db(a), db(b)).changed;
+  assert.deepEqual(c["provenance.license"], [null, "CC-BY-SA-4.0"]);
+});
+
+test("diff: title leaving the snapshot is listed", () => {
+  const a = t("a", [ep(1)], { totalEpisodes: 1 });
+  const b = t("a", [ep(1)], { totalEpisodes: 2 });
+  assert.deepEqual(diffDb(db(a), db(b)).changed[0].snapshot, ["complete", "none"]);
+});
+
+test("CLI: --max-drop without a valid number is rejected", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const r = spawnSync(process.execPath, ["manifest.mjs", "--diff", "db.json", "db.json", "--max-drop"], { encoding: "utf8" });
+  assert.equal(r.status, 2);
+  assert.match(r.stderr, /INVALID --max-drop/);
+});

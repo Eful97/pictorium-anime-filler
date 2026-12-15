@@ -13,6 +13,7 @@
  */
 import fs from "node:fs";
 import crypto from "node:crypto";
+import { convertTitle } from "./to-pictorium-snapshot.mjs";
 
 const ARTIFACTS = ["db.json", "anime-filler-own-map.json"];
 const bump = (o, k) => { o[k] = (o[k] ?? 0) + 1; };
@@ -52,6 +53,12 @@ function runs(t) {
   return out;
 }
 
+// Snapshot membership of a title: "none" (skipped), "complete" or "partial".
+function snapshotState(t) {
+  const { record } = convertTitle(t);
+  return record ? (record.partial ? "partial" : "complete") : "none";
+}
+
 export function diffDb(a, b) {
   const key = (t) => t.slug;
   const A = new Map(a.titles.map((t) => [key(t), t]));
@@ -63,7 +70,16 @@ export function diffDb(a, b) {
     const y = B.get(k);
     if (!y) continue;
     const ch = {};
-    for (const f of ["malId", "tmdbId", "totalEpisodes"]) if (x[f] !== y[f]) ch[f] = [x[f], y[f]];
+    for (const f of ["malId", "tmdbId", "totalEpisodes", "knownThrough", "sourceRevision"]) {
+      if ((x[f] ?? null) !== (y[f] ?? null)) ch[f] = [x[f] ?? null, y[f] ?? null];
+    }
+    for (const f of ["plannedSource", "license"]) {
+      if ((x.provenance?.[f] ?? null) !== (y.provenance?.[f] ?? null)) {
+        ch[`provenance.${f}`] = [x.provenance?.[f] ?? null, y.provenance?.[f] ?? null];
+      }
+    }
+    const sx0 = snapshotState(x), sy0 = snapshotState(y);
+    if (sx0 !== sy0) ch.snapshot = [sx0, sy0];
     if ((x.review?.status ?? null) !== (y.review?.status ?? null)) ch.reviewState = [x.review?.status, y.review?.status];
     if (x.source !== y.source) ch.source = [x.source, y.source];
     const rx = runs(x), ry = runs(y);
@@ -104,9 +120,15 @@ function main(argv) {
   if (i >= 0) {
     const [pa, pb] = [argv[i + 1], argv[i + 2]];
     const mi = argv.indexOf("--max-drop");
+    const maxDrop = mi >= 0 ? Number(argv[mi + 1]) : 5;
+    if (!Number.isFinite(maxDrop) || maxDrop < 0 || (mi >= 0 && argv[mi + 1] === undefined)) {
+      console.error("INVALID --max-drop: expected a non-negative number");
+      process.exitCode = 2;
+      return;
+    }
     const d = diffDb(JSON.parse(fs.readFileSync(pa, "utf8")), JSON.parse(fs.readFileSync(pb, "utf8")));
     console.log(formatDiff(d));
-    const bad = regressions(d, mi >= 0 ? Number(argv[mi + 1]) : 5);
+    const bad = regressions(d, maxDrop);
     if (bad.length) { console.error(`REGRESSION: ${bad.join("; ")}`); process.exitCode = 1; }
     return;
   }
