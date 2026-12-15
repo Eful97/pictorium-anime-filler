@@ -72,3 +72,20 @@ test("CLI: --max-drop without a valid number is rejected", async () => {
   assert.equal(r.status, 2);
   assert.match(r.stderr, /INVALID --max-drop/);
 });
+
+test("CLI: --fail-on-removed flags a removed title even under the drop threshold", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const fs = await import("node:fs");
+  const os = await import("node:os");
+  const path = await import("node:path");
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "mf-"));
+  const real = JSON.parse(fs.readFileSync("db.json", "utf8"));
+  const a = path.join(dir, "a.json"), b = path.join(dir, "b.json");
+  fs.writeFileSync(a, JSON.stringify(real));
+  fs.writeFileSync(b, JSON.stringify({ ...real, titles: real.titles.slice(1) }));
+  const run = (...x) => spawnSync(process.execPath, ["manifest.mjs", "--diff", a, b, ...x], { encoding: "utf8" });
+  assert.equal(run("--max-drop", "5").status, 0);
+  const r = run("--max-drop", "5", "--fail-on-removed");
+  assert.equal(r.status, 1);
+  assert.match(r.stderr, /titles removed/);
+});
