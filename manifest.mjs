@@ -1,0 +1,127 @@
+#!/usr/bin/env node
+/**
+ * manifest.mjs — deterministic manifest of generated artifacts + db diff report.
+ *
+ *   node manifest.mjs                 write manifest.json
+ *   node manifest.mjs --check         fail when manifest.json is stale
+ *   node manifest.mjs --diff A.json B.json [--max-drop 5]
+ *                                     report differences between two db.json
+ *                                     files; exit 1 if titles or episodes drop
+ *                                     by more than --max-drop percent (default 5)
+ *
+ * No timestamps: output depends only on file contents.
+ */
+import fs from "node:fs";
+import crypto from "node:crypto";
+
+const ARTIFACTS = ["db.json", "anime-filler-own-map.json"];
+const bump = (o, k) => { o[k] = (o[k] ?? 0) + 1; };
+
+export function summarize(db) {
+  const c = { titles: db.titles.length, episodes: 0, byStatus: {}, byKind: {}, byReviewState: {}, bySource: {} };
+  for (const t of db.titles) {
+    bump(c.byReviewState, t.review?.status ?? "none");
+    bump(c.bySource, t.source ?? "none");
+    for (const e of t.episodes) {
+      c.episodes++;
+      bump(c.byStatus, e.status);
+      bump(c.byKind, e.kind ?? "none");
+    }
+  }
+  return c;
+}
+
+export function buildManifest(files) {
+  const artifacts = {};
+  for (const [name, buf] of Object.entries(files)) {
+    artifacts[name] = { bytes: buf.length, sha256: crypto.createHash("sha256").update(buf).digest("hex") };
+  }
+  const db = JSON.parse(files["db.json"].toString("utf8"));
+  return { schemaVersion: 1, counts: summarize(db), artifacts };
+}
+
+// Contiguous [start, end, "status/kind"] runs of one title's episodes.
+function runs(t) {
+  const out = [];
+  for (const e of [...t.episodes].sort((a, b) => a.number - b.number)) {
+    const s = `${e.status}/${e.kind ?? "-"}`;
+    const last = out[out.length - 1];
+    if (last && last[2] === s && last[1] === e.number - 1) last[1] = e.number;
+    else out.push([e.number, e.number, s]);
+  }
+  return out;
+}
+
+export function diffDb(a, b) {
+  const key = (t) => t.slug;
+  const A = new Map(a.titles.map((t) => [key(t), t]));
+  const B = new Map(b.titles.map((t) => [key(t), t]));
+  const r = { added: [], removed: [], changed: [], counts: { before: summarize(a), after: summarize(b) } };
+  for (const k of B.keys()) if (!A.has(k)) r.added.push(k);
+  for (const k of A.keys()) if (!B.has(k)) r.removed.push(k);
+  for (const [k, x] of A) {
+    const y = B.get(k);
+    if (!y) continue;
+    const ch = {};
+    for (const f of ["malId", "tmdbId", "totalEpisodes"]) if (x[f] !== y[f]) ch[f] = [x[f], y[f]];
+    if ((x.review?.status ?? null) !== (y.review?.status ?? null)) ch.reviewState = [x.review?.status, y.review?.status];
+    if (x.source !== y.source) ch.source = [x.source, y.source];
+    const rx = runs(x), ry = runs(y);
+    const sx = new Set(rx.map(String)), sy = new Set(ry.map(String));
+    const gone = rx.filter((v) => !sy.has(String(v))), came = ry.filter((v) => !sx.has(String(v)));
+    if (gone.length || came.length) ch.ranges = { removed: gone, added: came };
+    if (Object.keys(ch).length) r.changed.push({ slug: k, ...ch });
+  }
+  return r;
+}
+
+export function regressions(d, maxDropPct = 5) {
+  const { before, after } = d.counts;
+  const out = [];
+  for (const f of ["titles", "episodes"]) {
+    const drop = before[f] ? ((before[f] - after[f]) / before[f]) * 100 : 0;
+    if (drop > maxDropPct) out.push(`${f} dropped ${drop.toFixed(1)}% (${before[f]} -> ${after[f]})`);
+  }
+  return out;
+}
+
+function formatDiff(d) {
+  const L = [];
+  const { before, after } = d.counts;
+  L.push(`titles ${before.titles} -> ${after.titles}, episodes ${before.episodes} -> ${after.episodes}`);
+  for (const s of new Set([...Object.keys(before.byStatus), ...Object.keys(after.byStatus)])) {
+    const x = before.byStatus[s] ?? 0, y = after.byStatus[s] ?? 0;
+    if (x !== y) L.push(`  status ${s}: ${x} -> ${y}`);
+  }
+  if (d.added.length) L.push(`added: ${d.added.join(", ")}`);
+  if (d.removed.length) L.push(`removed: ${d.removed.join(", ")}`);
+  for (const c of d.changed) L.push(`changed ${c.slug}: ${JSON.stringify({ ...c, slug: undefined })}`);
+  return L.join("\n");
+}
+
+function main(argv) {
+  const i = argv.indexOf("--diff");
+  if (i >= 0) {
+    const [pa, pb] = [argv[i + 1], argv[i + 2]];
+    const mi = argv.indexOf("--max-drop");
+    const d = diffDb(JSON.parse(fs.readFileSync(pa, "utf8")), JSON.parse(fs.readFileSync(pb, "utf8")));
+    console.log(formatDiff(d));
+    const bad = regressions(d, mi >= 0 ? Number(argv[mi + 1]) : 5);
+    if (bad.length) { console.error(`REGRESSION: ${bad.join("; ")}`); process.exitCode = 1; }
+    return;
+  }
+  const files = Object.fromEntries(ARTIFACTS.map((n) => [n, fs.readFileSync(n)]));
+  const out = `${JSON.stringify(buildManifest(files), null, 2)}\n`;
+  if (argv.includes("--check")) {
+    const cur = fs.existsSync("manifest.json") ? fs.readFileSync("manifest.json", "utf8") : "";
+    if (cur !== out) { console.error("STALE manifest.json: run node manifest.mjs"); process.exitCode = 1; }
+    else console.log("OK manifest.json is up to date");
+    return;
+  }
+  fs.writeFileSync("manifest.json", out, "utf8");
+  console.log("OK manifest.json");
+}
+
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url))) main(process.argv);

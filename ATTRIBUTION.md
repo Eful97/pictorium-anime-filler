@@ -24,8 +24,8 @@ filler DB is not a scrape of those sites.
 
 ## Attribution placeholders
 
-The current `db.json` has **16,023 episode rows**, mostly expanded from the local
-`anime_filler.md` range list. Titles, slugs, declared totals, and diagnostic
+The current `db.json` (exact counts: `manifest.json` and `README.md`) is mostly
+expanded from the local `anime_filler.md` range list. Titles, slugs, declared totals, and diagnostic
 flags derive from the same local audit inputs. The origin, revision and license
 of `anime_filler.md` are still unpinned (see below), so the rows remain
 `needs-review`. No Fandom article text, Crucible export rows, or upstream episode
@@ -113,3 +113,19 @@ Rules:
 Open an issue in this repository (once it exists) with the title, field, and
 source at fault. Do not publish disputed material until the maintainer resolves
 the attribution or removes the row.
+
+## Provenance status (factual summary)
+
+| Group | Titles | What is known | What is NOT known |
+|---|---:|---|---|
+| Imported from local `anime_filler.md` | 261 | Rows come from that file (`provenance.plannedSource` is still the placeholder `direct-viewing-or-fandom-dump-TBD`). | Original compiler, URL, revision, license. |
+| Supplied by the maintainer on 2026-12-06 | 39 | `provenance.plannedSource` = `user-supplied-2026-12-06`; flags `episodes-user-supplied`, `coarse-all-anime-canon`, `airing`. | Whether the maintainer derived them from a third-party source. |
+| MAL/TMDB identifiers | 300 | Resolved via AniList title search and Fribb/anime-lists (flag `id-from-anilist-fribb`); about 20 long series also carry an `identity` block from a MAL/AniZip/TMDB check. | No identifier is verified upstream beyond that check (`ids-unverified-upstream`). |
+
+All rows stay `needs-review`. The validator refuses `verified` unless `source`,
+`sourceRevision` and `provenance.license` are all set, so nothing can be
+presented as redistributable without a recorded basis. Until the origin of
+`anime_filler.md` is established, the CC BY-SA 4.0 statement above applies only
+to what the repository owner can license, and the `anime_filler.md`-derived rows
+are not certified as freely relicensable. Maintainer decision pending: verify
+independently, replace progressively, quarantine, or remove.

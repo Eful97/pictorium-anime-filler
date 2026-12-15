@@ -20,7 +20,7 @@ export const KIND = "pictorium-own-filler-db";
 export const SCHEMA_VERSION = 2;
 export const STATUS_CODES = ["canon", "filler", "mixed", "recap"];
 export const REVIEW_STATUSES = ["needs-review", "verified"];
-export const EXPECTED_TITLE_COUNT = 300;
+export const MIN_TITLE_COUNT = 300;
 
 /**
  * Flags that declare a title's `episodes[]` as RAW anime_filler.md range rows
@@ -146,9 +146,9 @@ export function validateDatabase(db) {
     err("titles: missing or not an array");
     return errors;
   }
-  if (titles.length !== EXPECTED_TITLE_COUNT) {
+  if (titles.length < MIN_TITLE_COUNT) {
     err(
-      `titles: expected ${EXPECTED_TITLE_COUNT} entries, got ${titles.length}`
+      `titles: expected at least ${MIN_TITLE_COUNT} entries, got ${titles.length}`
     );
   }
 
@@ -259,6 +259,13 @@ export function validateDatabase(db) {
           title.sourceRevision.trim() === ""
         ) {
           err(`${label}: verified rows require a pinned sourceRevision`);
+        }
+        if (
+          !isPlainObject(title.provenance) ||
+          typeof title.provenance.license !== "string" ||
+          title.provenance.license.trim() === ""
+        ) {
+          err(`${label}: verified rows require provenance.license`);
         }
       }
     }

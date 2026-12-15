@@ -23,7 +23,13 @@ jobs:
           node-version: 22
       - name: db.json is up to date with titles/ and meta.json
         run: node build-db.mjs --check
+      - name: Snapshot is up to date with db.json
+        run: node to-pictorium-snapshot.mjs --check
+      - name: README and SUPPORTED.md are up to date
+        run: node readme-stats.mjs --check
+      - name: manifest.json is up to date
+        run: node manifest.mjs --check
       - name: Validate db.json
         run: node validate-db.mjs db.json
       - name: Run tests
-        run: node --test build-db.test.mjs schema.test.mjs check-missing.test.mjs
+        run: node --test build-db.test.mjs schema.test.mjs check-missing.test.mjs manifest.test.mjs

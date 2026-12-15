@@ -4,7 +4,7 @@
  * anime-filler snapshot format (schemaVersion 3).
  *
  * Usage:
- *   node to-pictorium-snapshot.mjs [--input db.json] [--output anime-filler-own-map.json]
+ *   node to-pictorium-snapshot.mjs [db.json [anime-filler-own-map.json]] [--check]
  *
  * Only titles carrying a positive `tmdbId` can be emitted: Pictorium indexes
  * classifications by TMDB id (and MAL id). Every title must cover exactly
@@ -337,8 +337,10 @@ export function validateSnapshot(snapshot) {
 }
 
 function main(argv) {
-  const inputPath = path.resolve(argv[2] ?? "db.json");
-  const outputPath = path.resolve(argv[3] ?? "anime-filler-own-map.json");
+  const check = argv.includes("--check");
+  const args = argv.slice(2).filter((a) => !a.startsWith("--"));
+  const inputPath = path.resolve(args[0] ?? "db.json");
+  const outputPath = path.resolve(args[1] ?? "anime-filler-own-map.json");
 
   let raw;
   try {
@@ -359,9 +361,16 @@ function main(argv) {
   }
 
   const inputSha256 = crypto.createHash("sha256").update(raw).digest("hex");
+  // Deterministic: keep the previous generatedAt while the input hash is unchanged.
+  let generatedAt;
+  try {
+    const prev = JSON.parse(fs.readFileSync(outputPath, "utf8")).meta;
+    if (prev?.sourceSha256 === inputSha256 && typeof prev.generatedAt === "string") generatedAt = prev.generatedAt;
+  } catch {}
+
   let result;
   try {
-    result = buildSnapshot(db, { inputSha256 });
+    result = buildSnapshot(db, { inputSha256, generatedAt });
   } catch (error) {
     console.error(`INVALID OUTPUT: ${error.message}`);
     process.exitCode = 2;
@@ -374,7 +383,16 @@ function main(argv) {
     return;
   }
 
-  fs.writeFileSync(outputPath, `${JSON.stringify(result.snapshot)}\n`, "utf8");
+  const out = `${JSON.stringify(result.snapshot)}\n`;
+  if (check) {
+    const cur = fs.existsSync(outputPath) ? fs.readFileSync(outputPath, "utf8") : "";
+    if (cur !== out) {
+      console.error(`STALE ${path.relative(process.cwd(), outputPath)}: run node to-pictorium-snapshot.mjs`);
+      process.exitCode = 1;
+    } else console.log(`OK ${path.relative(process.cwd(), outputPath)} is up to date`);
+    return;
+  }
+  fs.writeFileSync(outputPath, out, "utf8");
   const { counts } = result.snapshot.meta;
   console.log(
     `OK ${path.relative(process.cwd(), outputPath)}: ${counts.records} records, ` +
