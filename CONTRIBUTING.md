@@ -38,6 +38,9 @@ One anime per issue. Films, OVAs and specials can be requested too — just say 
 
    ```bash
    node build-db.mjs
+   node to-pictorium-snapshot.mjs
+   node readme-stats.mjs
+   node manifest.mjs
    node validate-db.mjs db.json
    node --test
    ```

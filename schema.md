@@ -69,6 +69,7 @@ cross-check only.
 | `review.flags` | string[] | Diagnostic flags; see below. |
 | `provenance.plannedSource` | string | Planned origin, currently a TBD placeholder. |
 | `provenance.contamination` | object | Both booleans must be `false`. |
+| `provenance.license` | string | Optional while `needs-review`; **required** for `review.status: "verified"` (together with `source` and `sourceRevision`). Never fill it without a documented basis. |
 
 ### `episodes[]` (when populated)
 
@@ -110,8 +111,9 @@ rule applies.
 1. `meta.kind`, `meta.schemaVersion`, `meta.statusCodes` are exact.
 2. Both contamination flags are `false`, in `meta` and in every
    `provenance.contamination`.
-3. `titles` has exactly **300** entries (the current baseline; bump the
-   validator constant deliberately if the dataset grows).
+3. `titles` has at least **300** entries (`MIN_TITLE_COUNT`, a regression
+   floor: a shrinking dataset fails; raise the constant deliberately when the
+   dataset grows). Exact counts live in `manifest.json`.
 4. Slugs are unique; non-null MAL/TMDB ids are unique.
 5. `episodes: []` is valid for any `totalEpisodes`.
 6. Non-empty `episodes` must:

@@ -6,7 +6,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 import {
-  EXPECTED_TITLE_COUNT,
+  MIN_TITLE_COUNT,
   validateDatabase,
 } from "./validate-db.mjs";
 
@@ -34,7 +34,7 @@ function expectError(errors, pattern) {
 }
 
 test("baseline db.json is valid", () => {
-  assert.equal(baseline.titles.length, EXPECTED_TITLE_COUNT);
+  assert.ok(baseline.titles.length >= MIN_TITLE_COUNT);
   assert.deepEqual(validateDatabase(clone()), []);
 });
 
@@ -176,7 +176,7 @@ test("a wrong titles count is rejected", () => {
   const errors = errorsAfter((db) => {
     db.titles.pop();
   });
-  expectError(errors, /expected 300 entries, got 299/);
+  expectError(errors, /expected at least 300 entries, got 299/);
 });
 
 test("episode status must stay canon|filler|mixed|recap (anime-canon belongs to kind)", () => {
@@ -197,6 +197,7 @@ test("verified rows require a pinned source and sourceRevision", () => {
   });
   expectError(errors, /verified rows require a pinned source/);
   expectError(errors, /verified rows require a pinned sourceRevision/);
+  expectError(errors, /verified rows require provenance\.license/);
 });
 
 test("CLI rejects an invalid database with exit code 1 and a message", () => {
@@ -226,7 +227,7 @@ test("CLI accepts db.json with exit code 0", () => {
   });
   assert.equal(result.status, 0, result.stderr);
   assert.match(result.stdout, /^OK /);
-  assert.match(result.stdout, /300 titles/);
+  assert.match(result.stdout, /\d+ titles/);
 });
 
 test("CLI reports an unreadable file as non-zero with a message", () => {

@@ -10,12 +10,16 @@ Dopo **OGNI** modifica a `titles/*.json` o `meta.json`, esegui obbligatoriamente
 node build-db.mjs                 # 1. rigenera db.json
 node to-pictorium-snapshot.mjs    # 2. rigenera anime-filler-own-map.json
 node readme-stats.mjs             # 3. aggiorna le statistiche nel README
+node manifest.mjs                 # 4. rigenera manifest.json (conteggi + hash)
 ```
 
 Poi valida:
 
 ```bash
 node build-db.mjs --check         # fallisce se db.json è stantio
+node to-pictorium-snapshot.mjs --check
+node readme-stats.mjs --check
+node manifest.mjs --check
 node validate-db.mjs db.json
 node --test
 ```
