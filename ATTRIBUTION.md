@@ -5,11 +5,12 @@ of the existing Pictorium filler snapshot and must not be merged into it.
 
 ## Own data
 
-The compilation and the episode status classifications in this repository are
-released by the repository owner under **CC BY-SA 4.0** (see `LICENSE` and
-`NOTICE`). This statement does not cover third-party material, which remains
-under its own terms below. The data is best-effort and still carries
-`needs-review` rows; see the public-release checklist in `README.md`.
+The repository contributors license, under **CC BY-SA 4.0** (`LICENSE-DATA`),
+only what they hold rights in: the original selection, arrangement, schema,
+documentation and classifications they can license. Code is MIT
+(`LICENSE-CODE`). The exact perimeter, including what is NOT covered, is in
+`NOTICE`; sources and their roles are in `DATA_SOURCES.md`. The data is
+best-effort and every row is still `needs-review`.
 
 ## No AFL / SkipTheFiller content claimed
 
@@ -22,61 +23,12 @@ If a future contribution ever imports such material, it must be explicitly
 recorded, attributed, and reviewed — and this statement must be revised. The
 filler DB is not a scrape of those sites.
 
-## Attribution placeholders
+## Third-party material
 
-The current `db.json` (exact counts: `manifest.json` and `README.md`) is mostly
-expanded from the local `anime_filler.md` range list. Titles, slugs, declared totals, and diagnostic
-flags derive from the same local audit inputs. The origin, revision and license
-of `anime_filler.md` are still unpinned (see below), so the rows remain
-`needs-review`. No Fandom article text, Crucible export rows, or upstream episode
-mappings are included.
-
-When rows are imported, replace each placeholder with concrete facts. Do not
-publish with unresolved placeholders.
-
-### Fandom
-
-- Status: **placeholder — no Fandom text included yet**
-- Article title:
-- Article URL:
-- Revision ID / permalink:
-- Retrieved at (UTC):
-- Author attribution (page history / contributors):
-- License declared by the page (verify at import time):
-- Material used (episode list, ranges, titles):
-
-Fandom wikis commonly license text under a Creative Commons
-Attribution-ShareAlike license, but the exact license and attribution
-requirements must be verified per page before import. Record the verification
-date here.
-
-### Crucible
-
-- Status: **placeholder — no Crucible rows included yet**
-- Dataset / product name:
-- URL or local export identifier:
-- Version / revision / export date:
-- Retrieved at (UTC):
-- License or permission basis:
-- Material used:
-
-The audited `out_json` input may be derived from Crucible or another curated
-export. Treat it as an input to verify, not as a license grant. Record the exact
-provenance before importing rows.
-
-### `anime_filler.md` range list
-
-- Status: **rows imported; origin, revision and license still unpinned**
-- Local input: `anime_filler.md` (human-readable range list)
-- Original source / compiler:
-- URL or export identifier:
-- Retrieved at (UTC):
-- License or permission basis:
-- Material used (Manga Canon / Anime Canon / Mixed / Filler ranges, Totale):
-
-The md file is the preferred range source for future imports because it preserves
-the anime-canon split that `out_json` collapses. Its own provenance and license
-still need to be pinned before this data is published as authoritative.
+No Fandom text, Crucible export rows or upstream episode mappings are included.
+Per-source status and terms are in `DATA_SOURCES.md`. If rows are ever imported,
+record source, revision, retrieval date and license first; do not publish with
+unresolved provenance.
 
 ### MAL / TMDB identifiers
 
@@ -101,7 +53,7 @@ Rules:
 
 1. Do not merge both datasets into one file and present it under a single
    license.
-2. Keep this repository's CC BY-SA 4.0 notices with the own DB.
+2. Keep this repository's notices (`NOTICE`, `LICENSE-DATA`) with the own DB.
 3. Keep the existing snapshot's CC BY 4.0 notices with that snapshot.
 4. Downstream consumers that combine the two must preserve both sets of notices
    and comply with both licenses.
@@ -110,7 +62,7 @@ Rules:
 
 ## Reporting attribution or licensing problems
 
-Open an issue in this repository (once it exists) with the title, field, and
+Open an issue in https://github.com/Eful97/pictorium-anime-filler/issues with the title, field, and
 source at fault. Do not publish disputed material until the maintainer resolves
 the attribution or removes the row.
 
