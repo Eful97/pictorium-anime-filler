@@ -3,7 +3,7 @@
   "title": "Detective Conan",
   "malId": 235,
   "tmdbId": 30983,
-  "totalEpisodes": 1222,
+  "totalEpisodes": 1223,
   "source": "anime_filler.md",
   "sourceRevision": null,
   "episodes": [
@@ -6116,9 +6116,14 @@
       "number": 1222,
       "status": "filler",
       "kind": "filler"
+    },
+    {
+      "number": 1223,
+      "status": "filler",
+      "kind": "filler"
     }
   ],
-  "updatedAt": "2026-11-28T00:00:00.000Z",
+  "updatedAt": "2026-12-15T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [
