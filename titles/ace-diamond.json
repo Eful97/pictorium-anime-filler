@@ -3,7 +3,7 @@
   "title": "Ace of the Diamond",
   "malId": 18689,
   "tmdbId": 60761,
-  "totalEpisodes": 200,
+  "totalEpisodes": 201,
   "source": "anime_filler.md",
   "sourceRevision": null,
   "episodes": [
@@ -1006,9 +1006,14 @@
       "number": 200,
       "status": "canon",
       "kind": "manga-canon"
+    },
+    {
+      "number": 201,
+      "status": "canon",
+      "kind": "manga-canon"
     }
   ],
-  "updatedAt": "2026-12-06T00:00:00.000Z",
+  "updatedAt": "2026-12-15T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [

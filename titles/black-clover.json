@@ -3,7 +3,7 @@
   "title": "Black Clover",
   "malId": 34572,
   "tmdbId": 73223,
-  "totalEpisodes": 180,
+  "totalEpisodes": 181,
   "source": "anime_filler.md",
   "sourceRevision": null,
   "episodes": [
@@ -906,9 +906,14 @@
       "number": 180,
       "status": "canon",
       "kind": "manga-canon"
+    },
+    {
+      "number": 181,
+      "status": "canon",
+      "kind": "manga-canon"
     }
   ],
-  "updatedAt": "2026-12-06T00:00:00.000Z",
+  "updatedAt": "2026-12-15T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [

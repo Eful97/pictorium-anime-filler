@@ -9,13 +9,13 @@
 | A Certain Scientific Accelerator (Toaru Kagaku no Accelerator) | 12 | 38480 | 90546 | yes |
 | A Certain Scientific Railgun (Toaru Kagaku No Railgun) | 73 | 6213 | 30977 | yes |
 | Ace Attorney (Gyakuten Saiban) | 47 | 31630 | 66103 | yes |
-| Ace of the Diamond | 200 | 18689 | 60761 | yes |
+| Ace of the Diamond | 201 | 18689 | 60761 | yes |
 | AJIN: Demi-Human | 26 | 31580 | 65292 | yes |
 | Akame ga Kill! | 24 | 22199 | 61223 | yes |
 | Angel Beats! | 16 | 6547 | 42942 | yes |
 | Angel Heart | 50 | 282 | 42999 | yes |
 | Another | 12 | 11111 | 42589 | yes |
-| Aoashi | 34 | 49052 | 126437 | yes |
+| Aoashi | 35 | 49052 | 126437 | yes |
 | Assassination Classroom (Ansatsu Kyoushitsu) | 47 | 24833 | 62110 | yes |
 | Attack on Titan (Shingeki no Kyojin) | 89 | 16498 | 1429 | yes |
 | Attack on Titan: Junior High | 12 | 31374 | 63510 | yes |
@@ -29,7 +29,7 @@
 | Beyblade X | 143 | 56566 | 226688 | yes |
 | Black Butler (Kuroshitsuji) | 70 | 4898 | 50712 | yes |
 | Black Cat | 24 | 68 | 34065 | yes |
-| Black Clover | 180 | 34572 | 73223 | yes |
+| Black Clover | 181 | 34572 | 73223 | yes |
 | Black Lagoon | 29 | 889 | 12598 | yes |
 | Blade of the Immortal (2019) | 24 | 4151 | 34697 | yes |
 | BLEACH | 416 | 269 | 30984 | yes |
@@ -69,13 +69,13 @@
 | Delicious in Dungeon | 24 | 52701 | 207784 | yes |
 | Demon Slayer: Kimetsu no Yaiba | 63 | 38000 | 85937 | yes |
 | Den-noh Coil | 26 | 2164 | 13265 | yes |
-| Detective Conan | 1222 | 235 | 30983 | yes |
+| Detective Conan | 1223 | 235 | 30983 | yes |
 | Detective School Q (Tantei Gakuen Q) | 45 | 407 | 24912 | yes |
 | Devilman Crybaby | 10 | 35120 | 75208 | yes |
 | Digimon Adventure | 54 | 552 | 31654 | yes |
 | Digimon Adventure: | 67 | 41074 | 98034 | yes |
 | DON'T TOY WITH ME, MISS NAGATORO (Ijiranaide, Nagatoro-san) | 24 | 42361 | 105556 | yes |
-| Doraemon (2005) | 758 | 8687 | 65733 | yes |
+| Doraemon (2005) | 945 | 8687 | 65733 | yes |
 | Dorohedoro | 23 | 38668 | 94404 | yes |
 | Dororo (2019) | 24 | 37520 | 83100 | yes |
 | Dr. STONE | 94 | 38691 | 86031 | yes |
@@ -261,7 +261,7 @@
 | Terror in Resonance (Zankyou no Terror) | 11 | 23283 | 61421 | yes |
 | That Time I Got Reincarnated as a Slime (Tensei shitara Slime Datta Ken) | 96 | 37430 | 82684 | yes |
 | The Ancient Magus' Bride (Mahoutsukai no Yome) | 48 | 35062 | 73833 | yes |
-| The Apothecary Diaries | 58 | 54492 | 220542 | yes |
+| The Apothecary Diaries | 59 | 54492 | 220542 | yes |
 | The Asterisk War (Gakusen no Asterisk) | 24 | 30544 | 64671 | yes |
 | The Devil Is a Part-Timer! (Hataraku Maou-Sama!) | 37 | 15809 | 45997 | yes |
 | The Familiar Of Zero (Zero No Tsukaima) | 49 | 1195 | 35753 | yes |
