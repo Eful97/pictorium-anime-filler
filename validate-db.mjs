@@ -285,6 +285,15 @@ export function validateDatabase(db) {
     }
 
     // episodes: empty is valid. Non-empty rows are either a strict normalized
+    // `knownThrough` (optional): classified prefix 1..knownThrough of an airing title.
+    let limit = title.totalEpisodes;
+    if (title.knownThrough !== undefined) {
+      if (!isPositiveInteger(title.knownThrough) || title.knownThrough > title.totalEpisodes) {
+        err(`${label}: knownThrough must be an integer in 1..totalEpisodes`);
+      } else {
+        limit = title.knownThrough;
+      }
+    }
     // 1..N list or a raw anime_filler.md range declared by review flags.
     if (!Array.isArray(title.episodes)) {
       err(`${label}: episodes must be an array`);
@@ -297,15 +306,6 @@ export function validateDatabase(db) {
     }
 
     const rawNumbering = hasRawNumberingFlags(title.review);
-    // `knownThrough` (optional): classified prefix 1..knownThrough of an airing title.
-    let limit = title.totalEpisodes;
-    if (title.knownThrough !== undefined) {
-      if (!isPositiveInteger(title.knownThrough) || title.knownThrough > title.totalEpisodes) {
-        err(`${label}: knownThrough must be an integer in 1..totalEpisodes`);
-      } else {
-        limit = title.knownThrough;
-      }
-    }
     const seenNumbers = new Set();
     title.episodes.forEach((episode, episodeIndex) => {
       const epLabel = `${label}.episodes[${episodeIndex}]`;
@@ -320,6 +320,9 @@ export function validateDatabase(db) {
             `${epLabel}: number must be a non-negative integer in flagged raw rows`
           );
           return;
+        }
+        if (title.knownThrough !== undefined && number > limit) {
+          err(`${epLabel}: number ${number} exceeds knownThrough ${limit}`);
         }
       } else {
         if (!isPositiveInteger(number)) {

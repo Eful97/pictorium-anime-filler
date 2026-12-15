@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { convertTitle } from "./to-pictorium-snapshot.mjs";
+import fs from "node:fs";
 import { validateDatabase } from "./validate-db.mjs";
 
 const eps = (n, kind = "manga-canon") =>
@@ -43,16 +44,49 @@ test("invalid knownThrough is rejected", () => {
   assert.equal(convertTitle(title({ knownThrough: 0 })).reason, "invalid-known-through");
 });
 
-test("validator accepts a classified prefix with knownThrough and rejects without", () => {
-  const db = JSON.parse(JSON.stringify(JSON.parse(readDb())));
-  const t = db.titles[0];
-  t.totalEpisodes = t.episodes.length + 5;
-  assert.ok(validateDatabase(db).some((m) => /must cover 1\.\./.test(m)));
-  t.knownThrough = t.episodes.length;
-  assert.deepEqual(validateDatabase(db), []);
-  t.knownThrough = t.totalEpisodes + 1;
-  assert.ok(validateDatabase(db).some((m) => /knownThrough must be/.test(m)));
+// Validator tests run on a synthetic first title, independent of the real data.
+const baseline = JSON.parse(fs.readFileSync(new URL("./db.json", import.meta.url), "utf8"));
+function errorsFor(mutate) {
+  const db = structuredClone(baseline);
+  db.titles[0] = {
+    slug: "fixture", title: "Fixture", malId: 900001, tmdbId: 900002, totalEpisodes: 10,
+    source: null, sourceRevision: null, updatedAt: "2026-01-01T00:00:00.000Z",
+    review: { status: "needs-review", flags: [] },
+    provenance: { plannedSource: "test", contamination: { aflHtml: false, skipthefillerPages: false } },
+    tmdbSide: "tv", episodes: eps(10),
+  };
+  mutate(db.titles[0]);
+  return validateDatabase(db).filter((m) => m.startsWith("titles[0]"));
+}
+
+test("validator: complete fixture is clean", () => {
+  assert.deepEqual(errorsFor(() => {}), []);
 });
 
-import fs from "node:fs";
-function readDb() { return fs.readFileSync(new URL("./db.json", import.meta.url), "utf8"); }
+test("validator: classified prefix needs knownThrough", () => {
+  assert.ok(errorsFor((t) => { t.episodes = eps(7); }).some((m) => /must cover 1\.\./.test(m)));
+  assert.deepEqual(errorsFor((t) => { t.episodes = eps(7); t.knownThrough = 7; }), []);
+});
+
+test("validator: absurd knownThrough rejected even with empty episodes", () => {
+  assert.ok(errorsFor((t) => { t.episodes = []; t.knownThrough = 99999; }).some((m) => /knownThrough must be/.test(m)));
+  assert.ok(errorsFor((t) => { t.knownThrough = 11; }).some((m) => /knownThrough must be/.test(m)));
+});
+
+test("validator: raw-numbering rows beyond knownThrough rejected", () => {
+  const errs = errorsFor((t) => {
+    t.review.flags = ["md-zero-based-ranges"];
+    t.knownThrough = 5;
+    t.episodes = eps(8);
+  });
+  assert.ok(errs.some((m) => /exceeds knownThrough 5/.test(m)), errs.join("\n"));
+});
+
+test("validator: verified requires license, passes when complete", () => {
+  const verify = (t, license) => {
+    t.review.status = "verified"; t.source = "src"; t.sourceRevision = "rev";
+    if (license) t.provenance.license = license;
+  };
+  assert.ok(errorsFor((t) => verify(t)).some((m) => /provenance\.license/.test(m)));
+  assert.deepEqual(errorsFor((t) => verify(t, "CC-BY-SA-4.0")), []);
+});
