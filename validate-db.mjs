@@ -297,6 +297,15 @@ export function validateDatabase(db) {
     }
 
     const rawNumbering = hasRawNumberingFlags(title.review);
+    // `knownThrough` (optional): classified prefix 1..knownThrough of an airing title.
+    let limit = title.totalEpisodes;
+    if (title.knownThrough !== undefined) {
+      if (!isPositiveInteger(title.knownThrough) || title.knownThrough > title.totalEpisodes) {
+        err(`${label}: knownThrough must be an integer in 1..totalEpisodes`);
+      } else {
+        limit = title.knownThrough;
+      }
+    }
     const seenNumbers = new Set();
     title.episodes.forEach((episode, episodeIndex) => {
       const epLabel = `${label}.episodes[${episodeIndex}]`;
@@ -319,9 +328,11 @@ export function validateDatabase(db) {
           );
           return;
         }
-        if (number > title.totalEpisodes) {
+        if (number > limit) {
           err(
-            `${epLabel}: number ${number} exceeds totalEpisodes ${title.totalEpisodes}`
+            `${epLabel}: number ${number} exceeds ${
+              limit === title.totalEpisodes ? "totalEpisodes" : "knownThrough"
+            } ${limit}`
           );
         }
         if (seenNumbers.has(number)) {
@@ -357,15 +368,13 @@ export function validateDatabase(db) {
     if (rawNumbering) return;
 
     const missing = [];
-    for (let number = 1; number <= title.totalEpisodes; number += 1) {
+    for (let number = 1; number <= limit; number += 1) {
       if (!seenNumbers.has(number)) missing.push(number);
     }
     if (missing.length > 0) {
       const preview = missing.slice(0, 10).join(", ");
       err(
-        `${label}: episodes must cover 1..${
-          title.totalEpisodes
-        } gap-free; missing ${missing.length}${
+        `${label}: episodes must cover 1..${limit} gap-free; missing ${missing.length}${
           missing.length > 10 ? ` (first: ${preview}, ...)` : ` (${preview})`
         }`
       );

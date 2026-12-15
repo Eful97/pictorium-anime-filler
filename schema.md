@@ -59,6 +59,7 @@ cross-check only.
 | `title` | string | Content title coherent with the source rows. Unique in this db. |
 | `malId` | integer \| null | Not guessed. `null` until verified. |
 | `tmdbId` | integer \| null | Not guessed. `null` until verified. |
+| `knownThrough` | integer \| absent | Optional, `1..totalEpisodes`. For airing titles: episodes `1..knownThrough` are classified (gap-free), the rest is not yet. The Pictorium snapshot emits `n = knownThrough` and `partial: true` (Pictorium already treats `n` as the classified window; episodes beyond it resolve to "unclassified", never to filler). Without it, coverage of `1..totalEpisodes` is required. |
 | `tmdbSide` | `"tv" \| "movie" \| null` | Optional. Set when `tmdbId` is known: `tv` for series ids usable by the episode banner, `movie` for film/OVA pages. |
 | `totalEpisodes` | integer >= 0 | Declared episode count. |
 | `source` | string \| null | Provider/dump identifier, only after source + license are confirmed. |

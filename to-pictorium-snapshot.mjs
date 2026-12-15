@@ -77,6 +77,16 @@ export function convertTitle(title) {
     return { reason: "no-episodes" };
   }
 
+  // Optional `knownThrough`: episodes 1..knownThrough are classified, the rest
+  // is not yet (airing title). Emitted as a partial record with n = knownThrough.
+  let limit = total;
+  if (title.knownThrough !== undefined) {
+    if (!isPositiveInteger(title.knownThrough) || title.knownThrough > total) {
+      return { reason: "invalid-known-through", detail: String(title.knownThrough) };
+    }
+    limit = title.knownThrough;
+  }
+
   const byNumber = new Map();
   for (const episode of title.episodes) {
     if (!isPlainObject(episode) || !isPositiveInteger(episode.number)) {
@@ -95,20 +105,20 @@ export function convertTitle(title) {
     byNumber.set(episode.number, status);
   }
 
-  for (let number = 1; number <= total; number += 1) {
+  for (let number = 1; number <= limit; number += 1) {
     if (!byNumber.has(number)) {
-      return { reason: "coverage-gap", detail: `missing episode ${number} of ${total}` };
+      return { reason: "coverage-gap", detail: `missing episode ${number} of ${limit}` };
     }
   }
-  if (byNumber.size !== total) {
+  if (byNumber.size !== limit) {
     return {
       reason: "out-of-range-episodes",
-      detail: `${byNumber.size} rows for ${total} declared episodes`,
+      detail: `${byNumber.size} rows for ${limit} classified episodes`,
     };
   }
 
   const ranges = [];
-  for (let number = 1; number <= total; number += 1) {
+  for (let number = 1; number <= limit; number += 1) {
     const status = byNumber.get(number);
     const last = ranges[ranges.length - 1];
     if (last && last[2] === status && last[1] === number - 1) {
@@ -122,9 +132,9 @@ export function convertTitle(title) {
     record: {
       m: isPositiveInteger(title.malId) ? title.malId : null,
       t: tmdbId,
-      n: total,
+      n: limit,
       ranges,
-      partial: false,
+      partial: limit < total,
     },
   };
 }
