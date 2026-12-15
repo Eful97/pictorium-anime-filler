@@ -4,7 +4,7 @@
  *
  *   node manifest.mjs                 write manifest.json
  *   node manifest.mjs --check         fail when manifest.json is stale
- *   node manifest.mjs --diff A.json B.json [--max-drop 5]
+ *   node manifest.mjs --diff A.json B.json [--max-drop 5] [--fail-on-removed]
  *                                     report differences between two db.json
  *                                     files; exit 1 if titles or episodes drop
  *                                     by more than --max-drop percent (default 5)
@@ -129,6 +129,9 @@ function main(argv) {
     const d = diffDb(JSON.parse(fs.readFileSync(pa, "utf8")), JSON.parse(fs.readFileSync(pb, "utf8")));
     console.log(formatDiff(d));
     const bad = regressions(d, maxDrop);
+    if (argv.includes("--fail-on-removed") && d.removed.length) {
+      bad.push(`titles removed: ${d.removed.join(", ")}`);
+    }
     if (bad.length) { console.error(`REGRESSION: ${bad.join("; ")}`); process.exitCode = 1; }
     return;
   }

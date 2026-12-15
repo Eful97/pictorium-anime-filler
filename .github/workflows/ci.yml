@@ -31,5 +31,14 @@ jobs:
         run: node manifest.mjs --check
       - name: Validate db.json
         run: node validate-db.mjs db.json
+      - name: Regression check against the base branch
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          set -o pipefail
+          git fetch --depth=1 origin "$BASE_REF"
+          git show "origin/$BASE_REF:db.json" > "$RUNNER_TEMP/base-db.json"
+          node manifest.mjs --diff "$RUNNER_TEMP/base-db.json" db.json --max-drop 1 --fail-on-removed | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Run tests
         run: node --test
