@@ -3,8 +3,10 @@
 Thanks for helping! There are two ways to contribute: request an anime, or fix
 and add one yourself.
 
-All contributions are accepted under **CC BY-SA 4.0**. Please do not copy Anime
-Filler List (AFL) HTML or SkipTheFiller pages.
+Data and documentation contributions are accepted under **CC BY-SA 4.0**, code
+under **MIT** (see `NOTICE`). Only contribute classifications you have the right to
+license, and state their source in the PR. Please do not copy Anime Filler List
+(AFL) HTML, SkipTheFiller pages or AniFillerPedia classifications (non-commercial).
 
 ## Request an anime
 

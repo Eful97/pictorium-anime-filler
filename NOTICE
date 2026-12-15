@@ -1,41 +1,58 @@
 pictorium-anime-filler
 Copyright (c) 2026 The pictorium-anime-filler contributors
 
-This database (the compilation and the episode canon/filler/mixed
-classifications) is licensed under the Creative Commons
-Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
-The full legal code is in LICENSE.
+Licenses by scope
+-----------------
+- Code (the *.mjs scripts and .github/workflows/): MIT, see LICENSE-CODE.
+- Data and documentation: Creative Commons Attribution-ShareAlike 4.0
+  International (CC BY-SA 4.0), see LICENSE-DATA.
+  License URL: https://creativecommons.org/licenses/by-sa/4.0/
 
-License URL: https://creativecommons.org/licenses/by-sa/4.0/
+What CC BY-SA 4.0 covers here
+-----------------------------
+The CC BY-SA 4.0 license applies only to the original selection, arrangement,
+schema, documentation and other rights held by the repository contributors. It
+does not grant rights in third-party material, identifiers, or classifications
+whose provenance has not been verified. Such material remains subject to the
+applicable source terms and to its review status.
 
-Changes and third-party material
---------------------------------
-- Episode classifications were derived from the local `anime_filler.md` range
-  list. Its origin, revision and license are still unpinned; see
-  ATTRIBUTION.md.
-- MAL and TMDB identifiers were resolved with AniList title search and
-  Fribb/anime-lists. Ids are factual identifiers; upstream terms are under
-  review.
+In particular:
+- Rows derived from the local `anime_filler.md` range list (261 titles at the
+  time of writing) are NOT certified as freely relicensable: the origin,
+  compiler, revision and license of that file are not established. The
+  maintainer decision on them (verify independently, replace progressively,
+  quarantine, or remove) is pending. See ATTRIBUTION.md.
+- Rows supplied by the maintainer on 2026-12-06 (39 titles) are covered only to
+  the extent the maintainer holds the rights; whether they derive from a
+  third-party source is not recorded.
+- Titles marked `needs-review` (currently all of them) or `quarantined` carry no
+  warranty of reusability until their provenance is clarified.
+- MAL, TMDB and AniList identifiers are factual references. They were resolved
+  with AniList title search and Fribb/anime-lists; upstream terms are not
+  asserted or relicensed here (see DATA_SOURCES.md).
 - No Anime Filler List (AFL) HTML and no SkipTheFiller page content is included.
 - Pictorium's existing anime filler snapshot is a separate artifact under
-  CC BY 4.0 and is not merged into this database.
+  CC BY 4.0. It is not merged into this database and the two must not be
+  presented under a single license.
 
-Attribution when sharing or adapting
-------------------------------------
-Reuse is allowed under CC BY-SA 4.0, but you MUST state where the data comes
-from. Every copy, extract, adaptation or derivative database must keep all of
-the following:
+Attribution when sharing or adapting the data
+---------------------------------------------
+You MUST keep all of the following in every copy, extract, adaptation or
+derivative database:
 
 - the title `pictorium-anime-filler`;
 - the source URL: https://github.com/Eful97/pictorium-anime-filler;
-- a notice that the work is licensed under CC BY-SA 4.0, with the license link
-  https://creativecommons.org/licenses/by-sa/4.0/ (the legal code is in
-  LICENSE);
+- a notice that the data is licensed under CC BY-SA 4.0 with the license link
+  https://creativecommons.org/licenses/by-sa/4.0/ (legal code in LICENSE-DATA);
 - an identification of any modifications you made.
 
-In italiano: il riuso è consentito, ma devi sempre indicare la provenienza
-(nome del progetto, URL del repository e link alla licenza) e le modifiche
-apportate.
+In italiano: il riuso dei dati è consentito nei limiti sopra indicati, ma devi
+sempre indicare la provenienza (nome del progetto, URL del repository e link
+alla licenza) e le modifiche apportate.
+
+Changing the license structure does not revoke permissions already granted for
+copies distributed earlier, within the rights actually held. This notice is not
+legal advice.
 
 No warranty is provided. The data is a best-effort classification aid and may
 contain errors.

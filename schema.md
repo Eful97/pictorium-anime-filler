@@ -234,9 +234,9 @@ sorts titles by slug, and rewrites `db.json`. Never edit `db.json` by hand.
 
 ## Licensing boundary
 
-- Own DB content: CC BY-SA 4.0 (see `LICENSE`).
+- Own DB content: CC BY-SA 4.0 (`LICENSE-DATA`), limited to what the
+  contributors can license (see `NOTICE`); code is MIT (`LICENSE-CODE`).
 - Existing Pictorium snapshot: CC BY 4.0, kept separate (see
   `ATTRIBUTION.md`).
-- Third-party material (Fandom, Crucible, or other sources) keeps its own
-  attribution and license; record it in `source`, `sourceRevision`, and
-  `ATTRIBUTION.md` before importing any row.
+- Third-party material keeps its own attribution and license; record it in
+  `source`, `sourceRevision`, and `DATA_SOURCES.md` before importing any row.
