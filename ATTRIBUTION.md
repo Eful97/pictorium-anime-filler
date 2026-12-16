@@ -73,7 +73,7 @@ All titles were personally checked by the maintainer (statement of
 
 | Group | Titles | Notes |
 |---|---:|---|
-| Imported via local `anime_filler.md` | 261 | `provenance.plannedSource` still holds the placeholder `direct-viewing-or-fandom-dump-TBD`. |
+| Imported via local `anime_filler.md` | 261 | `provenance.plannedSource` = `various-online-sources-maintainer-checked`: compiled from various online sources (not recorded per title) and personally checked by the maintainer. |
 | Supplied by the maintainer on 2026-12-06 | 39 | `provenance.plannedSource` = `user-supplied-2026-12-06`. |
 | MAL/TMDB identifiers | 300 | Resolved via AniList title search and Fribb/anime-lists; no identifier is verified upstream (`ids-unverified-upstream`). |
 
