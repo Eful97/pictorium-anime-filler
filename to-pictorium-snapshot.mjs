@@ -63,6 +63,8 @@ export function mapEpisodeStatus(episode) {
  */
 export function convertTitle(title) {
   if (!isPlainObject(title)) return { reason: "invalid-title" };
+  // Quarantined titles stay in the DB but are never published.
+  if (title.review?.status === "quarantined") return { reason: "quarantined" };
   const tmdbId = title.tmdbId;
   if (!isPositiveInteger(tmdbId)) return { reason: "no-tmdb-id" };
   // The Pictorium banner is episode-based: a film/OVA side has no TV episode

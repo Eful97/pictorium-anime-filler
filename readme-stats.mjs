@@ -50,7 +50,7 @@ const supported = `# Supported anime
 ${db.titles.length} anime with MAL and TMDB ids. ${
   out === db.titles.length
     ? "All are emitted in the Pictorium snapshot."
-    : `${out} are emitted in the Pictorium snapshot; the remaining ${db.titles.length - out} are excluded due to numbering anomalies (flagged in the DB).`
+    : `${out} are emitted in the Pictorium snapshot; the remaining ${db.titles.length - out} are excluded because they are quarantined or have numbering anomalies (flagged in the DB).`
 }
 
 | Title | Episodes | MAL | TMDB | Snapshot |

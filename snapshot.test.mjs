@@ -90,3 +90,8 @@ test("validator: verified requires license, passes when complete", () => {
   assert.ok(errorsFor((t) => verify(t)).some((m) => /provenance\.license/.test(m)));
   assert.deepEqual(errorsFor((t) => verify(t, "CC-BY-SA-4.0")), []);
 });
+
+test("quarantined titles are left out of the snapshot", async () => {
+  const { convertTitle } = await import("./to-pictorium-snapshot.mjs");
+  assert.equal(convertTitle({ tmdbId: 1, review: { status: "quarantined" } }).reason, "quarantined");
+});

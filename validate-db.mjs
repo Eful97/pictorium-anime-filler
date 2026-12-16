@@ -19,7 +19,7 @@ import { fileURLToPath } from "node:url";
 export const KIND = "pictorium-own-filler-db";
 export const SCHEMA_VERSION = 2;
 export const STATUS_CODES = ["canon", "filler", "mixed", "recap"];
-export const REVIEW_STATUSES = ["needs-review", "verified"];
+export const REVIEW_STATUSES = ["needs-review", "verified", "quarantined"];
 export const MIN_TITLE_COUNT = 300;
 
 /** Licenses a `verified` row may declare (compatible with a CC BY-SA 4.0 DB). */
