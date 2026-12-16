@@ -89,3 +89,12 @@ test("CLI: --fail-on-removed flags a removed title even under the drop threshold
   assert.equal(r.status, 1);
   assert.match(r.stderr, /titles removed/);
 });
+
+test("regressions: mass reclassification and snapshot loss are flagged", async () => {
+  const { regressions } = await import("./manifest.mjs");
+  const counts = { titles: 1, episodes: 100 };
+  const d = { counts: { before: counts, after: counts }, reclassified: 3, changed: [{ slug: "a", snapshot: ["complete", "none"] }] };
+  const out = regressions(d);
+  assert.match(out.join(";"), /3 episodes reclassified/);
+  assert.match(out.join(";"), /dropped from the snapshot: a/);
+});

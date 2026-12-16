@@ -212,6 +212,17 @@ test("verified gate rejects loose revision and unlisted license", () => {
   expectError(errors, /provenance\.license in/);
 });
 
+test("unknown fields and status/kind mismatches are rejected", () => {
+  const errors = errorsAfter((db) => {
+    const title = db.titles[0];
+    title.knownTrough = 1;
+    title.totalEpisodes = 1;
+    title.episodes = [{ number: 1, status: "canon", kind: "filler" }];
+  });
+  expectError(errors, /unknown title field "knownTrough"/);
+  expectError(errors, /does not match status/);
+});
+
 test("CLI rejects an invalid database with exit code 1 and a message", () => {
   const tmpDir = mkdtempSync(path.join(here, ".tmp-cli-"));
   try {

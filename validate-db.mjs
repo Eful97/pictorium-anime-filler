@@ -42,6 +42,27 @@ export const RAW_NUMBERING_FLAG_PREFIXES = [
   "md-duplicate-range-numbers",
 ];
 
+/** Allowed `kind` values per episode status. */
+export const KINDS_BY_STATUS = {
+  canon: ["manga-canon", "anime-canon", "light-novel-canon", "manhwa-canon"],
+  mixed: ["mixed"],
+  filler: ["filler"],
+  recap: ["recap"],
+};
+
+// Closed field sets: a typo must fail instead of being silently ignored.
+const KNOWN_FIELDS = {
+  title: ["slug", "title", "malId", "tmdbId", "tmdbSide", "totalEpisodes", "knownThrough", "source",
+    "sourceRevision", "episodes", "updatedAt", "review", "provenance"],
+  review: ["status", "flags"],
+  provenance: ["plannedSource", "license", "contamination", "identity"],
+  episode: ["number", "status", "kind", "title", "airDate"],
+};
+
+function unknownFields(value, type) {
+  return isPlainObject(value) ? Object.keys(value).filter((key) => !KNOWN_FIELDS[type].includes(key)) : [];
+}
+
 function isPlainObject(value) {
   return typeof value === "object" && value !== null && !Array.isArray(value);
 }
@@ -169,6 +190,10 @@ export function validateDatabase(db) {
     if (!isPlainObject(title)) {
       err(`${label}: must be an object`);
       return;
+    }
+
+    for (const [type, value] of [["title", title], ["review", title.review], ["provenance", title.provenance]]) {
+      for (const key of unknownFields(value, type)) err(`${label}: unknown ${type} field "${key}"`);
     }
 
     if (typeof title.slug !== "string" || title.slug.trim() === "") {
@@ -359,6 +384,11 @@ export function validateDatabase(db) {
       }
       if (typeof episode.kind !== "string" || episode.kind.trim() === "") {
         err(`${epLabel}: kind must be a non-empty string`);
+      }
+      for (const key of unknownFields(episode, "episode")) err(`${epLabel}: unknown episode field "${key}"`);
+      const kinds = KINDS_BY_STATUS[episode.status];
+      if (kinds && typeof episode.kind === "string" && episode.kind.trim() !== "" && !kinds.includes(episode.kind)) {
+        err(`${epLabel}: kind "${episode.kind}" does not match status "${episode.status}"`);
       }
       if (episode.title !== undefined && typeof episode.title !== "string") {
         err(`${epLabel}: title must be a string when present`);

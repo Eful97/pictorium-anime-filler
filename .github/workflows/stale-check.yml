@@ -17,15 +17,23 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: 20
+      - name: Read the previous report
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue list --label stale-check --state open --json body --jq '.[0].body // ""' > previous-report.md
       - name: Compare DB with TMDB
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
-        run: node check-stale.mjs stale-report.md
+        run: node check-stale.mjs stale-report.md previous-report.md
       - name: Find popular titles missing from the DB
+        if: ${{ !cancelled() }}
         run: |
+          # A failed TMDB step must not lose the rest, nor the state kept for the next run.
+          [ -f stale-report.md ] || { echo "**Controllo TMDB fallito in questa esecuzione.**"; grep '<!-- state:' previous-report.md || true; } > stale-report.md
           node check-missing.mjs missing-report.md
           cat missing-report.md >> stale-report.md
       - name: Update the weekly issue
+        if: ${{ !cancelled() }}
         env:
           GH_TOKEN: ${{ github.token }}
           TITLE: "Titoli da aggiornare (controllo settimanale)"
