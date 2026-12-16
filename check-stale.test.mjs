@@ -16,9 +16,10 @@ test("differences are classified in both directions", () => {
   assert.equal(classify(12, { sum: 900, aired: 900 }), "structural");
 });
 test("ignore entries expire by count and date", () => {
-  assert.equal(isIgnored(10, 10, "2026-01-01"), true);
-  assert.equal(isIgnored(10, 11, "2026-01-01"), false);
-  assert.equal(isIgnored({ tmdb: 10, until: "2026-01-01" }, 10, "2026-01-02"), false);
+  assert.equal(isIgnored(10, { sum: 10, aired: 9 }, "2026-01-01"), true);
+  assert.equal(isIgnored(10, { sum: 11, aired: 9 }, "2026-01-01"), false);
+  assert.equal(isIgnored({ tmdb: 10, until: "2026-01-01" }, { sum: 10, aired: 9 }, "2026-01-02"), false);
+  assert.equal(isIgnored({ tmdb: 10, aired: 8 }, { sum: 10, aired: 9 }, "2026-01-01"), false);
 });
 test("report marks new and resolved titles against the previous one", () => {
   const row = (slug) => ({ slug, title: slug, total: 1, sum: 2, aired: 2, kind: "new" });
@@ -26,4 +27,11 @@ test("report marks new and resolved titles against the previous one", () => {
   const next = buildReport([row("b")], { date: "d", checked: 2, previous: first });
   assert.match(next, /\| nuovo \|/);
   assert.match(next, /Risolti dall'ultimo controllo: `a`/);
+});
+
+test("unknown air data is not counted as aired, and a new airing is marked", () => {
+  assert.equal(classify(12, tmdbCounts(show(null))), "unknown");
+  const row = (aired) => ({ slug: "a", title: "a", total: 1, sum: 3, aired, kind: "new" });
+  const first = buildReport([row(2)], { date: "d", checked: 1 });
+  assert.match(buildReport([row(3)], { date: "d", checked: 1, previous: first }), /\| cambiato \|/);
 });
