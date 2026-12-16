@@ -4,7 +4,7 @@
  *
  *   node manifest.mjs                 write manifest.json
  *   node manifest.mjs --check         fail when manifest.json is stale
- *   node manifest.mjs --diff A.json B.json [--max-drop 5] [--fail-on-removed]
+ *   node manifest.mjs --diff A.json B.json [--max-drop 5] [--max-reclass 2] [--fail-on-removed]
  *                                     report differences between two db.json
  *                                     files; exit 1 if titles or episodes drop
  *                                     by more than --max-drop percent (default 5)
@@ -77,7 +77,7 @@ export function diffDb(a, b) {
   const key = (t) => t.slug;
   const A = new Map(a.titles.map((t) => [key(t), t]));
   const B = new Map(b.titles.map((t) => [key(t), t]));
-  const r = { added: [], removed: [], changed: [], counts: { before: summarize(a), after: summarize(b) } };
+  const r = { added: [], removed: [], changed: [], reclassified: 0, counts: { before: summarize(a), after: summarize(b) } };
   for (const k of B.keys()) if (!A.has(k)) r.added.push(k);
   for (const k of A.keys()) if (!B.has(k)) r.removed.push(k);
   for (const [k, x] of A) {
@@ -97,6 +97,8 @@ export function diffDb(a, b) {
     if ((x.review?.status ?? null) !== (y.review?.status ?? null)) ch.reviewState = [x.review?.status, y.review?.status];
     if (x.source !== y.source) ch.source = [x.source, y.source];
     const rx = runs(x), ry = runs(y);
+    const old = new Map(x.episodes.map((e) => [e.number, `${e.status}/${e.kind}`]));
+    r.reclassified += y.episodes.filter((e) => old.has(e.number) && old.get(e.number) !== `${e.status}/${e.kind}`).length;
     const sx = new Set(rx.map(String)), sy = new Set(ry.map(String));
     const gone = rx.filter((v) => !sy.has(String(v))), came = ry.filter((v) => !sx.has(String(v)));
     if (gone.length || came.length) ch.ranges = { removed: gone, added: came };
@@ -105,13 +107,17 @@ export function diffDb(a, b) {
   return r;
 }
 
-export function regressions(d, maxDropPct = 5) {
+export function regressions(d, maxDropPct = 5, maxReclassPct = 2) {
   const { before, after } = d.counts;
   const out = [];
   for (const f of ["titles", "episodes"]) {
     const drop = before[f] ? ((before[f] - after[f]) / before[f]) * 100 : 0;
     if (drop > maxDropPct) out.push(`${f} dropped ${drop.toFixed(1)}% (${before[f]} -> ${after[f]})`);
   }
+  const reclass = before.episodes ? (d.reclassified / before.episodes) * 100 : 0;
+  if (reclass > maxReclassPct) out.push(`${d.reclassified} episodes reclassified (${reclass.toFixed(1)}%)`);
+  const lost = d.changed.filter((c) => c.snapshot?.[1] === "none").map((c) => c.slug);
+  if (lost.length) out.push(`titles dropped from the snapshot: ${lost.join(", ")}`);
   return out;
 }
 
@@ -140,9 +146,16 @@ function main(argv) {
       process.exitCode = 2;
       return;
     }
+    const ri = argv.indexOf("--max-reclass");
+    const maxReclass = ri >= 0 ? Number(argv[ri + 1]) : 2;
+    if (!Number.isFinite(maxReclass) || maxReclass < 0) {
+      console.error("INVALID --max-reclass: expected a non-negative number");
+      process.exitCode = 2;
+      return;
+    }
     const d = diffDb(JSON.parse(fs.readFileSync(pa, "utf8")), JSON.parse(fs.readFileSync(pb, "utf8")));
     console.log(formatDiff(d));
-    const bad = regressions(d, maxDrop);
+    const bad = regressions(d, maxDrop, maxReclass);
     if (argv.includes("--fail-on-removed") && d.removed.length) {
       bad.push(`titles removed: ${d.removed.join(", ")}`);
     }

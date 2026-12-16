@@ -1,80 +1,139 @@
 #!/usr/bin/env node
 /**
- * check-stale.mjs — read-only: list titles whose TMDB regular-season episode
- * sum is higher than `totalEpisodes` in titles/*.json. Writes nothing to titles.
+ * check-stale.mjs — read-only: compare each title's `totalEpisodes` with TMDB
+ * regular seasons, in both directions, and classify the differences. Writes
+ * nothing to titles.
  *
- * `stale-ignore.json` ({ slug: tmdbSum }) silences a title while its TMDB sum
- * is <= the acknowledged value (e.g. announced but not yet aired episodes).
+ * `stale-ignore.json` silences a difference. Value per slug: a TMDB episode sum,
+ * or `{ "tmdb": sum, "reason": "...", "until": "YYYY-MM-DD" }`. It applies while
+ * the TMDB sum has not grown past `tmdb` and `until` (if set) has not passed.
  *
- * Usage: TMDB_API_KEY=... node check-stale.mjs [report.md]
+ * Usage: TMDB_API_KEY=... node check-stale.mjs [report.md] [previous-report.md]
  */
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-const here = path.dirname(fileURLToPath(import.meta.url));
-const key = process.env.TMDB_API_KEY?.trim();
-if (!key) {
-  console.error("TMDB_API_KEY is required");
-  process.exit(2);
-}
-const ignoreFile = path.join(here, "stale-ignore.json");
-const ignore = fs.existsSync(ignoreFile) ? JSON.parse(fs.readFileSync(ignoreFile, "utf8")) : {};
+// Above this many aired-but-missing episodes it is a numbering/scope difference.
+const MAX_INCREMENT = 26;
+export const CLASSES = {
+  new: "Nuovi episodi usciti (da classificare)",
+  ahead: "Il DB ha più episodi di TMDB (controllare la numerazione)",
+  structural: "Differenza grande: numerazione o franchise diversi",
+  upcoming: "Solo annunciati, non ancora usciti",
+};
 
-async function fetchSum(id) {
+/** Sum of regular-season episodes, and how many of them have aired. */
+export function tmdbCounts(show) {
+  const seasons = (show.seasons ?? []).filter((s) => s.season_number > 0);
+  const sum = seasons.reduce((n, s) => n + (s.episode_count ?? 0), 0);
+  const last = show.last_episode_to_air;
+  if (!(last?.season_number > 0)) return { sum, aired: sum };
+  let unaired = 0;
+  for (const s of seasons) {
+    if (s.season_number > last.season_number) unaired += s.episode_count ?? 0;
+    // Some shows number episodes absolutely: then the season rest is unknown.
+    else if (s.season_number === last.season_number && last.episode_number <= s.episode_count) {
+      unaired += s.episode_count - last.episode_number;
+    }
+  }
+  return { sum, aired: sum - unaired };
+}
+
+/** Class key of a difference, or null when the title matches. */
+export function classify(total, { sum, aired }) {
+  if (sum < total) return "ahead";
+  if (sum === total) return null;
+  if (aired <= total) return "upcoming";
+  return aired - total > MAX_INCREMENT ? "structural" : "new";
+}
+
+export function isIgnored(entry, sum, today) {
+  if (entry === undefined) return false;
+  const { tmdb, until } = typeof entry === "number" ? { tmdb: entry } : entry;
+  return sum <= tmdb && (!until || today <= until);
+}
+
+/** Markdown report; a hidden state comment lets the next run show what changed. */
+export function buildReport(rows, { date, checked, failed = [], previous = "" }) {
+  const before = JSON.parse(previous.match(/<!-- state:(.*?) -->/)?.[1] ?? "null");
+  const state = Object.fromEntries(rows.map((r) => [r.slug, r.sum]));
+  // A title TMDB could not answer for keeps its old state.
+  for (const slug of failed) if (before?.[slug] !== undefined) state[slug] = before[slug];
+  const lines = [`Ultimo controllo: ${date} (${checked} titoli controllati su TMDB)`, ""];
+  if (!rows.length) lines.push("Tutti i titoli sono aggiornati.");
+  for (const [key, heading] of Object.entries(CLASSES)) {
+    const group = rows.filter((r) => r.kind === key);
+    if (!group.length) continue;
+    lines.push("", `### ${heading} (${group.length})`, "", "| Titolo | DB | TMDB | Usciti | |", "|---|---|---|---|---|");
+    for (const r of group) {
+      const mark = !before ? "" : before[r.slug] === undefined ? "nuovo" : before[r.slug] !== r.sum ? "cambiato" : "";
+      lines.push(`| ${r.title} (\`${r.slug}\`) | ${r.total} | ${r.sum} | ${r.aired} | ${mark} |`);
+    }
+  }
+  const resolved = Object.keys(before ?? {}).filter((slug) => !(slug in state));
+  if (resolved.length) lines.push("", `Risolti dall'ultimo controllo: ${resolved.map((s) => `\`${s}\``).join(", ")}`);
+  if (failed.length) lines.push("", `Non verificabili su TMDB: ${failed.map((s) => `\`${s}\``).join(", ")}`);
+  lines.push("", `<!-- state:${JSON.stringify(state)} -->`);
+  return `${lines.join("\n")}\n`;
+}
+
+async function fetchShow(id, key) {
   for (let attempt = 1; attempt <= 4; attempt += 1) {
     const res = await fetch(`https://api.themoviedb.org/3/tv/${id}?api_key=${key}&language=en-US`);
     if (res.status === 429 || res.status >= 500) {
       await new Promise((r) => setTimeout(r, 2000 * attempt));
       continue;
     }
-    if (!res.ok) return null;
-    const data = await res.json();
-    return (data.seasons ?? [])
-      .filter((s) => s.season_number > 0)
-      .reduce((total, s) => total + (s.episode_count ?? 0), 0);
+    return res.ok ? res.json() : null;
   }
   return null;
 }
 
-const titles = fs
-  .readdirSync(path.join(here, "titles"))
-  .filter((f) => f.endsWith(".json"))
-  .sort()
-  .map((f) => JSON.parse(fs.readFileSync(path.join(here, "titles", f), "utf8")))
-  .filter((t) => t.tmdbId && (t.tmdbSide ?? "tv") === "tv");
-
-const stale = [];
-const failed = [];
-let cursor = 0;
-async function worker() {
-  while (cursor < titles.length) {
-    const t = titles[cursor++];
-    const sum = await fetchSum(t.tmdbId);
-    if (sum === null) failed.push(t.slug);
-    else if (sum > t.totalEpisodes && sum > (ignore[t.slug] ?? 0)) stale.push({ t, sum });
+async function main() {
+  const here = path.dirname(fileURLToPath(import.meta.url));
+  const key = process.env.TMDB_API_KEY?.trim();
+  if (!key) {
+    console.error("TMDB_API_KEY is required");
+    process.exit(2);
   }
-}
-await Promise.all(Array.from({ length: 6 }, worker));
+  const [out = "stale-report.md", previousFile] = process.argv.slice(2);
+  const previous = previousFile && fs.existsSync(previousFile) ? fs.readFileSync(previousFile, "utf8") : "";
+  const ignoreFile = path.join(here, "stale-ignore.json");
+  const ignore = fs.existsSync(ignoreFile) ? JSON.parse(fs.readFileSync(ignoreFile, "utf8")) : {};
+  const titles = fs
+    .readdirSync(path.join(here, "titles"))
+    .filter((f) => f.endsWith(".json"))
+    .sort()
+    .map((f) => JSON.parse(fs.readFileSync(path.join(here, "titles", f), "utf8")))
+    .filter((t) => t.tmdbId && (t.tmdbSide ?? "tv") === "tv");
 
-if (failed.length > titles.length * 0.2) {
-  console.error(`TMDB lookup failed for ${failed.length}/${titles.length} titles (bad key or outage); aborting`);
-  process.exit(1);
-}
-
-stale.sort((a, b) => b.sum - b.t.totalEpisodes - (a.sum - a.t.totalEpisodes));
-const date = new Date().toISOString().slice(0, 10);
-const lines = [`Ultimo controllo: ${date} (${titles.length} titoli controllati su TMDB)`, ""];
-if (stale.length === 0) lines.push("Tutti i titoli sono aggiornati.");
-else {
-  lines.push(`**${stale.length} titoli da aggiornare** (TMDB ha più episodi del DB):`, "");
-  lines.push("| Titolo | DB | TMDB | Mancano |", "|---|---|---|---|");
-  for (const { t, sum } of stale) {
-    const from = t.totalEpisodes + 1;
-    lines.push(`| ${t.title} (\`${t.slug}\`) | ${t.totalEpisodes} | ${sum} | ${from === sum ? from : `${from}–${sum}`} |`);
+  const date = new Date().toISOString().slice(0, 10);
+  const rows = [];
+  const failed = [];
+  let cursor = 0;
+  async function worker() {
+    while (cursor < titles.length) {
+      const t = titles[cursor++];
+      const show = await fetchShow(t.tmdbId, key);
+      if (!show) { failed.push(t.slug); continue; }
+      const counts = tmdbCounts(show);
+      const kind = classify(t.totalEpisodes, counts);
+      if (kind && !isIgnored(ignore[t.slug], counts.sum, date)) {
+        rows.push({ slug: t.slug, title: t.title, total: t.totalEpisodes, kind, ...counts });
+      }
+    }
   }
+  await Promise.all(Array.from({ length: 6 }, worker));
+
+  if (failed.length > titles.length * 0.2) {
+    console.error(`TMDB lookup failed for ${failed.length}/${titles.length} titles (bad key or outage); aborting`);
+    process.exit(1);
+  }
+  rows.sort((a, b) => Math.abs(b.sum - b.total) - Math.abs(a.sum - a.total) || a.slug.localeCompare(b.slug));
+  const report = buildReport(rows, { date, checked: titles.length, failed: failed.sort(), previous });
+  fs.writeFileSync(out, report, "utf8");
+  console.log(report);
 }
-if (failed.length) lines.push("", `Non verificabili su TMDB: ${failed.map((s) => `\`${s}\``).join(", ")}`);
-const out = process.argv[2] ?? "stale-report.md";
-fs.writeFileSync(out, `${lines.join("\n")}\n`, "utf8");
-console.log(lines.join("\n"));
+
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) await main();

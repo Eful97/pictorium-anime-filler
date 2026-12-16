@@ -240,3 +240,34 @@ sorts titles by slug, and rewrites `db.json`. Never edit `db.json` by hand.
   `ATTRIBUTION.md`).
 - Third-party material keeps its own attribution and license; record it in
   `source`, `sourceRevision`, and `DATA_SOURCES.md` before importing any row.
+
+## Snapshot `generatedAt`
+
+`meta.generatedAt` is the time the snapshot was **first** generated for the
+current `db.json` hash (`meta.sourceSha256`). Regenerating without data changes
+keeps it, even when the script or the attribution text changed.
+
+## `totalEpisodes` and `knownThrough`
+
+`totalEpisodes` is the episode total of the series; `knownThrough` is the
+classified prefix. An airing title whose announced episodes are not classified
+yet sets `totalEpisodes` to the series total and `knownThrough` to the last
+classified episode, so the snapshot marks it `partial`.
+
+## Strict fields and regression gate
+
+`validate-db.mjs` rejects unknown fields in a title, `review`, `provenance` or
+an episode, and a `kind` that does not match the episode `status`.
+
+On pull requests `manifest.mjs --diff` also fails when more than 2% of episodes
+are reclassified or a title leaves the snapshot. For a deliberate change of that
+size, raise the threshold (`--max-reclass`) in that pull request.
+
+## Maintenance checks
+
+- `check-stale.mjs` (weekly): compares episode totals with TMDB in both
+  directions and classifies them (new, database ahead, structural, announced).
+  `stale-ignore.json` values are a TMDB sum or
+  `{ "tmdb": sum, "reason": "...", "until": "YYYY-MM-DD" }`.
+- `compare-fillerlists.mjs` (manual): range-by-range comparison with
+  FillerLists. It only writes a report.
