@@ -66,7 +66,7 @@ cross-check only.
 | `sourceRevision` | string \| null | Revision/version of the pinned source. |
 | `episodes` | array | Empty is valid. Non-empty rows are strict `1..totalEpisodes` lists, except titles carrying a raw-numbering review flag (see below). |
 | `updatedAt` | ISO string | Last edit timestamp. |
-| `review.status` | string | `needs-review` or `verified`. |
+| `review.status` | string | `needs-review`, `verified` or `quarantined` (kept in the DB, left out of the snapshot). |
 | `review.flags` | string[] | Diagnostic flags; see below. |
 | `provenance.plannedSource` | string | Planned origin, currently a TBD placeholder. |
 | `provenance.contamination` | object | Both booleans must be `false`. |
@@ -125,7 +125,7 @@ rule applies.
    - on titles carrying a raw-numbering review flag: non-negative integer
      `number`; source numbering, bounds, gaps and duplicates are reviewed via
      the flag instead of being enforced.
-7. `review.status` is `needs-review` or `verified`.
+7. `review.status` is `needs-review`, `verified` or `quarantined`.
 8. No row is `verified` without a pinned `source` + `sourceRevision` and a
    second-signal review.
 

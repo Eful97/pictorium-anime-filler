@@ -19,7 +19,8 @@
       "manhwa-canon": 64
     },
     "byReviewState": {
-      "needs-review": 300
+      "needs-review": 297,
+      "quarantined": 3
     },
     "bySource": {
       "anime_filler.md": 257,
@@ -37,19 +38,19 @@
     "coarseTitles": 3,
     "coarseEpisodes": 2544,
     "snapshot": {
-      "records": 300,
-      "skipped": 0,
+      "records": 297,
+      "skipped": 3,
       "partial": 0
     }
   },
   "artifacts": {
     "db.json": {
-      "bytes": 2638964,
-      "sha256": "77c354cee370880a3815ef7739aacd30b825c677f1a895a0fe07bc2220b6bdcf"
+      "bytes": 2638961,
+      "sha256": "aedc40c445cd100f544eb2d0b23b016983c2928f7cd2c74c20780ed7c0b4bda3"
     },
     "anime-filler-own-map.json": {
-      "bytes": 63208,
-      "sha256": "e9ef1b827855474d7d0c50c6d8f1c5189c8c16a3f9e0e89af28e6e459699daf1"
+      "bytes": 63139,
+      "sha256": "3b92fb1bee4af6bdb32a70092dc5d3381762762e62a0b958cf701fe0dd695d6b"
     }
   }
 }

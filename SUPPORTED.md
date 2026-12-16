@@ -1,6 +1,6 @@
 # Supported anime
 
-300 anime with MAL and TMDB ids. All are emitted in the Pictorium snapshot.
+300 anime with MAL and TMDB ids. 297 are emitted in the Pictorium snapshot; the remaining 3 are excluded because they are quarantined or have numbering anomalies (flagged in the DB).
 
 | Title | Episodes | MAL | TMDB | Snapshot |
 |---|---:|---:|---:|:---:|
@@ -56,7 +56,7 @@
 | Cobra: The Animation | 13 | 5032 | 35460 | yes |
 | Code Geass: Lelouch of the Rebellion | 50 | 1575 | 31724 | yes |
 | Cowboy Bebop | 27 | 1 | 30991 | yes |
-| Crayon Shin-chan | 1375 | 966 | 30623 | yes |
+| Crayon Shin-chan | 1375 | 966 | 30623 | no |
 | D-Frag! | 12 | 20031 | 68634 | yes |
 | Dagashi Kashi | 24 | 31636 | 65523 | yes |
 | DAN DA DAN | 24 | 57334 | 240411 | yes |
@@ -75,7 +75,7 @@
 | Digimon Adventure | 54 | 552 | 31654 | yes |
 | Digimon Adventure: | 67 | 41074 | 98034 | yes |
 | DON'T TOY WITH ME, MISS NAGATORO (Ijiranaide, Nagatoro-san) | 24 | 42361 | 105556 | yes |
-| Doraemon (2005) | 945 | 8687 | 65733 | yes |
+| Doraemon (2005) | 945 | 8687 | 65733 | no |
 | Dorohedoro | 23 | 38668 | 94404 | yes |
 | Dororo (2019) | 24 | 37520 | 83100 | yes |
 | Dr. STONE | 94 | 38691 | 86031 | yes |
@@ -151,7 +151,7 @@
 | Kabaneri of the Iron Fortress | 12 | 28623 | 65945 | yes |
 | Kaguya-sama: Love is War | 41 | 37999 | 83121 | yes |
 | Kaiju No. 8 (Kaijuu 8-gou) | 23 | 52588 | 207468 | yes |
-| Kaiketsu Zorori | 224 | 3638 | 45535 | yes |
+| Kaiketsu Zorori | 224 | 3638 | 45535 | no |
 | Kamisama Kiss (Kamisama Hajimemashita) | 30 | 14713 | 62741 | yes |
 | KenIchi: The Mightiest Disciple | 50 | 1559 | 37585 | yes |
 | KILL la KILL | 25 | 18679 | 60728 | yes |

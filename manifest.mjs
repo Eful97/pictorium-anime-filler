@@ -116,7 +116,8 @@ export function regressions(d, maxDropPct = 5, maxReclassPct = 2) {
   }
   const reclass = before.episodes ? (d.reclassified / before.episodes) * 100 : 0;
   if (reclass > maxReclassPct) out.push(`${d.reclassified} episodes reclassified (${reclass.toFixed(1)}%)`);
-  const lost = d.changed.filter((c) => c.snapshot?.[1] === "none").map((c) => c.slug);
+  // Quarantine is an explicit decision, not an accidental loss.
+  const lost = d.changed.filter((c) => c.snapshot?.[1] === "none" && c.reviewState?.[1] !== "quarantined").map((c) => c.slug);
   if (lost.length) out.push(`titles dropped from the snapshot: ${lost.join(", ")}`);
   return out;
 }
