@@ -66564,7 +66564,8 @@
           "id-from-anilist-fribb",
           "ids-unverified-upstream",
           "id-episode-mismatch:13vs32",
-          "tmdb-sum-mismatch:25vs32"
+          "tmdb-sum-mismatch:25vs32",
+          "publish-through-tmdb:25"
         ]
       },
       "provenance": {
@@ -66574,7 +66575,8 @@
           "skipthefillerPages": false
         }
       },
-      "tmdbSide": "tv"
+      "tmdbSide": "tv",
+      "publishThrough": 25
     },
     {
       "slug": "katekyo-hitman-reborn",

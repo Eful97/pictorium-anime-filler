@@ -40,17 +40,17 @@
     "snapshot": {
       "records": 297,
       "skipped": 3,
-      "partial": 2
+      "partial": 3
     }
   },
   "artifacts": {
     "db.json": {
-      "bytes": 2639180,
-      "sha256": "d7379aeb3ad1d7b6c9191ff216601afc9ef3bf57b317424e218bb756b5d1cfd2"
+      "bytes": 2639245,
+      "sha256": "622aac5748c3fa1386079b6f8f655660eba87d3f5938756df3e4f994d3039927"
     },
     "anime-filler-own-map.json": {
-      "bytes": 62900,
-      "sha256": "cf510adcf0717c1481c761c4b6c40a112cbef97047d8b17cf466f443823551cd"
+      "bytes": 62882,
+      "sha256": "18d87c4cdd60d882b1477c355768124d8c30d905860cc6f47795bfe420ee099c"
     }
   }
 }
