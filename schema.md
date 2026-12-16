@@ -70,7 +70,7 @@ cross-check only.
 | `review.flags` | string[] | Diagnostic flags; see below. |
 | `provenance.plannedSource` | string | Planned origin, currently a TBD placeholder. |
 | `provenance.contamination` | object | Both booleans must be `false`. |
-| `provenance.license` | string | Optional while `needs-review`; **required** for `review.status: "verified"` (together with `source` and `sourceRevision`). Never fill it without a documented basis. |
+| `provenance.license` | string | Optional while `needs-review`; **required** for `review.status: "verified"` (together with `source` and `sourceRevision`); for verified rows it must be `CC BY-SA 4.0`, `CC BY 4.0` (also in SPDX form) or `CC0-1.0`, `sourceRevision` must be `YYYY-MM-DD@sha256:<64 hex>`. Never fill it without a documented basis. |
 
 ### `episodes[]` (when populated)
 
@@ -229,7 +229,7 @@ network access.
 
 `node build-db.mjs` validates unique slugs and unique non-null MAL/TMDB ids,
 sorts titles by slug, and rewrites `db.json`. Never edit `db.json` by hand.
-`to-pictorium-snapshot.mjs` emits the Pictorium `schemaVersion 2` snapshot
+`to-pictorium-snapshot.mjs` emits the Pictorium `schemaVersion 3` snapshot
 (`manga`/`anime`/`filler`/`mixed` ranges) from the same source data.
 
 ## Licensing boundary

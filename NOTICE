@@ -17,20 +17,14 @@ whose provenance has not been verified. Such material remains subject to the
 applicable source terms and to its review status.
 
 In particular:
-- Rows derived from the local `anime_filler.md` range list (261 titles at the
-  time of writing) are NOT certified as freely relicensable: the origin,
-  compiler, revision and license of that file are not established. The
-  maintainer decision on them (verify independently, replace progressively,
-  quarantine, or remove) is pending. See ATTRIBUTION.md.
-- Rows supplied by the maintainer on 2026-12-06 (39 titles) are covered only to
-  the extent the maintainer holds the rights; whether they derive from a
-  third-party source is not recorded.
-- Titles marked `needs-review` (currently all of them) or `quarantined` carry no
-  warranty of reusability until their provenance is clarified.
+- The data was compiled by consulting various online sources, including sites
+  such as Anime Filler List; every title was personally checked by the
+  maintainer. The sources consulted were not recorded per title.
 - MAL, TMDB and AniList identifiers are factual references. They were resolved
   with AniList title search and Fribb/anime-lists; upstream terms are not
   asserted or relicensed here (see DATA_SOURCES.md).
-- No Anime Filler List (AFL) HTML and no SkipTheFiller page content is included.
+- No Anime Filler List (AFL) HTML and no SkipTheFiller page content is stored
+  in this repository.
 - Pictorium's existing anime filler snapshot is a separate artifact under
   CC BY 4.0. It is not merged into this database and the two must not be
   presented under a single license.

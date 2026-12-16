@@ -19,10 +19,18 @@ const ARTIFACTS = ["db.json", "anime-filler-own-map.json"];
 const bump = (o, k) => { o[k] = (o[k] ?? 0) + 1; };
 
 export function summarize(db) {
-  const c = { titles: db.titles.length, episodes: 0, byStatus: {}, byKind: {}, byReviewState: {}, bySource: {} };
+  const c = { titles: db.titles.length, episodes: 0, byStatus: {}, byKind: {}, byReviewState: {}, bySource: {}, byPlannedSource: {}, byLicense: {}, airingTitles: 0, airingEpisodes: 0, coarseTitles: 0, coarseEpisodes: 0 };
   for (const t of db.titles) {
     bump(c.byReviewState, t.review?.status ?? "none");
     bump(c.bySource, t.source ?? "none");
+    bump(c.byPlannedSource, t.provenance?.plannedSource ?? "none");
+    bump(c.byLicense, t.provenance?.license ?? "none");
+    for (const [flag, key] of [["airing", "airing"], ["coarse-all-anime-canon", "coarse"]]) {
+      if (t.review?.flags?.includes(flag)) {
+        c[`${key}Titles`]++;
+        c[`${key}Episodes`] += t.episodes.length;
+      }
+    }
     for (const e of t.episodes) {
       c.episodes++;
       bump(c.byStatus, e.status);
@@ -38,7 +46,13 @@ export function buildManifest(files) {
     artifacts[name] = { bytes: buf.length, sha256: crypto.createHash("sha256").update(buf).digest("hex") };
   }
   const db = JSON.parse(files["db.json"].toString("utf8"));
-  return { schemaVersion: 1, counts: summarize(db), artifacts };
+  const counts = summarize(db);
+  const snapshot = files["anime-filler-own-map.json"];
+  if (snapshot) {
+    const { records, skipped, partial } = JSON.parse(snapshot.toString("utf8")).meta.counts;
+    counts.snapshot = { records, skipped, partial };
+  }
+  return { schemaVersion: 1, counts, artifacts };
 }
 
 // Contiguous [start, end, "status/kind"] runs of one title's episodes.

@@ -12,16 +12,16 @@ documentation and classifications they can license. Code is MIT
 `NOTICE`; sources and their roles are in `DATA_SOURCES.md`. The data is
 best-effort and every row is still `needs-review`.
 
-## No AFL / SkipTheFiller content claimed
+## Sources consulted
 
-**No rows in this repository are claimed to originate from Anime Filler List
-(AFL) or SkipTheFiller.** The contamination flags in `db.json` are `false` for
-`aflHtml` and `skipthefillerPages`, and no AFL HTML or SkipTheFiller page content
-is stored here.
+The data was compiled by consulting various online sources, including sites
+such as Anime Filler List (AFL); every title was personally checked by the
+maintainer. The sources consulted were not recorded per title.
 
-If a future contribution ever imports such material, it must be explicitly
-recorded, attributed, and reviewed — and this statement must be revised. The
-filler DB is not a scrape of those sites.
+No AFL HTML or SkipTheFiller page content is stored in this repository (the
+`aflHtml` and `skipthefillerPages` contamination flags in `db.json` are
+`false`). Those flags cover copied pages only; they do not mean that no site was
+consulted.
 
 ## Third-party material
 
@@ -66,18 +66,16 @@ Open an issue in https://github.com/Eful97/pictorium-anime-filler/issues with th
 source at fault. Do not publish disputed material until the maintainer resolves
 the attribution or removes the row.
 
-## Provenance status (factual summary)
+## Provenance status
 
-| Group | Titles | What is known | What is NOT known |
-|---|---:|---|---|
-| Imported from local `anime_filler.md` | 261 | Rows come from that file (`provenance.plannedSource` is still the placeholder `direct-viewing-or-fandom-dump-TBD`). | Original compiler, URL, revision, license. |
-| Supplied by the maintainer on 2026-12-06 | 39 | `provenance.plannedSource` = `user-supplied-2026-12-06`; flags `episodes-user-supplied`, `coarse-all-anime-canon`, `airing`. | Whether the maintainer derived them from a third-party source. |
-| MAL/TMDB identifiers | 300 | Resolved via AniList title search and Fribb/anime-lists (flag `id-from-anilist-fribb`); about 20 long series also carry an `identity` block from a MAL/AniZip/TMDB check. | No identifier is verified upstream beyond that check (`ids-unverified-upstream`). |
+All titles were personally checked by the maintainer (statement of
+2026-12-16). See "Sources consulted" above.
 
-All rows stay `needs-review`. The validator refuses `verified` unless `source`,
-`sourceRevision` and `provenance.license` are all set, so nothing can be
-presented as redistributable without a recorded basis. Until the origin of
-`anime_filler.md` is established, the CC BY-SA 4.0 statement above applies only
-to what the repository owner can license, and the `anime_filler.md`-derived rows
-are not certified as freely relicensable. Maintainer decision pending: verify
-independently, replace progressively, quarantine, or remove.
+| Group | Titles | Notes |
+|---|---:|---|
+| Imported via local `anime_filler.md` | 261 | `provenance.plannedSource` still holds the placeholder `direct-viewing-or-fandom-dump-TBD`. |
+| Supplied by the maintainer on 2026-12-06 | 39 | `provenance.plannedSource` = `user-supplied-2026-12-06`. |
+| MAL/TMDB identifiers | 300 | Resolved via AniList title search and Fribb/anime-lists; no identifier is verified upstream (`ids-unverified-upstream`). |
+
+All rows stay `needs-review` until `source`, `sourceRevision` and
+`provenance.license` are recorded (enforced by `validate-db.mjs`).
