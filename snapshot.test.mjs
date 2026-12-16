@@ -95,3 +95,10 @@ test("quarantined titles are left out of the snapshot", async () => {
   const { convertTitle } = await import("./to-pictorium-snapshot.mjs");
   assert.equal(convertTitle({ tmdbId: 1, review: { status: "quarantined" } }).reason, "quarantined");
 });
+
+test("publishThrough truncates the snapshot record without dropping rows", async () => {
+  const { convertTitle } = await import("./to-pictorium-snapshot.mjs");
+  const episodes = [1, 2, 3].map((number) => ({ number, status: "filler", kind: "filler" }));
+  const { record } = convertTitle({ tmdbId: 1, totalEpisodes: 3, publishThrough: 2, episodes });
+  assert.deepEqual([record.n, record.partial, record.ranges], [2, true, [[1, 2, "filler"]]]);
+});

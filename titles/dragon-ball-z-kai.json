@@ -843,7 +843,7 @@
       "kind": "mixed"
     }
   ],
-  "updatedAt": "2026-11-09T00:00:00.000Z",
+  "updatedAt": "2026-12-16T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [
@@ -862,5 +862,6 @@
       "skipthefillerPages": false
     }
   },
-  "tmdbSide": "tv"
+  "tmdbSide": "tv",
+  "publishThrough": 97
 }

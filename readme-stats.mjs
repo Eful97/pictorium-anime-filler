@@ -43,11 +43,11 @@ const snap = JSON.parse(readFileSync("anime-filler-own-map.json", "utf8"));
 const emitted = new Set(snap.records.map((r) => r.t));
 const rows = [...db.titles]
   .sort((a, b) => a.title.localeCompare(b.title, "en", { sensitivity: "base" }))
-  .map((t) => `| ${t.title} | ${t.totalEpisodes} | ${t.malId} | ${t.tmdbId} | ${emitted.has(t.tmdbId) ? "yes" : "no"} |`);
+  .map((t) => `| ${t.title} | ${t.totalEpisodes} | ${t.malId ?? "-"} | ${t.tmdbId} | ${emitted.has(t.tmdbId) ? "yes" : "no"} |`);
 const out = emitted.size;
 const supported = `# Supported anime
 
-${db.titles.length} anime with MAL and TMDB ids. ${
+${db.titles.length} anime with a TMDB id (and a MAL id where one exists). ${
   out === db.titles.length
     ? "All are emitted in the Pictorium snapshot."
     : `${out} are emitted in the Pictorium snapshot; the remaining ${db.titles.length - out} are excluded because they are quarantined or have numbering anomalies (flagged in the DB).`

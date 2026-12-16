@@ -1,9 +1,9 @@
 {
   "slug": "rwby",
   "title": "RWBY",
-  "malId": 51381,
-  "tmdbId": 195966,
-  "totalEpisodes": 40,
+  "malId": null,
+  "tmdbId": 50137,
+  "totalEpisodes": 116,
   "source": "anime_filler.md",
   "sourceRevision": null,
   "episodes": [
@@ -208,17 +208,15 @@
       "kind": "anime-canon"
     }
   ],
-  "updatedAt": "2026-11-08T00:00:00.000Z",
+  "updatedAt": "2026-12-16T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [
       "source-not-pinned",
       "md-split-available",
       "episodes-from-md",
-      "id-from-anilist-fribb",
       "ids-unverified-upstream",
-      "id-episode-mismatch:12vs40",
-      "tmdb-sum-mismatch:12vs40"
+      "id-corrected-2026-12-16"
     ]
   },
   "provenance": {
@@ -228,5 +226,6 @@
       "skipthefillerPages": false
     }
   },
-  "tmdbSide": "tv"
+  "tmdbSide": "tv",
+  "knownThrough": 40
 }

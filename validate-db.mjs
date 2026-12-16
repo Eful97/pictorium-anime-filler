@@ -52,7 +52,7 @@ export const KINDS_BY_STATUS = {
 
 // Closed field sets: a typo must fail instead of being silently ignored.
 const KNOWN_FIELDS = {
-  title: ["slug", "title", "malId", "tmdbId", "tmdbSide", "totalEpisodes", "knownThrough", "source",
+  title: ["slug", "title", "malId", "tmdbId", "tmdbSide", "totalEpisodes", "knownThrough", "publishThrough", "source",
     "sourceRevision", "episodes", "updatedAt", "review", "provenance"],
   review: ["status", "flags"],
   provenance: ["plannedSource", "license", "contamination", "identity"],
@@ -325,6 +325,9 @@ export function validateDatabase(db) {
       } else {
         limit = title.knownThrough;
       }
+    }
+    if (title.publishThrough !== undefined && (!isPositiveInteger(title.publishThrough) || title.publishThrough > limit)) {
+      err(`${label}: publishThrough must be an integer in 1..${limit}`);
     }
     // 1..N list or a raw anime_filler.md range declared by review flags.
     if (!Array.isArray(title.episodes)) {

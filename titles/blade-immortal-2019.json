@@ -1,8 +1,8 @@
 {
   "slug": "blade-immortal-2019",
   "title": "Blade of the Immortal (2019)",
-  "malId": 4151,
-  "tmdbId": 34697,
+  "malId": 39806,
+  "tmdbId": 92090,
   "totalEpisodes": 24,
   "source": "anime_filler.md",
   "sourceRevision": null,
@@ -128,17 +128,15 @@
       "kind": "manga-canon"
     }
   ],
-  "updatedAt": "2026-11-08T00:00:00.000Z",
+  "updatedAt": "2026-12-16T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [
       "source-not-pinned",
       "md-split-available",
       "episodes-from-md",
-      "id-from-anilist-fribb",
       "ids-unverified-upstream",
-      "id-episode-mismatch:13vs24",
-      "tmdb-sum-mismatch:13vs24"
+      "id-corrected-2026-12-16"
     ]
   },
   "provenance": {
