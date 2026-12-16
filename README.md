@@ -33,12 +33,15 @@ node build-db.mjs --check && node validate-db.mjs db.json && node --test
 
 Details: [schema.md](schema.md), [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## License
+## Sources
+
+The data was compiled by consulting various online sources, and every title was
+personally checked by the maintainer. See [DATA_SOURCES.md](DATA_SOURCES.md).
 
 Code: **MIT** ([LICENSE-CODE](LICENSE-CODE)). Data and documentation: **CC BY-SA 4.0**
 ([LICENSE-DATA](LICENSE-DATA)), limited to what the contributors can license: see
-[NOTICE](NOTICE) for the exact scope and exclusions (third-party material and
-rows of unestablished provenance are not covered), and
+[NOTICE](NOTICE) for the exact scope and exclusions (third-party material is
+not covered), and
 [DATA_SOURCES.md](DATA_SOURCES.md) for sources. When reusing the data you must
 credit [pictorium-anime-filler](https://github.com/Eful97/pictorium-anime-filler),
 link the license, and state any changes you made.

@@ -22,6 +22,9 @@ export const STATUS_CODES = ["canon", "filler", "mixed", "recap"];
 export const REVIEW_STATUSES = ["needs-review", "verified"];
 export const MIN_TITLE_COUNT = 300;
 
+/** Licenses a `verified` row may declare (compatible with a CC BY-SA 4.0 DB). */
+export const VERIFIED_LICENSES = ["CC BY-SA 4.0", "CC-BY-SA-4.0", "CC BY 4.0", "CC-BY-4.0", "CC0-1.0"];
+
 /**
  * Flags that declare a title's `episodes[]` as RAW anime_filler.md range rows
  * (zero-based runs, offset starts, partial/unknown runs, out-of-bounds or
@@ -259,6 +262,8 @@ export function validateDatabase(db) {
           title.sourceRevision.trim() === ""
         ) {
           err(`${label}: verified rows require a pinned sourceRevision`);
+        } else if (!/^\d{4}-\d{2}-\d{2}@sha256:[0-9a-f]{64}$/.test(title.sourceRevision)) {
+          err(`${label}: verified rows require sourceRevision as YYYY-MM-DD@sha256:<64 hex>`);
         }
         if (
           !isPlainObject(title.provenance) ||
@@ -266,6 +271,8 @@ export function validateDatabase(db) {
           title.provenance.license.trim() === ""
         ) {
           err(`${label}: verified rows require provenance.license`);
+        } else if (!VERIFIED_LICENSES.includes(title.provenance.license)) {
+          err(`${label}: verified rows require provenance.license in ${VERIFIED_LICENSES.join(" | ")}`);
         }
       }
     }

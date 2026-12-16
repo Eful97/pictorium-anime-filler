@@ -200,6 +200,18 @@ test("verified rows require a pinned source and sourceRevision", () => {
   expectError(errors, /verified rows require provenance\.license/);
 });
 
+test("verified gate rejects loose revision and unlisted license", () => {
+  const errors = errorsAfter((db) => {
+    const title = db.titles[0];
+    title.review.status = "verified";
+    title.source = "src";
+    title.sourceRevision = "latest";
+    title.provenance.license = "whatever";
+  });
+  expectError(errors, /sourceRevision as/);
+  expectError(errors, /provenance\.license in/);
+});
+
 test("CLI rejects an invalid database with exit code 1 and a message", () => {
   const tmpDir = mkdtempSync(path.join(here, ".tmp-cli-"));
   try {

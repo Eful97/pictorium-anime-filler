@@ -84,7 +84,7 @@ test("validator: raw-numbering rows beyond knownThrough rejected", () => {
 
 test("validator: verified requires license, passes when complete", () => {
   const verify = (t, license) => {
-    t.review.status = "verified"; t.source = "src"; t.sourceRevision = "rev";
+    t.review.status = "verified"; t.source = "src"; t.sourceRevision = `2026-12-16@sha256:${"a".repeat(64)}`;
     if (license) t.provenance.license = license;
   };
   assert.ok(errorsFor((t) => verify(t)).some((m) => /provenance\.license/.test(m)));

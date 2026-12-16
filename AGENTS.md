@@ -34,7 +34,7 @@ node --test
 | --- | --- |
 | `titles/<slug>.json` | **Sorgente**: qui si modifica |
 | `db.json` | **Generato** da `build-db.mjs` — mai editare a mano |
-| `anime-filler-own-map.json` | **Generato** da `to-pictorium-snapshot.mjs` — snapshot `schemaVersion: 2` per Pictorium |
+| `anime-filler-own-map.json` | **Generato** da `to-pictorium-snapshot.mjs` — snapshot `schemaVersion: 3` per Pictorium |
 
 ## Check locale in Pictorium
 

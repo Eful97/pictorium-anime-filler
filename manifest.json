@@ -24,6 +24,22 @@
     "bySource": {
       "anime_filler.md": 257,
       "none": 43
+    },
+    "byPlannedSource": {
+      "direct-viewing-or-fandom-dump-TBD": 261,
+      "user-supplied-2026-12-06": 39
+    },
+    "byLicense": {
+      "none": 300
+    },
+    "airingTitles": 11,
+    "airingEpisodes": 2674,
+    "coarseTitles": 3,
+    "coarseEpisodes": 2544,
+    "snapshot": {
+      "records": 300,
+      "skipped": 0,
+      "partial": 0
     }
   },
   "artifacts": {
@@ -32,8 +48,8 @@
       "sha256": "77c354cee370880a3815ef7739aacd30b825c677f1a895a0fe07bc2220b6bdcf"
     },
     "anime-filler-own-map.json": {
-      "bytes": 63081,
-      "sha256": "254e753d24b78f70db8c21738ec3d6a48173a110cd4ae60e6afd753d937e2d52"
+      "bytes": 63208,
+      "sha256": "e9ef1b827855474d7d0c50c6d8f1c5189c8c16a3f9e0e89af28e6e459699daf1"
     }
   }
 }

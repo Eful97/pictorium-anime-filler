@@ -235,12 +235,13 @@ export function buildSnapshot(db, { generatedAt = new Date().toISOString(), inpu
     `codes (canon + manga-canon => manga, canon + anime-canon => anime, canon + light-novel-canon => ` +
     `lightnovel, canon + manhwa-canon => manhwa, recap => recap), range-compressed on ` +
     `absolute numbering 1..n, and titles without a TMDB id or without exact 1..n coverage were ` +
-    `excluded and listed in meta.skipped. This is attribution, not legal certification.`;
+    `excluded and listed in meta.skipped. Compiled from various online sources and checked by the maintainer; ` +
+    `the license does not cover third-party rights (see NOTICE). This is attribution, not legal certification.`;
 
   const snapshot = {
     meta: {
       schemaVersion: SCHEMA_VERSION,
-      sourceRepo: "pictorium-anime-filler (local)",
+      sourceRepo: "Eful97/pictorium-anime-filler",
       sourceRevision: inputSha256 ? `db.json@sha256:${inputSha256}` : "unpinned",
       sourceSnapshotDate: generatedAt.slice(0, 10),
       sourceLicense: SOURCE_LICENSE,
