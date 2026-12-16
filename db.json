@@ -66563,8 +66563,8 @@
           "episodes-from-md",
           "id-from-anilist-fribb",
           "ids-unverified-upstream",
-          "id-episode-mismatch:13vs30",
-          "tmdb-sum-mismatch:25vs30"
+          "id-episode-mismatch:13vs32",
+          "tmdb-sum-mismatch:25vs32"
         ]
       },
       "provenance": {

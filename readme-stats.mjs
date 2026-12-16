@@ -40,11 +40,16 @@ if (process.argv.includes("--check")) {
 
 // SUPPORTED.md: elenco titoli, generato da db.json + snapshot.
 const snap = JSON.parse(readFileSync("anime-filler-own-map.json", "utf8"));
-const emitted = new Set(snap.records.map((r) => r.t));
+const published = new Map(snap.records.map((r) => [r.t, r]));
 const rows = [...db.titles]
   .sort((a, b) => a.title.localeCompare(b.title, "en", { sensitivity: "base" }))
-  .map((t) => `| ${t.title} | ${t.totalEpisodes} | ${t.malId ?? "-"} | ${t.tmdbId} | ${emitted.has(t.tmdbId) ? "yes" : "no"} |`);
-const out = emitted.size;
+  .map((t) => {
+    const record = published.get(t.tmdbId);
+    const classified = new Set(t.episodes.map((e) => e.number)).size;
+    const state = !record ? "no" : record.partial ? "partial" : "yes";
+    return `| ${t.title} | ${t.totalEpisodes} | ${classified} | ${record?.n ?? 0} | ${t.malId ?? "-"} | ${t.tmdbId} | ${state} |`;
+  });
+const out = published.size;
 const supported = `# Supported anime
 
 ${db.titles.length} anime with a TMDB id (and a MAL id where one exists). ${
@@ -53,8 +58,8 @@ ${db.titles.length} anime with a TMDB id (and a MAL id where one exists). ${
     : `${out} are emitted in the Pictorium snapshot; the remaining ${db.titles.length - out} are excluded because they are quarantined or have numbering anomalies (flagged in the DB).`
 }
 
-| Title | Episodes | MAL | TMDB | Snapshot |
-|---|---:|---:|---:|:---:|
+| Title | Episodes | Classified | Published | MAL | TMDB | Snapshot |
+|---|---:|---:|---:|---:|---:|:---:|
 ${rows.join("\n")}
 `;
 const cur = readFileSync("SUPPORTED.md", "utf8");

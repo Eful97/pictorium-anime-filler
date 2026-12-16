@@ -46,9 +46,21 @@ async function fetchSum(id, key) {
     const sum = (data.seasons ?? [])
       .filter((season) => typeof season.season_number === "number" && season.season_number > 0)
       .reduce((total, season) => total + (season.episode_count ?? 0), 0);
-    return { state: "ok", sum, name: data.name };
+    return { state: "ok", sum, names: [data.name, data.original_name], year: data.first_air_date?.slice(0, 4) };
   }
   return { state: "unverified" };
+}
+
+const words = (value) =>
+  new Set((value ?? "").toLowerCase().normalize("NFKD").match(/[\p{L}\p{N}]{3,}/gu) ?? []);
+
+/** Why the TMDB page may be another production, or null. A person decides. */
+export function identityDoubt(title, { names = [], year }) {
+  const wanted = title.match(/\((\d{4})\)/)?.[1];
+  if (wanted && year && wanted !== year) return `year:${year}`;
+  const ours = words(title);
+  if (ours.size && !names.some((name) => [...words(name)].some((word) => ours.has(word)))) return `name:${names[0]}`;
+  return null;
 }
 
 async function main() {
@@ -91,9 +103,15 @@ async function main() {
     const { data } = entry;
     const flags = new Set(data.review.flags ?? []);
     for (const flag of [...flags]) {
-      if (flag.startsWith("tmdb-sum-") || flag === "tmdb-unverified" || flag === "tmdb-not-found") flags.delete(flag);
+      if (flag.startsWith("tmdb-sum-") || flag.startsWith("tmdb-identity-review") || flag === "tmdb-unverified" || flag === "tmdb-not-found") flags.delete(flag);
     }
     if (result.state === "ok") {
+      // `identity-approved` records a manual check and silences the doubt.
+      const doubt = flags.has("identity-approved") ? null : identityDoubt(data.title, result);
+      if (doubt) {
+        flags.add(`tmdb-identity-review:${doubt}`);
+        console.log(`REVIEW ${data.slug}: ${doubt}`);
+      }
       const tolerance = Math.max(1, Math.round(data.totalEpisodes * 0.02));
       const relaxed = [...flags].includes("id-format-relaxed");
       if (relaxed && Math.abs(result.sum - data.totalEpisodes) > tolerance) {
@@ -121,7 +139,9 @@ async function main() {
   console.log(`${dryRun ? "DRY RUN" : "applied"}: match=${match} mismatch=${mismatch} failed=${failed}`);
 }
 
-main().catch((error) => {
-  console.error(`FAILED: ${error.message}`);
-  process.exitCode = 1;
-});
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main().catch((error) => {
+    console.error(`FAILED: ${error.message}`);
+    process.exitCode = 1;
+  });
+}

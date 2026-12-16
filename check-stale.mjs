@@ -5,8 +5,9 @@
  * nothing to titles.
  *
  * `stale-ignore.json` silences a difference. Value per slug: a TMDB episode sum,
- * or `{ "tmdb": sum, "reason": "...", "until": "YYYY-MM-DD" }`. It applies while
- * the TMDB sum has not grown past `tmdb` and `until` (if set) has not passed.
+ * or `{ "tmdb": sum, "aired": n, "reason": "...", "until": "YYYY-MM-DD" }`. It
+ * applies while neither the TMDB sum nor the aired count (if set) has grown and
+ * `until` (if set) has not passed.
  *
  * Usage: TMDB_API_KEY=... node check-stale.mjs [report.md] [previous-report.md]
  */
@@ -21,6 +22,7 @@ export const CLASSES = {
   ahead: "Il DB ha più episodi di TMDB (controllare la numerazione)",
   structural: "Differenza grande: numerazione o franchise diversi",
   upcoming: "Solo annunciati, non ancora usciti",
+  unknown: "TMDB ha più episodi, ma non dice quali sono usciti",
 };
 
 /** Sum of regular-season episodes, and how many of them have aired. */
@@ -28,7 +30,7 @@ export function tmdbCounts(show) {
   const seasons = (show.seasons ?? []).filter((s) => s.season_number > 0);
   const sum = seasons.reduce((n, s) => n + (s.episode_count ?? 0), 0);
   const last = show.last_episode_to_air;
-  if (!(last?.season_number > 0)) return { sum, aired: sum };
+  if (!(last?.season_number > 0)) return { sum, aired: null };
   let unaired = 0;
   for (const s of seasons) {
     if (s.season_number > last.season_number) unaired += s.episode_count ?? 0;
@@ -44,20 +46,23 @@ export function tmdbCounts(show) {
 export function classify(total, { sum, aired }) {
   if (sum < total) return "ahead";
   if (sum === total) return null;
+  if (aired === null) return "unknown";
   if (aired <= total) return "upcoming";
   return aired - total > MAX_INCREMENT ? "structural" : "new";
 }
 
-export function isIgnored(entry, sum, today) {
+export function isIgnored(entry, { sum, aired }, today) {
   if (entry === undefined) return false;
-  const { tmdb, until } = typeof entry === "number" ? { tmdb: entry } : entry;
-  return sum <= tmdb && (!until || today <= until);
+  const { tmdb, until, aired: seen } = typeof entry === "number" ? { tmdb: entry } : entry;
+  return sum <= tmdb && (seen === undefined || !(aired > seen)) && (!until || today <= until);
 }
 
 /** Markdown report; a hidden state comment lets the next run show what changed. */
 export function buildReport(rows, { date, checked, failed = [], previous = "" }) {
   const before = JSON.parse(previous.match(/<!-- state:(.*?) -->/)?.[1] ?? "null");
-  const state = Object.fromEntries(rows.map((r) => [r.slug, r.sum]));
+  const state = Object.fromEntries(rows.map((r) => [r.slug, { sum: r.sum, aired: r.aired }]));
+  // Older reports stored only the sum.
+  const changed = (old, r) => (typeof old === "number" ? old !== r.sum : old.sum !== r.sum || old.aired !== r.aired);
   // A title TMDB could not answer for keeps its old state.
   for (const slug of failed) if (before?.[slug] !== undefined) state[slug] = before[slug];
   const lines = [`Ultimo controllo: ${date} (${checked} titoli controllati su TMDB)`, ""];
@@ -67,8 +72,8 @@ export function buildReport(rows, { date, checked, failed = [], previous = "" })
     if (!group.length) continue;
     lines.push("", `### ${heading} (${group.length})`, "", "| Titolo | DB | TMDB | Usciti | |", "|---|---|---|---|---|");
     for (const r of group) {
-      const mark = !before ? "" : before[r.slug] === undefined ? "nuovo" : before[r.slug] !== r.sum ? "cambiato" : "";
-      lines.push(`| ${r.title} (\`${r.slug}\`) | ${r.total} | ${r.sum} | ${r.aired} | ${mark} |`);
+      const mark = !before ? "" : before[r.slug] === undefined ? "nuovo" : changed(before[r.slug], r) ? "cambiato" : "";
+      lines.push(`| ${r.title} (\`${r.slug}\`) | ${r.total} | ${r.sum} | ${r.aired ?? "?"} | ${mark} |`);
     }
   }
   const resolved = Object.keys(before ?? {}).filter((slug) => !(slug in state));
@@ -119,7 +124,7 @@ async function main() {
       if (!show) { failed.push(t.slug); continue; }
       const counts = tmdbCounts(show);
       const kind = classify(t.totalEpisodes, counts);
-      if (kind && !isIgnored(ignore[t.slug], counts.sum, date)) {
+      if (kind && !isIgnored(ignore[t.slug], counts, date)) {
         rows.push({ slug: t.slug, title: t.title, total: t.totalEpisodes, kind, ...counts });
       }
     }
