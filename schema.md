@@ -12,8 +12,9 @@ and the two snapshots stay separate files with separate licenses.
 
 Current status: **300 titles (261 imported from
 `anime_filler.md`, 39 user-supplied on 2026-12-06 with the flags
-`episodes-user-supplied`, `coarse-all-anime-canon` and `airing`), all with MAL and TMDB ids, everything `needs-review`**. Only
-anime with both ids are kept in the database. No source revision is pinned
+`episodes-user-supplied`, `coarse-all-anime-canon` and `airing`), all with a TMDB id, and a MAL id except RWBY**. MAL has no entry
+for the original RWBY web series, so its `malId` is `null`. Everything is
+`needs-review` except the `quarantined` titles. No source revision is pinned
 (`sourceRevision` is `null`) and no id is verified upstream.
 
 ## Source priority for future imports
@@ -60,6 +61,7 @@ cross-check only.
 | `malId` | integer \| null | Not guessed. `null` until verified. |
 | `tmdbId` | integer \| null | Not guessed. `null` until verified. |
 | `knownThrough` | integer \| absent | Optional, `1..totalEpisodes`. For airing titles: episodes `1..knownThrough` are classified (gap-free), the rest is not yet. The Pictorium snapshot emits `n = knownThrough` and `partial: true` (Pictorium already treats `n` as the classified window; episodes beyond it resolve to "unclassified", never to filler). Without it, coverage of `1..totalEpisodes` is required. |
+| `publishThrough` | integer \| absent | Optional, `1..knownThrough` (or `totalEpisodes`). Rows stay in the DB but the snapshot stops here (`partial: true`), for numbering that does not match TMDB past this episode. |
 | `tmdbSide` | `"tv" \| "movie" \| null` | Optional. Set when `tmdbId` is known: `tv` for series ids usable by the episode banner, `movie` for film/OVA pages. |
 | `totalEpisodes` | integer >= 0 | Declared episode count. |
 | `source` | string \| null | Provider/dump identifier, only after source + license are confirmed. |

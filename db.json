@@ -8575,8 +8575,8 @@
     {
       "slug": "blade-immortal-2019",
       "title": "Blade of the Immortal (2019)",
-      "malId": 4151,
-      "tmdbId": 34697,
+      "malId": 39806,
+      "tmdbId": 92090,
       "totalEpisodes": 24,
       "source": "anime_filler.md",
       "sourceRevision": null,
@@ -8702,17 +8702,15 @@
           "kind": "manga-canon"
         }
       ],
-      "updatedAt": "2026-11-08T00:00:00.000Z",
+      "updatedAt": "2026-12-16T00:00:00.000Z",
       "review": {
         "status": "needs-review",
         "flags": [
           "source-not-pinned",
           "md-split-available",
           "episodes-from-md",
-          "id-from-anilist-fribb",
           "ids-unverified-upstream",
-          "id-episode-mismatch:13vs24",
-          "tmdb-sum-mismatch:13vs24"
+          "id-corrected-2026-12-16"
         ]
       },
       "provenance": {
@@ -44238,7 +44236,7 @@
           "kind": "mixed"
         }
       ],
-      "updatedAt": "2026-11-09T00:00:00.000Z",
+      "updatedAt": "2026-12-16T00:00:00.000Z",
       "review": {
         "status": "needs-review",
         "flags": [
@@ -44257,7 +44255,8 @@
           "skipthefillerPages": false
         }
       },
-      "tmdbSide": "tv"
+      "tmdbSide": "tv",
+      "publishThrough": 97
     },
     {
       "slug": "dragon-quest-adventure-dai",
@@ -66388,7 +66387,7 @@
       "title": "Kamisama Kiss (Kamisama Hajimemashita)",
       "malId": 14713,
       "tmdbId": 62741,
-      "totalEpisodes": 30,
+      "totalEpisodes": 32,
       "source": "anime_filler.md",
       "sourceRevision": null,
       "episodes": [
@@ -66541,9 +66540,21 @@
           "number": 30,
           "status": "canon",
           "kind": "manga-canon"
+        },
+        {
+          "number": 31,
+          "status": "canon",
+          "kind": "manga-canon",
+          "title": "The God Was Discarded (OVA)"
+        },
+        {
+          "number": 32,
+          "status": "filler",
+          "kind": "filler",
+          "title": "The God Goes to the Hot Spring (OVA)"
         }
       ],
-      "updatedAt": "2026-11-08T00:00:00.000Z",
+      "updatedAt": "2026-12-16T00:00:00.000Z",
       "review": {
         "status": "needs-review",
         "flags": [
@@ -101731,9 +101742,9 @@
     {
       "slug": "rwby",
       "title": "RWBY",
-      "malId": 51381,
-      "tmdbId": 195966,
-      "totalEpisodes": 40,
+      "malId": null,
+      "tmdbId": 50137,
+      "totalEpisodes": 116,
       "source": "anime_filler.md",
       "sourceRevision": null,
       "episodes": [
@@ -101938,17 +101949,15 @@
           "kind": "anime-canon"
         }
       ],
-      "updatedAt": "2026-11-08T00:00:00.000Z",
+      "updatedAt": "2026-12-16T00:00:00.000Z",
       "review": {
         "status": "needs-review",
         "flags": [
           "source-not-pinned",
           "md-split-available",
           "episodes-from-md",
-          "id-from-anilist-fribb",
           "ids-unverified-upstream",
-          "id-episode-mismatch:12vs40",
-          "tmdb-sum-mismatch:12vs40"
+          "id-corrected-2026-12-16"
         ]
       },
       "provenance": {
@@ -101958,7 +101967,8 @@
           "skipthefillerPages": false
         }
       },
-      "tmdbSide": "tv"
+      "tmdbSide": "tv",
+      "knownThrough": 40
     },
     {
       "slug": "sage-tanya-evil",

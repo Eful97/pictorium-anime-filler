@@ -3,7 +3,7 @@
   "title": "Kamisama Kiss (Kamisama Hajimemashita)",
   "malId": 14713,
   "tmdbId": 62741,
-  "totalEpisodes": 30,
+  "totalEpisodes": 32,
   "source": "anime_filler.md",
   "sourceRevision": null,
   "episodes": [
@@ -156,9 +156,21 @@
       "number": 30,
       "status": "canon",
       "kind": "manga-canon"
+    },
+    {
+      "number": 31,
+      "status": "canon",
+      "kind": "manga-canon",
+      "title": "The God Was Discarded (OVA)"
+    },
+    {
+      "number": 32,
+      "status": "filler",
+      "kind": "filler",
+      "title": "The God Goes to the Hot Spring (OVA)"
     }
   ],
-  "updatedAt": "2026-11-08T00:00:00.000Z",
+  "updatedAt": "2026-12-16T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [

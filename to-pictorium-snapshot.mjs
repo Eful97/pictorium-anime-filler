@@ -119,8 +119,15 @@ export function convertTitle(title) {
     };
   }
 
+  // Optional `publishThrough`: rows stay in the DB, but later episodes are not
+  // published (their numbering does not line up with TMDB yet).
+  const published = Math.min(limit, title.publishThrough ?? limit);
+  if (!isPositiveInteger(published)) {
+    return { reason: "invalid-publish-through", detail: String(title.publishThrough) };
+  }
+
   const ranges = [];
-  for (let number = 1; number <= limit; number += 1) {
+  for (let number = 1; number <= published; number += 1) {
     const status = byNumber.get(number);
     const last = ranges[ranges.length - 1];
     if (last && last[2] === status && last[1] === number - 1) {
@@ -134,9 +141,9 @@ export function convertTitle(title) {
     record: {
       m: isPositiveInteger(title.malId) ? title.malId : null,
       t: tmdbId,
-      n: limit,
+      n: published,
       ranges,
-      partial: limit < total,
+      partial: published < total,
     },
   };
 }

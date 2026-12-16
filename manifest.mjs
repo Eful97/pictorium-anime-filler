@@ -84,7 +84,7 @@ export function diffDb(a, b) {
     const y = B.get(k);
     if (!y) continue;
     const ch = {};
-    for (const f of ["malId", "tmdbId", "totalEpisodes", "knownThrough", "sourceRevision"]) {
+    for (const f of ["malId", "tmdbId", "totalEpisodes", "knownThrough", "publishThrough", "sourceRevision"]) {
       if ((x[f] ?? null) !== (y[f] ?? null)) ch[f] = [x[f] ?? null, y[f] ?? null];
     }
     for (const f of ["plannedSource", "license"]) {

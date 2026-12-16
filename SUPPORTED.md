@@ -1,6 +1,6 @@
 # Supported anime
 
-300 anime with MAL and TMDB ids. 297 are emitted in the Pictorium snapshot; the remaining 3 are excluded because they are quarantined or have numbering anomalies (flagged in the DB).
+300 anime with a TMDB id (and a MAL id where one exists). 297 are emitted in the Pictorium snapshot; the remaining 3 are excluded because they are quarantined or have numbering anomalies (flagged in the DB).
 
 | Title | Episodes | MAL | TMDB | Snapshot |
 |---|---:|---:|---:|:---:|
@@ -31,7 +31,7 @@
 | Black Cat | 24 | 68 | 34065 | yes |
 | Black Clover | 181 | 34572 | 73223 | yes |
 | Black Lagoon | 29 | 889 | 12598 | yes |
-| Blade of the Immortal (2019) | 24 | 4151 | 34697 | yes |
+| Blade of the Immortal (2019) | 24 | 39806 | 92090 | yes |
 | BLEACH | 416 | 269 | 30984 | yes |
 | Blood Blockade Battlefront (Kekkai Sensen) | 24 | 24439 | 62327 | yes |
 | Blue Exorcist (Ao no Exorcist) | 73 | 9919 | 38464 | yes |
@@ -152,7 +152,7 @@
 | Kaguya-sama: Love is War | 41 | 37999 | 83121 | yes |
 | Kaiju No. 8 (Kaijuu 8-gou) | 23 | 52588 | 207468 | yes |
 | Kaiketsu Zorori | 224 | 3638 | 45535 | no |
-| Kamisama Kiss (Kamisama Hajimemashita) | 30 | 14713 | 62741 | yes |
+| Kamisama Kiss (Kamisama Hajimemashita) | 32 | 14713 | 62741 | yes |
 | KenIchi: The Mightiest Disciple | 50 | 1559 | 37585 | yes |
 | KILL la KILL | 25 | 18679 | 60728 | yes |
 | Killing Bites | 12 | 34964 | 76130 | yes |
@@ -226,7 +226,7 @@
 | Rosario + Vampire | 26 | 2993 | 36983 | yes |
 | Rurouni Kenshin | 100 | 45 | 28136 | yes |
 | Rurouni Kenshin (2023) (Rurouni Kenshin: Meiji Kenkaku Romantan (2023)) | 47 | 50613 | 210879 | yes |
-| RWBY | 40 | 51381 | 195966 | yes |
+| RWBY | 116 | - | 50137 | yes |
 | Saga of Tanya the Evil | 24 | 32615 | 69346 | yes |
 | Sailor Moon (Bishoujo Senshi Sailor Moon) | 200 | 530 | 3570 | yes |
 | Sailor Moon Crystal | 39 | 14751 | 61339 | yes |
