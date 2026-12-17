@@ -70,7 +70,7 @@ cross-check only.
 | `updatedAt` | ISO string | Last edit timestamp. |
 | `review.status` | string | `needs-review`, `verified` or `quarantined` (kept in the DB, left out of the snapshot). |
 | `review.flags` | string[] | Diagnostic flags; see below. |
-| `provenance.plannedSource` | string | Planned origin, currently a TBD placeholder. |
+| `provenance.plannedSource` | string | Origin note. `various-online-sources-maintainer-checked` = compiled from various online sources (not recorded per title) and personally checked by the maintainer; `user-supplied-2026-12-06` = supplied by the maintainer on that date. |
 | `provenance.contamination` | object | Both booleans must be `false`. |
 | `provenance.license` | string | Optional while `needs-review`; **required** for `review.status: "verified"` (together with `source` and `sourceRevision`); for verified rows it must be `CC BY-SA 4.0`, `CC BY 4.0` (also in SPDX form) or `CC0-1.0`, `sourceRevision` must be `YYYY-MM-DD@sha256:<64 hex>`. Never fill it without a documented basis. |
 

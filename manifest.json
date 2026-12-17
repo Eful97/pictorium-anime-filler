@@ -27,7 +27,7 @@
       "none": 43
     },
     "byPlannedSource": {
-      "direct-viewing-or-fandom-dump-TBD": 261,
+      "various-online-sources-maintainer-checked": 261,
       "user-supplied-2026-12-06": 39
     },
     "byLicense": {
@@ -45,12 +45,12 @@
   },
   "artifacts": {
     "db.json": {
-      "bytes": 2639245,
-      "sha256": "622aac5748c3fa1386079b6f8f655660eba87d3f5938756df3e4f994d3039927"
+      "bytes": 2641333,
+      "sha256": "a4f1bcce6c7fc8c625d50d815b86cdc29536199d94cd6e7b14b02459caee136c"
     },
     "anime-filler-own-map.json": {
       "bytes": 62882,
-      "sha256": "18d87c4cdd60d882b1477c355768124d8c30d905860cc6f47795bfe420ee099c"
+      "sha256": "2acc28dc20eacbce09592d1ed17577e8dd6f7516156b35380970081152d0b132"
     }
   }
 }
