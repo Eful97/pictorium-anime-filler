@@ -152,7 +152,7 @@
 | Kaguya-sama: Love is War | 41 | 41 | 41 | 37999 | 83121 | yes |
 | Kaiju No. 8 (Kaijuu 8-gou) | 23 | 23 | 23 | 52588 | 207468 | yes |
 | Kaiketsu Zorori | 224 | 224 | 0 | 3638 | 45535 | no |
-| Kamisama Kiss (Kamisama Hajimemashita) | 32 | 32 | 32 | 14713 | 62741 | yes |
+| Kamisama Kiss (Kamisama Hajimemashita) | 32 | 32 | 25 | 14713 | 62741 | partial |
 | KenIchi: The Mightiest Disciple | 50 | 50 | 50 | 1559 | 37585 | yes |
 | KILL la KILL | 25 | 25 | 25 | 18679 | 60728 | yes |
 | Killing Bites | 12 | 12 | 12 | 34964 | 76130 | yes |
