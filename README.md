@@ -8,7 +8,7 @@ Per-episode **canon / filler / mixed** data for anime, used by
 |---|---:|
 | Anime | 300 |
 | Episodes classified | 22,547 |
-| Filler | 2,711 (12.0%) |
+| Filler | 2,717 (12.1%) |
 | Mixed canon/filler | 899 (4.0%) |
 | Recap | 1 (0.0%) |
 | **Coverage** | **99.7%** |
