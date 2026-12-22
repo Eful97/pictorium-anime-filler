@@ -12614,33 +12614,33 @@
         },
         {
           "number": 98,
-          "status": "canon",
-          "kind": "anime-canon"
+          "status": "filler",
+          "kind": "filler"
         },
         {
           "number": 99,
-          "status": "canon",
-          "kind": "anime-canon"
+          "status": "filler",
+          "kind": "filler"
         },
         {
           "number": 100,
-          "status": "canon",
-          "kind": "anime-canon"
+          "status": "filler",
+          "kind": "filler"
         },
         {
           "number": 101,
-          "status": "canon",
-          "kind": "anime-canon"
+          "status": "filler",
+          "kind": "filler"
         },
         {
           "number": 102,
-          "status": "canon",
-          "kind": "anime-canon"
+          "status": "filler",
+          "kind": "filler"
         },
         {
           "number": 103,
-          "status": "canon",
-          "kind": "anime-canon"
+          "status": "filler",
+          "kind": "filler"
         },
         {
           "number": 104,
@@ -13593,7 +13593,7 @@
           "kind": "manga-canon"
         }
       ],
-      "updatedAt": "2026-11-08T00:00:00.000Z",
+      "updatedAt": "2026-12-23T00:00:00.000Z",
       "review": {
         "status": "needs-review",
         "flags": [
