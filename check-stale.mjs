@@ -9,6 +9,9 @@
  * applies while neither the TMDB sum nor the aired count (if set) has grown and
  * `until` (if set) has not passed.
  *
+ * Known differences (unchanged since the previous report, or on a quarantined
+ * title) are listed in a collapsed section; aired episodes to classify never are.
+ *
  * Usage: TMDB_API_KEY=... node check-stale.mjs [report.md] [previous-report.md]
  */
 import fs from "node:fs";
@@ -60,21 +63,35 @@ export function isIgnored(entry, { sum, aired }, today) {
 /** Markdown report; a hidden state comment lets the next run show what changed. */
 export function buildReport(rows, { date, checked, failed = [], previous = "" }) {
   const before = JSON.parse(previous.match(/<!-- state:(.*?) -->/)?.[1] ?? "null");
-  const state = Object.fromEntries(rows.map((r) => [r.slug, { sum: r.sum, aired: r.aired }]));
-  // Older reports stored only the sum.
-  const changed = (old, r) => (typeof old === "number" ? old !== r.sum : old.sum !== r.sum || old.aired !== r.aired);
+  const state = Object.fromEntries(rows.map((r) => [r.slug, { sum: r.sum, aired: r.aired, total: r.total }]));
+  // Older reports stored only the sum, or no DB total.
+  const changed = (old, r) =>
+    typeof old === "number"
+      ? old !== r.sum
+      : old.sum !== r.sum || old.aired !== r.aired || (old.total !== undefined && old.total !== r.total);
+  const mark = (r) => (!before ? "" : before[r.slug] === undefined ? "nuovo" : changed(before[r.slug], r) ? "cambiato" : "");
+  const isKnown = (r) => r.quarantined || (before && !["new", "unknown"].includes(r.kind) && !mark(r));
   // A title TMDB could not answer for keeps its old state.
   for (const slug of failed) if (before?.[slug] !== undefined) state[slug] = before[slug];
   const lines = [`Ultimo controllo: ${date} (${checked} titoli controllati su TMDB)`, ""];
   if (!rows.length) lines.push("Tutti i titoli sono aggiornati.");
-  for (const [key, heading] of Object.entries(CLASSES)) {
-    const group = rows.filter((r) => r.kind === key);
-    if (!group.length) continue;
-    lines.push("", `### ${heading} (${group.length})`, "", "| Titolo | DB | TMDB | Usciti | |", "|---|---|---|---|---|");
-    for (const r of group) {
-      const mark = !before ? "" : before[r.slug] === undefined ? "nuovo" : changed(before[r.slug], r) ? "cambiato" : "";
-      lines.push(`| ${r.title} (\`${r.slug}\`) | ${r.total} | ${r.sum} | ${r.aired ?? "?"} | ${mark} |`);
+  const pushTables = (list) => {
+    for (const [key, heading] of Object.entries(CLASSES)) {
+      const group = list.filter((r) => r.kind === key);
+      if (!group.length) continue;
+      lines.push("", `### ${heading} (${group.length})`, "", "| Titolo | DB | TMDB | Usciti | |", "|---|---|---|---|---|");
+      for (const r of group) {
+        lines.push(`| ${r.title} (\`${r.slug}\`) | ${r.total} | ${r.sum} | ${r.aired ?? "?"} | ${mark(r)} |`);
+      }
     }
+  };
+  const known = rows.filter(isKnown);
+  if (rows.length && known.length === rows.length) lines.push("Nessuna novità da controllare.");
+  pushTables(rows.filter((r) => !isKnown(r)));
+  if (known.length) {
+    lines.push("", `<details><summary>Differenze già note o in quarantena (${known.length})</summary>`);
+    pushTables(known);
+    lines.push("", "</details>");
   }
   const resolved = Object.keys(before ?? {}).filter((slug) => !(slug in state));
   if (resolved.length) lines.push("", `Risolti dall'ultimo controllo: ${resolved.map((s) => `\`${s}\``).join(", ")}`);
@@ -125,7 +142,7 @@ async function main() {
       const counts = tmdbCounts(show);
       const kind = classify(t.totalEpisodes, counts);
       if (kind && !isIgnored(ignore[t.slug], counts, date)) {
-        rows.push({ slug: t.slug, title: t.title, total: t.totalEpisodes, kind, ...counts });
+        rows.push({ slug: t.slug, title: t.title, total: t.totalEpisodes, kind, quarantined: t.review?.status === "quarantined", ...counts });
       }
     }
   }

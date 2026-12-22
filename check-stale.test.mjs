@@ -35,3 +35,24 @@ test("unknown air data is not counted as aired, and a new airing is marked", () 
   const first = buildReport([row(2)], { date: "d", checked: 1 });
   assert.match(buildReport([row(3)], { date: "d", checked: 1, previous: first }), /\| cambiato \|/);
 });
+
+test("known differences and quarantined titles are collapsed, aired episodes never are", () => {
+  const rows = [
+    { slug: "fresh", title: "fresh", total: 1, sum: 2, aired: 2, kind: "new" },
+    { slug: "known", title: "known", total: 3, sum: 2, aired: 2, kind: "ahead" },
+    { slug: "quar", title: "quar", total: 1, sum: 90, aired: 90, kind: "structural", quarantined: true },
+  ];
+  const visible = (report) => report.split("<details>")[0];
+  const first = buildReport(rows, { date: "d", checked: 3 });
+  assert.match(visible(first), /`known`/);
+  assert.doesNotMatch(visible(first), /`quar`/);
+  const next = buildReport(rows, { date: "d", checked: 3, previous: first });
+  assert.match(visible(next), /`fresh`/);
+  assert.doesNotMatch(visible(next), /`known`/);
+  assert.match(next, /<details>[\s\S]*`known`[\s\S]*<\/details>/);
+  // A change on either side brings the row back.
+  for (const change of [{ sum: 1 }, { total: 4 }]) {
+    const moved = rows.map((r) => (r.slug === "known" ? { ...r, ...change } : r));
+    assert.match(visible(buildReport(moved, { date: "d", checked: 3, previous: first })), /`known`.*cambiato/);
+  }
+});

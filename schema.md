@@ -269,6 +269,8 @@ size, raise the threshold (`--max-reclass`) in that pull request.
 
 - `check-stale.mjs` (weekly): compares episode totals with TMDB in both
   directions and classifies them (new, database ahead, structural, announced).
+  Differences unchanged since the last report, and quarantined titles, go in a
+  collapsed section: they are known, not reviewed.
   `stale-ignore.json` values are a TMDB sum or
   `{ "tmdb": sum, "aired": n, "reason": "...", "until": "YYYY-MM-DD" }`.
 - `verify-tmdb-ids.mjs` (manual): adds `tmdb-identity-review:*` when the TMDB
