@@ -169,8 +169,8 @@
     },
     {
       "number": 33,
-      "status": "filler",
-      "kind": "filler"
+      "status": "mixed",
+      "kind": "mixed"
     },
     {
       "number": 34,
@@ -1334,8 +1334,8 @@
     },
     {
       "number": 266,
-      "status": "filler",
-      "kind": "filler"
+      "status": "recap",
+      "kind": "recap"
     },
     {
       "number": 267,
@@ -1499,8 +1499,8 @@
     },
     {
       "number": 299,
-      "status": "filler",
-      "kind": "filler"
+      "status": "mixed",
+      "kind": "mixed"
     },
     {
       "number": 300,
@@ -2088,7 +2088,7 @@
       "kind": "manga-canon"
     }
   ],
-  "updatedAt": "2026-11-28T00:00:00.000Z",
+  "updatedAt": "2026-12-23T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [

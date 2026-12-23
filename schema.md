@@ -94,6 +94,17 @@ cross-check only.
 - `mixed` — Mixed Canon/Filler.
 - `recap` — summary episode with no new content (not filler).
 
+Maintainer rule for choosing the label of a manga-based series (applied from 2026-12-23;
+older rows may predate it):
+
+- `manga-canon` — adapts the main manga or other official manga material, extra
+  chapters (omake) included.
+- `mixed` — combines manga material with original material; one short manga scene
+  is enough.
+- `anime-canon` — official material from outside the manga (such as novels), or an
+  original story that matters to the continuity of the anime.
+- `filler` — original material the continuity does not need.
+
 Pictorium snapshot (`anime-filler-own-map.json`, `schemaVersion: 3`) codes, in this exact order:
 `manga`, `anime`, `filler`, `mixed`, `recap`, `lightnovel`, `manhwa`.
 
