@@ -359,8 +359,8 @@
     },
     {
       "number": 71,
-      "status": "filler",
-      "kind": "filler"
+      "status": "mixed",
+      "kind": "mixed"
     },
     {
       "number": 72,
@@ -464,8 +464,8 @@
     },
     {
       "number": 92,
-      "status": "filler",
-      "kind": "filler"
+      "status": "mixed",
+      "kind": "mixed"
     },
     {
       "number": 93,
@@ -564,8 +564,8 @@
     },
     {
       "number": 112,
-      "status": "filler",
-      "kind": "filler"
+      "status": "mixed",
+      "kind": "mixed"
     },
     {
       "number": 113,
@@ -884,8 +884,8 @@
     },
     {
       "number": 176,
-      "status": "filler",
-      "kind": "filler"
+      "status": "mixed",
+      "kind": "mixed"
     },
     {
       "number": 177,
@@ -894,23 +894,23 @@
     },
     {
       "number": 178,
-      "status": "filler",
-      "kind": "filler"
+      "status": "mixed",
+      "kind": "mixed"
     },
     {
       "number": 179,
-      "status": "filler",
-      "kind": "filler"
+      "status": "mixed",
+      "kind": "mixed"
     },
     {
       "number": 180,
-      "status": "filler",
-      "kind": "filler"
+      "status": "mixed",
+      "kind": "mixed"
     },
     {
       "number": 181,
-      "status": "filler",
-      "kind": "filler"
+      "status": "mixed",
+      "kind": "mixed"
     },
     {
       "number": 182,
@@ -1754,8 +1754,8 @@
     },
     {
       "number": 350,
-      "status": "filler",
-      "kind": "filler"
+      "status": "mixed",
+      "kind": "mixed"
     },
     {
       "number": 351,
@@ -1944,8 +1944,8 @@
     },
     {
       "number": 388,
-      "status": "filler",
-      "kind": "filler"
+      "status": "mixed",
+      "kind": "mixed"
     },
     {
       "number": 389,
@@ -2089,8 +2089,8 @@
     },
     {
       "number": 417,
-      "status": "filler",
-      "kind": "filler"
+      "status": "mixed",
+      "kind": "mixed"
     },
     {
       "number": 418,
@@ -2508,7 +2508,7 @@
       "kind": "manga-canon"
     }
   ],
-  "updatedAt": "2026-11-08T00:00:00.000Z",
+  "updatedAt": "2026-12-23T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [

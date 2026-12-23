@@ -4,18 +4,18 @@
     "titles": 300,
     "episodes": 22547,
     "byStatus": {
-      "canon": 18930,
-      "mixed": 899,
-      "filler": 2717,
-      "recap": 1
+      "canon": 18939,
+      "mixed": 922,
+      "filler": 2684,
+      "recap": 2
     },
     "byKind": {
-      "manga-canon": 14602,
-      "anime-canon": 3960,
-      "mixed": 899,
-      "filler": 2717,
+      "manga-canon": 14612,
+      "anime-canon": 3959,
+      "mixed": 922,
+      "filler": 2684,
+      "recap": 2,
       "light-novel-canon": 304,
-      "recap": 1,
       "manhwa-canon": 64
     },
     "byReviewState": {
@@ -45,12 +45,12 @@
   },
   "artifacts": {
     "db.json": {
-      "bytes": 2641309,
-      "sha256": "2fc9a36d908e4e88bab64bb9aadfed85fde759f0bc57b6c2b493c3e899cf4069"
+      "bytes": 2641297,
+      "sha256": "6a42aa0e3b378d73c0346c573d815ef2f71e3926f8f696f73756b77606b57a78"
     },
     "anime-filler-own-map.json": {
-      "bytes": 62884,
-      "sha256": "611a1edd6e5900e16ac2a0b2e88998b05574bc558c0e9c019c0cf300acdd358a"
+      "bytes": 63129,
+      "sha256": "83edcfac2bbb89623e73aed02e5df03e8a74a87489c8728bf5fc5ced113dd8a7"
     }
   }
 }

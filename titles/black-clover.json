@@ -344,8 +344,8 @@
     },
     {
       "number": 68,
-      "status": "filler",
-      "kind": "filler"
+      "status": "mixed",
+      "kind": "mixed"
     },
     {
       "number": 69,
@@ -913,7 +913,7 @@
       "kind": "manga-canon"
     }
   ],
-  "updatedAt": "2026-12-15T00:00:00.000Z",
+  "updatedAt": "2026-12-23T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [
