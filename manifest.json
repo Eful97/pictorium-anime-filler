@@ -45,12 +45,12 @@
   },
   "artifacts": {
     "db.json": {
-      "bytes": 2641297,
-      "sha256": "6a42aa0e3b378d73c0346c573d815ef2f71e3926f8f696f73756b77606b57a78"
+      "bytes": 1336727,
+      "sha256": "3e6aa521da00725882b9a8cced784c0abee68df507451e181ea7ccc85941697c"
     },
     "anime-filler-own-map.json": {
       "bytes": 63129,
-      "sha256": "83edcfac2bbb89623e73aed02e5df03e8a74a87489c8728bf5fc5ced113dd8a7"
+      "sha256": "fa80ebb1bd4428763991252b0b7d1232da5490645132b1b660440c7ac91b99e5"
     }
   }
 }

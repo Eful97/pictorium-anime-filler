@@ -122,8 +122,10 @@ export function loadSource(rootDir = here) {
   return { meta: metaDoc.meta, titles, coverage: metaDoc.coverage };
 }
 
+// One title per line: small file, and a diff that shows which titles changed.
 export function serializeDb(db) {
-  return `${JSON.stringify({ meta: db.meta, titles: db.titles, coverage: db.coverage }, null, 2)}\n`;
+  const titles = db.titles.map((title) => JSON.stringify(title)).join(",\n");
+  return `{"meta":${JSON.stringify(db.meta)},\n"titles":[\n${titles}\n],\n"coverage":${JSON.stringify(db.coverage)}}\n`;
 }
 
 function main(argv) {
