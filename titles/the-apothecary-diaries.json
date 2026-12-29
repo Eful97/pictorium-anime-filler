@@ -3,7 +3,7 @@
   "title": "The Apothecary Diaries",
   "malId": 54492,
   "tmdbId": 220542,
-  "totalEpisodes": 59,
+  "totalEpisodes": 60,
   "source": null,
   "sourceRevision": null,
   "episodes": [
@@ -301,9 +301,14 @@
       "number": 59,
       "status": "canon",
       "kind": "light-novel-canon"
+    },
+    {
+      "number": 60,
+      "status": "canon",
+      "kind": "light-novel-canon"
     }
   ],
-  "updatedAt": "2026-12-15T00:00:00.000Z",
+  "updatedAt": "2026-12-30T00:22:39+01:00",
   "review": {
     "status": "needs-review",
     "flags": [
