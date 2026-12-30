@@ -9,13 +9,13 @@
 | A Certain Scientific Accelerator (Toaru Kagaku no Accelerator) | 12 | 12 | 12 | 38480 | 90546 | yes |
 | A Certain Scientific Railgun (Toaru Kagaku No Railgun) | 73 | 73 | 73 | 6213 | 30977 | yes |
 | Ace Attorney (Gyakuten Saiban) | 47 | 47 | 47 | 31630 | 66103 | yes |
-| Ace of the Diamond | 201 | 201 | 201 | 18689 | 60761 | yes |
+| Ace of the Diamond | 203 | 203 | 203 | 18689 | 60761 | yes |
 | AJIN: Demi-Human | 26 | 26 | 26 | 31580 | 65292 | yes |
 | Akame ga Kill! | 24 | 24 | 24 | 22199 | 61223 | yes |
 | Angel Beats! | 16 | 16 | 16 | 6547 | 42942 | yes |
 | Angel Heart | 50 | 50 | 50 | 282 | 42999 | yes |
 | Another | 12 | 12 | 12 | 11111 | 42589 | yes |
-| Aoashi | 35 | 35 | 35 | 49052 | 126437 | yes |
+| Aoashi | 36 | 36 | 36 | 49052 | 126437 | yes |
 | Assassination Classroom (Ansatsu Kyoushitsu) | 47 | 47 | 47 | 24833 | 62110 | yes |
 | Attack on Titan (Shingeki no Kyojin) | 89 | 89 | 89 | 16498 | 1429 | yes |
 | Attack on Titan: Junior High | 12 | 12 | 12 | 31374 | 63510 | yes |
@@ -26,10 +26,10 @@
 | Berserk (2016) | 24 | 24 | 24 | 32379 | 66053 | yes |
 | Berserk (Berserk Kenpuden) | 25 | 25 | 25 | 33 | 35935 | yes |
 | Beyblade Metal Fusion | 51 | 51 | 51 | 5962 | 37807 | yes |
-| Beyblade X | 143 | 143 | 143 | 56566 | 226688 | yes |
+| Beyblade X | 146 | 146 | 146 | 56566 | 226688 | yes |
 | Black Butler (Kuroshitsuji) | 70 | 70 | 70 | 4898 | 50712 | yes |
 | Black Cat | 24 | 24 | 24 | 68 | 34065 | yes |
-| Black Clover | 181 | 181 | 181 | 34572 | 73223 | yes |
+| Black Clover | 183 | 183 | 183 | 34572 | 73223 | yes |
 | Black Lagoon | 29 | 29 | 29 | 889 | 12598 | yes |
 | Blade of the Immortal (2019) | 24 | 24 | 24 | 39806 | 92090 | yes |
 | BLEACH | 416 | 416 | 416 | 269 | 30984 | yes |
@@ -69,7 +69,7 @@
 | Delicious in Dungeon | 24 | 24 | 24 | 52701 | 207784 | yes |
 | Demon Slayer: Kimetsu no Yaiba | 63 | 63 | 63 | 38000 | 85937 | yes |
 | Den-noh Coil | 26 | 26 | 26 | 2164 | 13265 | yes |
-| Detective Conan | 1223 | 1223 | 1223 | 235 | 30983 | yes |
+| Detective Conan | 1225 | 1225 | 1225 | 235 | 30983 | yes |
 | Detective School Q (Tantei Gakuen Q) | 45 | 45 | 45 | 407 | 24912 | yes |
 | Devilman Crybaby | 10 | 10 | 10 | 35120 | 75208 | yes |
 | Digimon Adventure | 54 | 54 | 54 | 552 | 31654 | yes |
@@ -135,7 +135,7 @@
 | Hell’s Paradise (Jigokuraku) | 25 | 25 | 25 | 46569 | 117465 | yes |
 | Hellsing | 13 | 13 | 13 | 270 | 16830 | yes |
 | Hellsing Ultimate | 10 | 10 | 10 | 777 | 61752 | yes |
-| Highschool DxD | 48 | 48 | 48 | 11617 | 45950 | yes |
+| Highschool DxD | 49 | 49 | 49 | 11617 | 45950 | yes |
 | Highschool of the Dead | 13 | 13 | 13 | 8074 | 56998 | yes |
 | Higurashi: When They Cry (Higurashi no naku koro ni) | 62 | 62 | 62 | 934 | 25760 | yes |
 | Hunter × Hunter | 92 | 92 | 92 | 136 | 45952 | yes |
@@ -261,7 +261,7 @@
 | Terror in Resonance (Zankyou no Terror) | 11 | 11 | 11 | 23283 | 61421 | yes |
 | That Time I Got Reincarnated as a Slime (Tensei shitara Slime Datta Ken) | 96 | 96 | 96 | 37430 | 82684 | yes |
 | The Ancient Magus' Bride (Mahoutsukai no Yome) | 48 | 48 | 48 | 35062 | 73833 | yes |
-| The Apothecary Diaries | 59 | 59 | 59 | 54492 | 220542 | yes |
+| The Apothecary Diaries | 60 | 60 | 60 | 54492 | 220542 | yes |
 | The Asterisk War (Gakusen no Asterisk) | 24 | 24 | 24 | 30544 | 64671 | yes |
 | The Devil Is a Part-Timer! (Hataraku Maou-Sama!) | 37 | 37 | 37 | 15809 | 45997 | yes |
 | The Familiar Of Zero (Zero No Tsukaima) | 49 | 49 | 49 | 1195 | 35753 | yes |

@@ -3,7 +3,7 @@
   "title": "Highschool DxD",
   "malId": 11617,
   "tmdbId": 45950,
-  "totalEpisodes": 48,
+  "totalEpisodes": 49,
   "source": "anime_filler.md",
   "sourceRevision": null,
   "episodes": [
@@ -246,9 +246,14 @@
       "number": 48,
       "status": "canon",
       "kind": "manga-canon"
+    },
+    {
+      "number": 49,
+      "status": "canon",
+      "kind": "manga-canon"
     }
   ],
-  "updatedAt": "2026-11-09T00:00:00.000Z",
+  "updatedAt": "2026-12-30T00:22:39+01:00",
   "review": {
     "status": "needs-review",
     "flags": [
