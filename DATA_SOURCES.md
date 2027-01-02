@@ -13,6 +13,7 @@ used**.
 |---|---|---|---|
 | `anime_filler.md` (local range list) | content (261 titles) | Compiled from various online sources, not recorded per title | All titles personally checked by the maintainer. |
 | Maintainer-supplied titles, 2026-12-06 | content (39 titles) | Maintainer's own contribution | Coarse (`coarse-all-anime-canon`), some `airing`. |
+| Maintainer-supplied titles, 2027-01-02 | content (2 titles) | Maintainer's own contribution | Every episode classified by the maintainer. |
 | AniList (title search) | id-mapping | Terms not asserted here | Used to resolve ids; AniList id is not stored. Targeted queries only, no mirroring. |
 | Fribb/anime-lists | id-mapping | Terms under review | `id-from-anilist-fribb`. No license asserted on its behalf. |
 | MAL / TMDB / AniZip | id-mapping, count checks | Terms not asserted here | About 20 long series carry an `identity` block; TMDB regular-season sums are recorded as flags. |

@@ -64,8 +64,8 @@
     },
     {
       "number": 12,
-      "status": "canon",
-      "kind": "anime-canon"
+      "status": "recap",
+      "kind": "recap"
     },
     {
       "number": 13,
@@ -138,7 +138,7 @@
       "kind": "anime-canon"
     }
   ],
-  "updatedAt": "2026-12-06T00:00:00.000Z",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "review": {
     "status": "needs-review",
     "flags": [

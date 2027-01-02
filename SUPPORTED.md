@@ -1,6 +1,6 @@
 # Supported anime
 
-300 anime with a TMDB id (and a MAL id where one exists). 297 are emitted in the Pictorium snapshot; the remaining 3 are excluded because they are quarantined or have numbering anomalies (flagged in the DB).
+302 anime with a TMDB id (and a MAL id where one exists). 299 are emitted in the Pictorium snapshot; the remaining 3 are excluded because they are quarantined or have numbering anomalies (flagged in the DB).
 
 | Title | Episodes | Classified | Published | MAL | TMDB | Snapshot |
 |---|---:|---:|---:|---:|---:|:---:|
@@ -115,6 +115,7 @@
 | Fullmetal Alchemist: Brotherhood | 64 | 64 | 64 | 5114 | 31911 | yes |
 | Gachiakuta | 24 | 24 | 24 | 59062 | 256721 | yes |
 | GANGSTA. | 12 | 12 | 12 | 25183 | 66390 | yes |
+| Ghost in the Shell: Arise - Alternative Architecture | 10 | 10 | 10 | 29325 | 62070 | yes |
 | Ghost In the Shell: Stand Alone Complex | 53 | 53 | 53 | 467 | 1095 | yes |
 | Gintama | 367 | 367 | 367 | 918 | 57041 | yes |
 | Girlfriend, Girlfriend (Kanojo mo Kanojo) | 24 | 24 | 24 | 43969 | 113137 | yes |
@@ -220,6 +221,7 @@
 | Re:ZERO -Starting Life in Another World- (Re: Zero- Kara Hajimeru Isekai Seikatsu) | 85 | 85 | 85 | 31240 | 65942 | yes |
 | Reborn! (Katekyō Hitman Reborn!) | 203 | 203 | 203 | 1604 | 45857 | yes |
 | Record of Ragnarok (Shuumatsu no Walküre) | 42 | 42 | 42 | 44942 | 114868 | yes |
+| Redo of Healer | 12 | 12 | 12 | 40750 | 99071 | yes |
 | ReLIFE | 17 | 17 | 17 | 30015 | 66941 | yes |
 | Rent-A-Girlfriend (Kanojo, Okarishimasu) | 60 | 60 | 60 | 40839 | 96316 | yes |
 | Ron Kamonohashi's Forbidden Deductions (Kamonohashi Ron no Kindan Suiri) | 26 | 26 | 26 | 53879 | 216523 | yes |

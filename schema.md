@@ -10,9 +10,9 @@ through the generated `anime-filler-own-map.json` snapshot (see
 `to-pictorium-snapshot.mjs`); nothing here writes to the Pictorium repository,
 and the two snapshots stay separate files with separate licenses.
 
-Current status: **300 titles (261 imported from
+Current status: **302 titles (261 imported from
 `anime_filler.md`, 39 user-supplied on 2026-12-06 with the flags
-`episodes-user-supplied`, `coarse-all-anime-canon` and `airing`), all with a TMDB id, and a MAL id except RWBY**. MAL has no entry
+`episodes-user-supplied`, `coarse-all-anime-canon` and `airing`, 2 user-supplied on 2027-01-02), all with a TMDB id, and a MAL id except RWBY**. MAL has no entry
 for the original RWBY web series, so its `malId` is `null`. Everything is
 `needs-review` except the `quarantined` titles. No source revision is pinned
 (`sourceRevision` is `null`) and no id is verified upstream.

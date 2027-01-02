@@ -174,7 +174,7 @@ test("contamination=true is rejected in meta and in per-title provenance", () =>
 
 test("a wrong titles count is rejected", () => {
   const errors = errorsAfter((db) => {
-    db.titles.pop();
+    db.titles.length = 299;
   });
   expectError(errors, /expected at least 300 entries, got 299/);
 });
