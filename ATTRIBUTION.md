@@ -76,7 +76,8 @@ All titles were personally checked by the maintainer (statement of
 | Imported via local `anime_filler.md` | 261 | `provenance.plannedSource` = `various-online-sources-maintainer-checked`: compiled from various online sources (not recorded per title) and personally checked by the maintainer. |
 | Supplied by the maintainer on 2026-12-06 | 39 | `provenance.plannedSource` = `user-supplied-2026-12-06`. |
 | Supplied by the maintainer on 2027-01-02 | 2 | `provenance.plannedSource` = `user-supplied-2027-01-02`. |
-| MAL/TMDB identifiers | 302 | Resolved via AniList title search and Fribb/anime-lists; no identifier is verified upstream (`ids-unverified-upstream`). |
+| Imported from [animecannonhunter-hash/anime-filler-list-data](https://github.com/animecannonhunter-hash/anime-filler-list-data) | 2 | D.Gray-man and D.Gray-man Hallow, CC BY 4.0, revision `a7b28ff590b70652843125b77b9a80f334d2c3ca`. Changes: the single 116-episode source row is split into the two TMDB series (103 + 13, renumbered from 1). |
+| MAL/TMDB identifiers | 304 | Resolved via AniList title search and Fribb/anime-lists; no identifier is verified upstream (`ids-unverified-upstream`). |
 
 All rows stay `needs-review` until `source`, `sourceRevision` and
 `provenance.license` are recorded (enforced by `validate-db.mjs`).

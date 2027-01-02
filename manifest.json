@@ -1,57 +1,60 @@
 {
   "schemaVersion": 1,
   "counts": {
-    "titles": 302,
-    "episodes": 22581,
+    "titles": 304,
+    "episodes": 22697,
     "byStatus": {
-      "canon": 18970,
-      "mixed": 922,
-      "filler": 2686,
+      "canon": 19058,
+      "mixed": 925,
+      "filler": 2711,
       "recap": 3
     },
     "byKind": {
-      "manga-canon": 14617,
+      "manga-canon": 14705,
       "anime-canon": 3972,
-      "mixed": 922,
-      "filler": 2686,
+      "mixed": 925,
+      "filler": 2711,
       "recap": 3,
       "light-novel-canon": 317,
       "manhwa-canon": 64
     },
     "byReviewState": {
-      "needs-review": 299,
+      "needs-review": 301,
       "quarantined": 3
     },
     "bySource": {
       "anime_filler.md": 257,
-      "none": 45
+      "none": 45,
+      "animecannonhunter-hash/anime-filler-list-data": 2
     },
     "byPlannedSource": {
       "various-online-sources-maintainer-checked": 261,
       "user-supplied-2026-12-06": 39,
+      "animecannonhunter-cc-by-4.0": 2,
       "user-supplied-2027-01-02": 2
     },
     "byLicense": {
-      "none": 302
+      "none": 302,
+      "CC BY 4.0": 2
     },
     "airingTitles": 11,
     "airingEpisodes": 2675,
     "coarseTitles": 3,
     "coarseEpisodes": 2544,
     "snapshot": {
-      "records": 299,
+      "records": 301,
       "skipped": 3,
       "partial": 3
     }
   },
   "artifacts": {
     "db.json": {
-      "bytes": 1339598,
-      "sha256": "4ad9966470672cc14efdb4ff04b06b9789d9d2b1c9690c91c2515e4af25ab0b6"
+      "bytes": 1346537,
+      "sha256": "f3a20e471cdb53d256228148c5c6827938f22865dee28b588516c7ec36f0fe24"
     },
     "anime-filler-own-map.json": {
-      "bytes": 63340,
-      "sha256": "327b04cf0db09562c5049b0b83ca05ee4e46d98f66fae1b0e4a8fdae3d9c2948"
+      "bytes": 63680,
+      "sha256": "c3b5413cd309c78b03abc6013547da89821a1c0a6d18bf7ccb9c67aff06fdd9c"
     }
   }
 }

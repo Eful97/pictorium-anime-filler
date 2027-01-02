@@ -1,0 +1,93 @@
+{
+  "slug": "d-gray-man-hallow",
+  "title": "D.Gray-man Hallow",
+  "malId": 32370,
+  "tmdbId": 67145,
+  "totalEpisodes": 13,
+  "source": "animecannonhunter-hash/anime-filler-list-data",
+  "sourceRevision": "a7b28ff590b70652843125b77b9a80f334d2c3ca",
+  "episodes": [
+    {
+      "number": 1,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 2,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 3,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 4,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 5,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 6,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 7,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 8,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 9,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 10,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 11,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 12,
+      "status": "canon",
+      "kind": "manga-canon"
+    },
+    {
+      "number": 13,
+      "status": "canon",
+      "kind": "manga-canon"
+    }
+  ],
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "review": {
+    "status": "needs-review",
+    "flags": [
+      "ids-unverified-upstream",
+      "tmdb-sum-match:13"
+    ]
+  },
+  "provenance": {
+    "plannedSource": "animecannonhunter-cc-by-4.0",
+    "license": "CC BY 4.0",
+    "contamination": {
+      "aflHtml": false,
+      "skipthefillerPages": false
+    }
+  },
+  "tmdbSide": "tv"
+}

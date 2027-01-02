@@ -1,6 +1,6 @@
 # Supported anime
 
-302 anime with a TMDB id (and a MAL id where one exists). 299 are emitted in the Pictorium snapshot; the remaining 3 are excluded because they are quarantined or have numbering anomalies (flagged in the DB).
+304 anime with a TMDB id (and a MAL id where one exists). 301 are emitted in the Pictorium snapshot; the remaining 3 are excluded because they are quarantined or have numbering anomalies (flagged in the DB).
 
 | Title | Episodes | Classified | Published | MAL | TMDB | Snapshot |
 |---|---:|---:|---:|---:|---:|:---:|
@@ -58,6 +58,8 @@
 | Cowboy Bebop | 27 | 27 | 27 | 1 | 30991 | yes |
 | Crayon Shin-chan | 1375 | 1375 | 0 | 966 | 30623 | no |
 | D-Frag! | 12 | 12 | 12 | 20031 | 68634 | yes |
+| D.Gray-man | 103 | 103 | 103 | 1482 | 34141 | yes |
+| D.Gray-man Hallow | 13 | 13 | 13 | 32370 | 67145 | yes |
 | Dagashi Kashi | 24 | 24 | 24 | 31636 | 65523 | yes |
 | DAN DA DAN | 24 | 24 | 24 | 57334 | 240411 | yes |
 | Darker than Black | 37 | 37 | 37 | 2025 | 31718 | yes |
