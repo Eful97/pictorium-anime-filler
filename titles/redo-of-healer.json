@@ -1,0 +1,90 @@
+{
+  "slug": "redo-of-healer",
+  "title": "Redo of Healer",
+  "malId": 40750,
+  "tmdbId": 99071,
+  "totalEpisodes": 12,
+  "source": null,
+  "sourceRevision": null,
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "review": {
+    "status": "needs-review",
+    "flags": [
+      "source-not-pinned",
+      "episodes-user-supplied",
+      "id-from-anilist-fribb",
+      "ids-unverified-upstream",
+      "tmdb-sum-match:12"
+    ]
+  },
+  "provenance": {
+    "plannedSource": "user-supplied-2027-01-02",
+    "contamination": {
+      "aflHtml": false,
+      "skipthefillerPages": false
+    }
+  },
+  "tmdbSide": "tv",
+  "episodes": [
+    {
+      "number": 1,
+      "status": "canon",
+      "kind": "light-novel-canon"
+    },
+    {
+      "number": 2,
+      "status": "canon",
+      "kind": "light-novel-canon"
+    },
+    {
+      "number": 3,
+      "status": "canon",
+      "kind": "light-novel-canon"
+    },
+    {
+      "number": 4,
+      "status": "canon",
+      "kind": "light-novel-canon"
+    },
+    {
+      "number": 5,
+      "status": "canon",
+      "kind": "light-novel-canon"
+    },
+    {
+      "number": 6,
+      "status": "canon",
+      "kind": "light-novel-canon"
+    },
+    {
+      "number": 7,
+      "status": "canon",
+      "kind": "light-novel-canon"
+    },
+    {
+      "number": 8,
+      "status": "canon",
+      "kind": "light-novel-canon"
+    },
+    {
+      "number": 9,
+      "status": "canon",
+      "kind": "light-novel-canon"
+    },
+    {
+      "number": 10,
+      "status": "canon",
+      "kind": "light-novel-canon"
+    },
+    {
+      "number": 11,
+      "status": "canon",
+      "kind": "light-novel-canon"
+    },
+    {
+      "number": 12,
+      "status": "canon",
+      "kind": "light-novel-canon"
+    }
+  ]
+}
